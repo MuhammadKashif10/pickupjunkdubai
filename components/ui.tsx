@@ -6,12 +6,12 @@ import { img, type ImageKey, type Faq, type Service } from '@/lib/content';
 import { breadcrumbSchema, faqSchema } from '@/lib/schema';
 import { whatsappHref } from '@/lib/site';
 
-/* Photo with caption. Mark AI/stock images as illustrative until real photos replace them. */
+/* Photo with an optional caption (none by default). Pass `caption="…"` to show one under a specific image. */
 export function Photo({
   image,
   variant,
   priority,
-  caption = 'Illustrative image',
+  caption = null,
   sizes = '(max-width: 1100px) 100vw, 560px',
 }: {
   image: ImageKey;

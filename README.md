@@ -89,11 +89,10 @@ public/images/            Logo, photos (WebP) and og-default.png (1200×630 soci
    and 2022 — re-check them before publishing and when updating.
 
 8. **Photos** — `public/images/`
-   The current images are illustrative and captioned as such. When you have
-   real photos of your team and jobs, add them under new file names and
-   update `lib/images.json` (optimised images are cached for 7 days, so a
-   replaced file with the same name can show the old photo for a while), and remove the caption by passing
-   `caption={null}` to `<Photo>`.
+   Images show no caption. When you have real photos of your team and jobs, add
+   them under new file names and update `lib/images.json` (optimised images are
+   cached for 7 days, so a replaced file with the same name can show the old
+   photo for a while). To caption a specific image, pass `caption="…"` to `<Photo>`.
 
 ## Notes
 
