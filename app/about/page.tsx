@@ -2,13 +2,13 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Crumbs, Cta, Photo } from '@/components/ui';
-import { img, type ImageKey } from '@/lib/content';
+import { confirmed, img, services, type ImageKey } from '@/lib/content';
 import { pageMeta } from '@/lib/seo';
-import { site } from '@/lib/site';
+import { phoneHref, site } from '@/lib/site';
 
 export const metadata: Metadata = pageMeta({
   absoluteTitle: 'About Pickup Junk Dubai — Junk Removal in Dubai',
-  description: 'About Pickup Junk Dubai, a junk collection business serving Dubai.',
+  description: 'Pickup Junk Dubai collects unwanted furniture, appliances and household and office junk from homes and offices across Dubai. How we work.',
   path: '/about',
 });
 
@@ -22,6 +22,7 @@ const links: { href: string; title: string; text: string; image: ImageKey }[] = 
 ];
 
 export default function AboutPage() {
+  const tel = phoneHref();
   return (
     <>
       <main id="main">
@@ -48,12 +49,26 @@ export default function AboutPage() {
               <p className="muted">
                 Get in touch, tell us what you have and where you are in Dubai, and we’ll arrange the collection with you.
               </p>
+              <h3 className="h3" style={{ marginTop: 28 }}>What we collect</h3>
+              <ul className="muted" style={{ marginTop: 10, paddingLeft: 20 }}>
+                {services.map((s) => (
+                  <li key={s.slug}><Link href={`/services/${s.slug}`}>{s.name}</Link></li>
+                ))}
+              </ul>
+              <h3 className="h3" style={{ marginTop: 28 }}>How we collect</h3>
+              <p className="muted" style={{ marginTop: 10 }}>{confirmed.insideCollection}</p>
+              <h3 className="h3" style={{ marginTop: 28 }}>Where your junk goes</h3>
+              <p className="muted" style={{ marginTop: 10 }}>{confirmed.disposal}</p>
             </div>
             <dl className="facts">
               <div><dt>Business</dt><dd>{site.name}</dd></div>
               <div><dt>Service</dt><dd>Junk collection</dd></div>
-              <div><dt>Area</dt><dd>Dubai</dd></div>
+              <div><dt>Area</dt><dd><Link href="/areas">Across Dubai</Link></dd></div>
+              <div><dt>We collect from</dt><dd>Homes and offices</dd></div>
               <div><dt>We collect</dt><dd>All kinds of junk</dd></div>
+              {site.phone && tel && (
+                <div><dt>Phone and WhatsApp</dt><dd><a href={tel}>{site.phone}</a></dd></div>
+              )}
               <div><dt>Website</dt><dd>{site.domain}</dd></div>
             </dl>
           </div>

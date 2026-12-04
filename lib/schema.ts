@@ -7,7 +7,7 @@
  *  - Optional fields (phone, email, dates…) appear automatically once they're filled in.
  */
 import type { Faq, Service } from './content';
-import { img } from './content';
+import { areas, img, services } from './content';
 import type { Post } from './posts';
 import { absoluteUrl, DEFAULT_OG_IMAGE } from './seo';
 import { site } from './site';
@@ -17,7 +17,15 @@ type Schema = Record<string, unknown>;
 export const BUSINESS_ID = `${site.url}/#business`;
 export const WEBSITE_ID = `${site.url}/#website`;
 
-const DUBAI = { '@type': 'City', name: 'Dubai' };
+const DUBAI = { '@type': 'City', name: 'Dubai', containedInPlace: { '@type': 'Country', name: 'United Arab Emirates' } };
+
+/** Dubai plus the communities the site lists as covered (the /areas pages). */
+const SERVICE_AREAS = [
+  DUBAI,
+  ...areas.map((a) => ({ '@type': 'Place', name: a.name, containedInPlace: { '@type': 'City', name: 'Dubai' } })),
+];
+
+export const serviceId = (slug: string) => `${site.url}/services/${slug}#service`;
 
 export function localBusinessSchema(): Schema {
   return {
@@ -28,9 +36,21 @@ export function localBusinessSchema(): Schema {
     description: site.description,
     logo: absoluteUrl('/images/logo.webp'),
     image: absoluteUrl(DEFAULT_OG_IMAGE.url),
-    areaServed: DUBAI,
+    areaServed: SERVICE_AREAS,
+    knowsAbout: ['Junk removal', 'Furniture removal', 'Appliance removal', 'Office clearance', 'House clearance'],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Junk removal services in Dubai',
+      itemListElement: services.map((sv) => ({
+        '@type': 'Offer',
+        itemOffered: { '@id': serviceId(sv.slug), '@type': 'Service', name: sv.headline, url: absoluteUrl(`/services/${sv.slug}`) },
+      })),
+    },
     ...(site.phone ? { telephone: site.phone } : {}),
     ...(site.email ? { email: site.email } : {}),
+    ...(site.phone
+      ? { contactPoint: { '@type': 'ContactPoint', telephone: site.phone, contactType: 'customer service', areaServed: 'AE' } }
+      : {}),
     // Opening hours are free text in lib/site.ts; add `openingHoursSpecification`
     // here once confirmed hours exist in a structured form.
   };
@@ -70,6 +90,7 @@ export function serviceSchema(s: Service): Schema {
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': serviceId(s.slug),
     name: s.headline,
     serviceType: s.name,
     description: s.lede,

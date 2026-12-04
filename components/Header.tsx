@@ -54,7 +54,7 @@ export default function Header() {
       <header className="header">
         <div className="wrap header-in">
           <Link className="brand" href="/" aria-label="Pickup Junk Dubai — home">
-            <Image src="/images/logo.webp" width={720} height={238} alt="Pickup Junk Dubai" priority />
+            <Image src="/images/logo.webp" width={720} height={238} alt="Pickup Junk Dubai" sizes="204px" priority />
           </Link>
 
           <nav className="nav" aria-label="Main">

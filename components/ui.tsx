@@ -23,7 +23,7 @@ export function Photo({
   const i = img(image);
   return (
     <figure className={variant ? `photo ${variant}` : 'photo'}>
-      <Image src={i.src} width={i.width} height={i.height} alt={i.alt} sizes={sizes} priority={priority} />
+      <Image src={i.src} width={i.width} height={i.height} alt={i.alt} sizes={sizes} priority={priority} fetchPriority={priority ? 'high' : undefined} />
       {caption ? <figcaption className="cap">{caption}</figcaption> : null}
     </figure>
   );

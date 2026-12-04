@@ -1,18 +1,22 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { areaHref, services } from '@/lib/content';
-import { site } from '@/lib/site';
+import { phoneHref, site } from '@/lib/site';
 
 export default function Footer() {
+  const tel = phoneHref();
   return (
     <footer className="footer">
       <div className="wrap">
         <div className="footer-top">
           <div>
             <Link className="brand" href="/" aria-label="Pickup Junk Dubai — home">
-              <Image src="/images/logo.webp" width={720} height={238} alt="Pickup Junk Dubai" />
+              <Image src="/images/logo.webp" width={720} height={238} alt="Pickup Junk Dubai" sizes="176px" />
             </Link>
             <p className="tagline">Junk collection in Dubai.</p>
+            {site.phone && tel && (
+              <p className="tagline">Call or WhatsApp: <a href={tel}>{site.phone}</a></p>
+            )}
           </div>
 
           <nav className="f-col" aria-label="Services">

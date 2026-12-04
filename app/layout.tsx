@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     default: 'Junk Removal & Collection in Dubai | Pickup Junk Dubai',
     template: '%s — Pickup Junk Dubai',
   },
-  description: site.description,
+  description: 'Junk removal and collection in Dubai for homes and offices: old furniture, appliances, electronics and household and office junk.',
   applicationName: site.name,
   openGraph: {
     type: 'website',

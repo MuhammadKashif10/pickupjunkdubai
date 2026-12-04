@@ -6,3 +6,6 @@ out
 !.env.example
 *.tsbuildinfo
 .DS_Store
+
+# Claude SEO audit working files (reports, raw crawl data) — local only
+/pickupjunkdubai.com-audit/

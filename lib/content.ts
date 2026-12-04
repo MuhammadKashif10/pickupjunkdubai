@@ -1,10 +1,11 @@
 import images from './images.json';
+import { site } from './site';
 
 export type ImageKey = keyof typeof images;
 export type Img = { src: string; width: number; height: number; alt: string };
 export const img = (key: ImageKey): Img => images[key];
 
-/** An FAQ answer of null shows "[Answer to come]" until you confirm it. */
+/** An FAQ with a null answer is hidden (page and structured data) until you confirm it. */
 export type Faq = { q: string; a: string | null };
 
 /* ------------------------------------------------------------------ Services
@@ -75,7 +76,7 @@ export const services: Service[] = [
     typical: 'sofas, beds, wardrobes, tables, shelving',
     image: '10',
     headline: 'Old furniture removal and disposal in Dubai',
-    seoTitle: 'Old Furniture Removal & Disposal in Dubai',
+    seoTitle: 'Old Furniture Removal & Disposal Dubai',
     description: 'Get rid of old sofas, beds, mattresses, wardrobes and tables in Dubai. Tell us what furniture needs to go and we’ll arrange the collection.',
     focus: 'Furniture disposal',
     itemsHeading: 'Furniture we collect',
@@ -327,9 +328,16 @@ export const bookingChecklist: Record<PropertyKind, [string, string][]> = {
 };
 
 /* ------------------------------------------------------------------ FAQs */
+
+/** How to book. Built from the phone number in lib/site.ts; null (hidden) while no number is set. */
+const bookingAnswer = site.phone
+  ? `Call or WhatsApp us on ${site.phone} and tell us what needs collecting and where you are in Dubai. We’ll arrange the collection with you.`
+  : null;
+
 export const homeFaq: Faq[] = [
-  { q: 'What kinds of junk do you collect?', a: 'All kinds of junk. If you’re not sure about a particular item, contact us and ask.' },
-  { q: 'Which areas do you cover?', a: 'We collect in Dubai.' },
+  { q: 'What kinds of junk do you collect?', a: 'All kinds of junk: old furniture, appliances and electronics, household clutter, office furniture and equipment, the things left behind when you move out, and balcony and garden junk. If you’re not sure about a particular item, contact us and ask.' },
+  { q: 'Which areas do you cover?', a: 'We collect across Dubai, from apartments, villas and offices.' },
+  { q: 'How do I book a junk collection?', a: bookingAnswer },
   { q: 'How much does a collection cost?', a: null },
   { q: 'How soon can you collect?', a: null },
   { q: 'Do I need to be there during the collection?', a: null },
@@ -338,8 +346,9 @@ export const homeFaq: Faq[] = [
 ];
 
 export const contactFaq: Faq[] = [
-  { q: 'What kinds of junk do you collect?', a: 'All kinds of junk. If you’re not sure about a particular item, ask us.' },
-  { q: 'Which areas do you cover?', a: 'We collect in Dubai.' },
+  { q: 'What kinds of junk do you collect?', a: 'All kinds of junk, from old furniture and appliances to household clutter and office clear-outs. If you’re not sure about a particular item, ask us.' },
+  { q: 'Which areas do you cover?', a: 'We collect across Dubai, from apartments, villas and offices.' },
+  { q: 'Can I book by phone or WhatsApp?', a: site.phone ? `Yes. Call or WhatsApp us on ${site.phone}.` : null },
   { q: 'How quickly will you reply?', a: null },
   { q: 'Can I send photos of the items?', a: null },
 ];

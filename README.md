@@ -35,6 +35,7 @@ app/
   contact/page.tsx        Contact page + form
   api/contact/route.ts    Receives form submissions (needs connecting — see below)
   sitemap.ts, robots.ts   SEO files
+  llms.txt/route.ts       /llms.txt summary for AI tools, built from lib/ content (nothing extra to edit)
   favicon.ico, icon.png,  Browser and home-screen icons (from the logo emblem)
   apple-icon.png
   not-found.tsx, error.tsx, global-error.tsx   Error pages
