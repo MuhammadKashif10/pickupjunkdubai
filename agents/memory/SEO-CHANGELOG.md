@@ -1,0 +1,67 @@
+# SEO Changelog
+
+> Project memory. Newest first. Each entry: date · commit · change · affected URLs · verification.
+> Git history starts on 4 Dec 2026 (`7977c0b`). Earlier work happened before git was set up and is summarised at the bottom; exact dates weren't recorded except where stated.
+
+## Entry format
+
+```
+### YYYY-MM-DD — <short title>  (`<commit>`, pushed: yes/no)
+- Change: …
+- URLs: …
+- Verification: build / local checks / live check (date) / tools used
+- Notes: owner decisions, follow-ups
+```
+
+---
+
+### 2026-12-04 — SEO documentation system created  (this commit, pushed: no)
+- Change: added `agents/standards/` (12 files), `agents/memory/` (4 files), `agents/README.md`, root `CLAUDE.md` pointer. No website changes.
+- URLs: none.
+- Verification: internal documentation links checked by script; facts cross-checked against the built site (`e49d344`) and `lib/` data.
+
+### 2026-12-04 — Contact form emails requests via Resend  (`e49d344`, pushed: **no**)
+- Change: `/api/contact` sends requests through the Resend HTTP API (no new dependency); settings in the env vars `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, optional `CONTACT_FROM_EMAIL`; `.env.example` added (no values). An API key accidentally placed in `.env.example` was removed from the commit before any push (git history checked: 0 matches).
+- URLs: `/api/contact`, `/contact`.
+- Verification: lint, tsc, build; local tests: missing settings → 503 with phone fallback; validation 400s; honeypot; fake key → Resend 401 → 502; **real key (local `.env.local`) → 200, test email accepted by Resend** for the owner's inbox.
+- Follow-up: owner to add the env vars in Hostinger, then push; then a live test. Optional: verify the domain in Resend.
+
+### 2026-12-04 — Downtown Dubai and Deira set to noindex  (`3236fc8`, pushed: yes)
+- Change: `indexable: false` (pages 87–90% similar to Business Bay). Owner decision.
+- URLs: `/areas/downtown-dubai`, `/areas/deira` (now `noindex,follow`); sitemap 23 → 21; removed from `/llms.txt` and from home and service area lists; still linked from `/areas`.
+- Verification: local and **live** (after 5 min): robots meta, sitemap count, `llms.txt`, 40 routes / 43 links → 0 problems. Average similarity of indexable areas 68% → 63%.
+
+### 2026-12-04 — SEO, AEO, GEO and local improvements (Claude SEO audit)  (`5a1afb9`, pushed: yes)
+- Change: logo `sizes`; `fetchpriority=high` on the LCP photo; shorter default description; furniture title ≤ 60 characters; About page sections (what / how / where) and phone; fuller FAQ answers plus "How do I book a junk collection?" (home) and "Can I book by phone or WhatsApp?" (contact); clearer `site.description`; LocalBusiness `areaServed` (Dubai + 25 communities), `hasOfferCatalog`, `ContactPoint`, `knowsAbout`; Service `@id`s; new `/llms.txt`; phone in the footer.
+- URLs: `/`, `/about`, `/contact`, `/services/furniture-removal`, `/llms.txt`, all pages (schema, footer).
+- Verification: lint, tsc, build 50/50; local regression 0 problems; plugin `page_checks.py`: home, about and furniture have no Critical/High/Medium findings (contact "thin" — intentional); **live** check after 5 min: 14/14 checks pass.
+- Tools actually run: Claude SEO scripts `crawl_site`, `render_page`, `sitemap_discovery`, `keyword_discover`, `transport_check`, `page_checks`, `agentic_check`, `preload_check`, `analyze_visual`, `capture_screenshot`; `pagespeed_check` failed (no API key). Lab CWV measured with Playwright. `/seo` skills and agents were not loaded in that session.
+- Report: `pickupjunkdubai.com-audit/FULL-AUDIT-REPORT.md` (local, git-ignored).
+
+### 2026-12-04 — Floating call and WhatsApp buttons; business phone set  (`e3b7a91`, pushed: yes)
+- Change: fixed call (left) and WhatsApp (right) buttons; `site.phone` / `site.whatsapp` = +971 55 356 3316, which enables the top bar, contact links, WhatsApp buttons and LocalBusiness `telephone`.
+- Verification: buttons on every page type; links `tel:+971553563316` / `wa.me/971553563316`; live check passed.
+
+### 2026-12-04 — "Illustrative image" captions removed  (`31e892c`, pushed: yes)
+- Change: `<Photo>` has no caption by default. Owner request.
+- Verification: 0 captions in 35 built pages; live check passed.
+
+### 2026-12-04 — www → apex 301 redirect  (`5751ea9`, pushed: yes)
+- Change: `middleware.ts` 301-redirects `www.pickupjunkdubai.com` (Host or X-Forwarded-Host) to the apex, keeping the path and query.
+- Verification: 9 local cases; live: `https://www.…/about` → 301 → apex.
+
+### 2026-12-04 — Initial commit and first deployment  (`7977c0b`, pushed: yes)
+- Change: project put under git, pushed to GitHub `MuhammadKashif10/pickupjunkdubai`, deployed on Hostinger (Node.js web app, Next.js preset).
+- Verification: live check of 40 routes and 43 links, sitemap (23), headers, image optimisation, robots → 0 problems; found the `www` duplicate (fixed in `5751ea9`).
+
+---
+
+## Before git (summary; included in `7977c0b`)
+
+| When | Change | Verification |
+|---|---|---|
+| On or before 29 Nov 2026 | **Technical SEO (Phase 1):** `pageMeta()` (canonical, OG, Twitter), `lib/schema.ts` (LocalBusiness, WebSite, BreadcrumbList, Service, BlogPosting, FAQPage answered-only), placeholders hidden, unpublished posts 404, file-based icons and 1200×630 OG image, sitemap `lastModified` from real dates only, branded 404/error pages, security headers, `poweredByHeader: false`, image cache 7 days, ESLint flat config, Node 22 engine | lint, tsc, build; verify script |
+| On or before 29 Nov 2026 | **Area pages:** 8 priority areas indexable with written intros; the other 17 `noindex,follow` and out of the sitemap; content varied by property type (similarity ~95% → ~68%); service ↔ area links | similarity script; link checks |
+| 29 Nov 2026 | **Keyword research and mapping** (Google autocomplete gl=ae; web search) — see [KEYWORD-RESEARCH.md](../standards/KEYWORD-RESEARCH.md) | Evidence labelled; no volumes |
+| ~29 Nov 2026 | **Phase A/B — metadata, headings, internal links:** home owns "junk removal dubai"; each service given a distinct primary phrase; `seoTitle` for posts; services ↔ articles links | Cannibalisation check: each primary appears in one indexable title |
+| 29 Nov 2026 | **Phase C/D/E:** owner confirmations (`confirmed`: inside collection, any floor, authorised disposal, electronics; no pricing); FAQ answers; spotlight sections (furniture, appliances, office, moving); electronics added; 2 articles published (`furniture-you-no-longer-need`, `clearing-out-before-handing-back-keys`) | Banned-claims scan; FAQ visible ↔ schema; dm.gov.ae links 200 |
