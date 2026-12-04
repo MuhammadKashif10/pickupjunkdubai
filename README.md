@@ -33,7 +33,7 @@ app/
   blog/[slug]/            Blog article
   about/page.tsx          About us
   contact/page.tsx        Contact page + form
-  api/contact/route.ts    Receives form submissions (needs connecting — see below)
+  api/contact/route.ts    Emails form submissions via Resend (env vars — see below)
   sitemap.ts, robots.ts   SEO files
   llms.txt/route.ts       /llms.txt summary for AI tools, built from lib/ content (nothing extra to edit)
   favicon.ico, icon.png,  Browser and home-screen icons (from the logo emblem)
@@ -59,9 +59,13 @@ public/images/            Logo, photos (WebP) and og-default.png (1200×630 soci
    value is `null` it is simply not shown, and WhatsApp buttons go to /contact.
 
 2. **Contact form delivery** — `app/api/contact/route.ts`
-   The form validates and returns "not connected yet" until you add a
-   delivery method (email provider such as Resend/Postmark, a database,
-   or a webhook). Look for the `TODO`.
+   Requests are emailed with Resend. Set these environment variables on the
+   host (Hostinger: the app's environment variables), never in the code —
+   see `.env.example`: `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, and optionally
+   `CONTACT_FROM_EMAIL`. Until they are set, the form tells visitors to call or
+   WhatsApp instead. The default sender (onboarding@resend.dev) only delivers
+   to your Resend account's own email; verify pickupjunkdubai.com in Resend to
+   send from your domain.
 
 3. **FAQ answers** — `lib/content.ts`
    Any question whose answer is `null` is hidden (and left out of the FAQ
