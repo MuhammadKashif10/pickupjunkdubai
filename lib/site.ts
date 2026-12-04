@@ -11,9 +11,9 @@ export const site = {
   description:
     'Pickup Junk Dubai collects all kinds of junk in Dubai. Contact us to arrange a junk collection.',
 
-  // TODO: add real details. Use international format, digits only for WhatsApp, e.g. '9715XXXXXXXX'.
-  whatsapp: null as string | null,
-  phone: null as string | null, // e.g. '+971 5X XXX XXXX'
+  // Shown as written; links are built from the digits. Set to null to hide.
+  whatsapp: '+971 55 356 3316' as string | null,
+  phone: '+971 55 356 3316' as string | null,
   email: null as string | null, // e.g. 'hello@pickupjunkdubai.com'
   hours: null as string | null, // e.g. 'Mon–Sat, 8am–8pm'
 };

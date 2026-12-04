@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Alexandria, Sora } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import FloatingContact from '@/components/FloatingContact';
 import JsonLd from '@/components/JsonLd';
 import { siteGraph } from '@/lib/schema';
 import { DEFAULT_OG_IMAGE } from '@/lib/seo';
@@ -44,6 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         {children}
         <Footer />
+        <FloatingContact />
       </body>
     </html>
   );

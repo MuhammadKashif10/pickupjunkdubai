@@ -368,3 +368,16 @@ fieldset.field{border:0;margin:0;padding:0}
 
 .form-status{margin-top:16px;font-size:15px;color:#59575C}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* Floating contact buttons: call (left), WhatsApp (right) */
+.float-btn{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));z-index:30;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#FFFFFF;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .15s ease, box-shadow .15s ease}
+.float-btn:hover{transform:scale(1.06);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.float-btn:focus-visible{outline:3px solid #292B2C;outline-offset:3px}
+.float-call{left:20px;background:var(--magenta)}
+.float-call:hover{background:var(--magenta-dark)}
+.float-wa{right:20px;background:#25D366}
+.float-wa:hover{background:#1EBE5A}
+@media (max-width: 640px){.float-btn{width:52px;height:52px;bottom:calc(16px + env(safe-area-inset-bottom))}.float-call{left:16px}.float-wa{right:16px}}
+/* Keep the last footer line clear of the floating buttons */
+.footer{padding-bottom:96px}
+@media print{.float-btn{display:none}}
