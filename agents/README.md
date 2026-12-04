@@ -8,6 +8,7 @@ Not part of the website build. Markdown only.
 | Folder | Contents |
 |---|---|
 | [standards/](standards/) | Rules and templates (keyword research, mapping, cannibalisation, article and service structure, AEO/GEO, internal links, schema, images, local, quality checklist) |
+| [strategy/](strategy/) | Content plans: the 30-day strategy, 60-article calendar, keyword cluster map, opportunity and competitor gap analyses (planned content — check status before acting) |
 | [memory/](memory/) | Project state: confirmed facts and architecture, competitor log, content registry, changelog |
 
 Evidence labels used everywhere: **[AC]** actual confirmed · **[SERP]** observed in search results (with source and date) · **[S]** suggested/unverified.

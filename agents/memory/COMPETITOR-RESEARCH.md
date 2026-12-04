@@ -42,6 +42,9 @@ Same-day service, 24/7 availability, free pickup, recycling and donation, truck 
 
 ## 5. Competitor page structures (to study next) [S]
 
+4 Dec 2026: content-type and gap analysis for the five themes is in [COMPETITOR-CONTENT-GAP-ANALYSIS.md](../strategy/COMPETITOR-CONTENT-GAP-ANALYSIS.md). New observations [SERP, web search 4 Dec 2026]: templated "construction debris removal {community}" promo pages with near-identical text (e.g. on `*.it.com` domains); green-waste results are mostly 2015–2016 news; renovation results are dominated by cleaning companies and contractors; debris results by DM guidelines and a Meydan FZ business guide.
+
+
 Not yet analysed page by page. Next step: `/seo competitor-pages` or manual review of 2–3 operator sites (service page sections, FAQs, schema, trust signals). Record findings here with URLs and dates.
 
 ## 6. Log format for new entries

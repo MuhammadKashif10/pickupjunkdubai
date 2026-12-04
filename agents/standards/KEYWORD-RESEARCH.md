@@ -39,11 +39,13 @@ Autocomplete order is a loose hint, not a measurement. Never turn it into number
 | **Informational** | How to get rid of X in Dubai, checklists | Blog articles |
 | **"Free" / municipality** | Looking for Dubai Municipality's free bulky-waste service | Covered honestly inside the furniture article. **Never claim a free service.** |
 | **Navigational (other organisation)** | Municipality phone number, competitor brands | Don't target |
-| **Different need** | Selling furniture, movers, scrap dealers, construction waste | Exclude |
+| **Different need** | Selling furniture, movers, scrap dealers, contracted waste management, cleaning | Exclude |
 
 ---
 
 ## 4. Keywords found
+
+> Research for the five themes (junk removal, junk collection, waste removal, renovation removal, debris removal) was extended on 4 Dec 2026: see [KEYWORD-CLUSTER-MAP.md](../strategy/KEYWORD-CLUSTER-MAP.md) and [CONTENT-OPPORTUNITY-ANALYSIS.md](../strategy/CONTENT-OPPORTUNITY-ANALYSIS.md).
 
 Source for all [SERP] rows: Google autocomplete, gl=ae, hl=en, 29 Nov 2026, unless stated otherwise.
 
@@ -64,7 +66,7 @@ Source for all [SERP] rows: Google autocomplete, gl=ae, hl=en, 29 Nov 2026, unle
 | Appliances | appliance removal dubai · washing machine disposal / removal dubai | [SERP] |
 | Office | office clearance dubai | [SERP] |
 | House | house clearance dubai · house clearance company dubai | [SERP] |
-| Garden | garden waste removal / collection / disposal dubai | [SERP] — usually means green waste; **not targeted** (§6) |
+| Garden | garden waste removal / collection / disposal dubai | [SERP] — green waste; confirmed 4 Dec 2026, reserved for the proposed garden-waste page (not the balcony page) |
 | E-waste | e waste dubai · e waste collection / disposal / recycling dubai · how to dispose electronic waste in dubai | [SERP] |
 | Bulky waste | bulky waste collection / removal dubai · dubai municipality bulky waste collection | [SERP] |
 | Decluttering | declutter service dubai | [SERP] — ambiguous (can mean professional organisers) |
@@ -114,8 +116,8 @@ Priority = (intent fit × the site can genuinely satisfy it × evidence strength
 
 | Keyword | Reason |
 |---|---|
-| garden waste removal dubai (green waste) | The page covers outdoor items, not cuttings or branches. Owner hasn't confirmed green waste. **Do not retarget the garden page.** |
-| construction waste / debris removal | Service not offered [AC: not on site] |
+| garden waste removal dubai on the balcony-and-garden page | That page covers outdoor items. Green waste (confirmed 4 Dec 2026) gets its own proposed page. **Do not retarget the balcony-and-garden page.** |
+| construction waste / debris removal (commercial claims) | Collection confirmed by the owner on 4 Dec 2026, but **DM C&D transport status is unconfirmed**: no licence or compliance claims, and commercial pages wait for that answer. Research: [KEYWORD-CLUSTER-MAP.md](../strategy/KEYWORD-CLUSTER-MAP.md) |
 | used furniture buyers / sell furniture dubai | Different intent (selling) |
 | furniture movers / office furniture movers dubai | Different intent (moving) |
 | scrap dealer / scrap rate dubai | Different intent (scrap buying) |

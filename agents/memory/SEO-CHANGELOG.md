@@ -15,16 +15,24 @@
 
 ---
 
-### 2026-12-04 — SEO documentation system created  (this commit, pushed: no)
+### 2026-12-04 — 30-day content strategy and publishing calendar (planning only)  (this commit, pushed: no)
+- Change: added `agents/strategy/` (strategy, 60-article calendar, cluster map, opportunity analysis, competitor gap analysis). Planned rows added to the keyword mapping and content registry; owner decisions recorded in project context and keyword research. **No website changes; no article written or published.**
+- Owner decisions (4 Dec 2026): all renovation debris is collected; garden green waste is collected; autocomplete research allowed; volumes to be added later from Keyword Planner.
+- Research: plugin `keyword_discover.py --autocomplete` (3 batches, ok); 93 Google autocomplete queries gl=ae (399 suggestions); 14 web searches (DM rules, green waste, e-waste, landfills, skips, permits, competitors). No volumes or difficulty data.
+- Verification: script check of all 60 primaries (unique; no clash with 35 owned/reserved keywords; no slug collisions; same-day pairs differ); internal doc links checked.
+- Follow-up: owner approval; Phase 0 (`confirmed` update, 3 service pages, DM C&D transport status); Keyword Planner export.
+
+### 2026-12-04 — SEO documentation system created  (`7a95f21`, pushed: yes)
 - Change: added `agents/standards/` (12 files), `agents/memory/` (4 files), `agents/README.md`, root `CLAUDE.md` pointer. No website changes.
 - URLs: none.
 - Verification: internal documentation links checked by script; facts cross-checked against the built site (`e49d344`) and `lib/` data.
 
-### 2026-12-04 — Contact form emails requests via Resend  (`e49d344`, pushed: **no**)
+### 2026-12-04 — Contact form emails requests via Resend  (`e49d344`, pushed: yes)
 - Change: `/api/contact` sends requests through the Resend HTTP API (no new dependency); settings in the env vars `RESEND_API_KEY`, `CONTACT_TO_EMAIL`, optional `CONTACT_FROM_EMAIL`; `.env.example` added (no values). An API key accidentally placed in `.env.example` was removed from the commit before any push (git history checked: 0 matches).
 - URLs: `/api/contact`, `/contact`.
 - Verification: lint, tsc, build; local tests: missing settings → 503 with phone fallback; validation 400s; honeypot; fake key → Resend 401 → 502; **real key (local `.env.local`) → 200, test email accepted by Resend** for the owner's inbox.
-- Follow-up: owner to add the env vars in Hostinger, then push; then a live test. Optional: verify the domain in Resend.
+- Live (4 Dec 2026, after push): validation works; a real send returns 503 "form isn't working" because `RESEND_API_KEY` / `CONTACT_TO_EMAIL` are not yet set in Hostinger.
+- Follow-up: owner to add the env vars in Hostinger and redeploy; then a live test send. Optional: verify the domain in Resend.
 
 ### 2026-12-04 — Downtown Dubai and Deira set to noindex  (`3236fc8`, pushed: yes)
 - Change: `indexable: false` (pages 87–90% similar to Business Bay). Owner decision.

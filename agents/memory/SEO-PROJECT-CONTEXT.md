@@ -15,6 +15,8 @@
 | Collection from inside | Any room, any floor, including high-rise apartments, using the building's service lift; customers don't need to bring items outside | Owner, 29 Nov 2026 | `confirmed.insideCollection`, `highRise`, `noNeedToBringOut` |
 | Disposal | Everything collected goes to authorised waste disposal or recycling facilities | Owner, 29 Nov 2026 | `confirmed.disposal` |
 | Electronics | Collected from homes and offices (TVs, computers, monitors, printers) | Owner, 29 Nov 2026 | `confirmed.electronics` |
+| Renovation debris | Collected: all renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, old kitchens and bathrooms | Owner, 4 Dec 2026 (chat answer) | **Not yet in `confirmed`** — add before publishing anything about it |
+| Green waste | Collected: garden green waste (cuttings, branches, palm fronds, grass) | Owner, 4 Dec 2026 (chat answer) | **Not yet in `confirmed`** — add before publishing anything about it |
 | Pricing | **Don't mention pricing yet** (owner decision) | Owner, 29 Nov 2026 | — |
 | Contact form recipient | Set via the `CONTACT_TO_EMAIL` environment variable (owner's inbox; not published) | Owner, 4 Dec 2026 | Hostinger env vars |
 
@@ -22,7 +24,7 @@
 
 Old furniture removal · Appliance removal · Household junk removal · Office clearance · Moving-out clearance · Balcony and garden junk removal.
 
-⚠ The `services` block in `lib/content.ts` is still marked **PROPOSED** in a code comment. The service list and item examples haven't been explicitly confirmed item by item. **Balcony and garden** = outdoor furniture and items, **not** green waste (not confirmed).
+⚠ The `services` block in `lib/content.ts` is still marked **PROPOSED** in a code comment. The service list and item examples haven't been explicitly confirmed item by item. **Balcony and garden** = outdoor furniture and items, **not** green waste. Green waste was confirmed by the owner on 4 Dec 2026 and is planned for its own page (`/services/garden-waste-removal`, not live).
 
 ## 3. Website architecture [AC]
 
@@ -69,7 +71,12 @@ Old furniture removal · Appliance removal · Household junk removal · Office c
 | Business story (who, why, since when) | About page (section hidden until set) | Not provided |
 | Real job / team photos | Images, trust | Not provided |
 | Service and item list sign-off | Remove the PROPOSED note | Not explicitly confirmed |
-| Green waste (cuttings, branches) | Garden page targeting | Not confirmed |
+| Green waste details: soil, tree trimming offered? | Garden-waste service page | Green waste itself confirmed 4 Dec 2026 |
+| DM registration/permit for construction & demolition waste transport (own or partner), disposal receipts | Debris service page, E-cluster articles | **Unanswered — blocks commercial debris claims** |
+| Excluded items (hazardous, asbestos, chemicals, paint, gas cylinders, loose batteries, tyres) | C7, A8, C6 articles; service pages | Unanswered |
+| Collected or not: AC units, water heaters, gym equipment, glass, artificial grass, hardscape (paving), flooring, infested furniture | 14 planned articles | Unanswered |
+| Bags supplied for debris? Dismantling offered (e.g. built-in wardrobes)? | D9, D11, renovation page | Unanswered |
+| Approval of the 30-day content plan | Article production | Pending (plan created 4 Dec 2026) |
 | Article publish dates | `date` on 3 posts | Not set |
 | Local detail for Business Bay, JLT, Deira, Downtown | Area differentiation | Not provided |
 | Google Business Profile URL | `sameAs`, local SEO | Not set up |

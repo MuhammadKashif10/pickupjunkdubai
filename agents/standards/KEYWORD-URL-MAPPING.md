@@ -62,14 +62,95 @@ All target "junk removal {area}" [Transactional, local]. Audience: residents and
 
 - **19 area pages are `noindex,follow`:** al-furjan, al-nahda, al-quoz, al-qusais, arabian-ranches, bur-dubai, **deira**, discovery-gardens, **downtown-dubai**, dubai-hills-estate, dubai-silicon-oasis, international-city, jumeirah, jumeirah-beach-residence, karama, motor-city, palm-jumeirah, sports-city, the-greens.
 - Deira and Downtown were made `noindex` on 4 Dec 2026 because they were 87–90% similar to Business Bay. To make an area indexable again, write a unique `intro`, set `indexable: true`, then add its row above.
-- **Planned articles (no page yet):** see [CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md#planned).
+- **Planned articles (no page yet):** see [Planned (not live)](#planned-not-live) below and [CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md#planned).
 
 ## Reserved and unassigned keywords
 
 | Keyword | Status | Note |
 |---|---|---|
 | junk removal dubai price / cost | Blocked | Needs confirmed pricing. Would go in home and service FAQs, not a new page. |
-| e-waste disposal dubai | Reserved for the appliance / office electronics sections | Don't create a separate page without the cannibalisation review |
+| e-waste disposal dubai | Reserved for the appliance / office electronics sections | Don't create a separate page without the cannibalisation review. Planned article C5 targets the informational "how to dispose electronic waste in dubai" and must not use this phrase as its title |
 | dubai municipality bulky waste vs private | Covered inside the furniture article | Don't create a separate comparison article (decided 29 Nov 2026) |
 | office clearance checklist | Reserved for the planned office article | Must link to the office service, not compete with it |
-| garden waste removal dubai | Excluded | Green waste not confirmed |
+| garden waste removal dubai (+ green waste removal / garden waste collection / garden waste disposal dubai) | Planned | Owner confirmed green waste on 4 Dec 2026. Reserved for the **proposed** `/services/garden-waste-removal`. The balcony-and-garden page keeps its target (don't retarget it) |
+| renovation waste removal dubai (+ kitchen removal dubai) | Planned | Owner confirmed renovation debris on 4 Dec 2026. Reserved for the **proposed** `/services/renovation-waste-removal`. "renovation removal" has no observed searches [SERP] |
+| debris removal dubai (+ construction waste removal dubai, rubble removal dubai) | Planned | Reserved for the **proposed** `/services/debris-removal`. Blocked for commercial claims until DM C&D transport status is confirmed |
+| waste removal dubai | Reserved, unassigned | Autocomplete is dominated by contracted waste management; decide after a UAE SERP check ([strategy §5](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#5-cluster-strategy)) |
+| skip hire dubai, post renovation cleaning dubai | Excluded | Not offered unless confirmed |
+
+## Planned (not live)
+
+> Added 4 Dec 2026 from the [30-day plan](../strategy/30-DAY-PUBLISHING-CALENDAR.md). **Awaiting owner approval. None of these URLs exist.** When a page goes live, move its row into the tables above with status `Implemented`.
+
+### Proposed service pages (Phase 0)
+
+| URL | Primary keyword | Secondary keywords | Intent | Status | Evidence |
+|---|---|---|---|---|---|
+| `/services/renovation-waste-removal` | renovation waste removal dubai | renovation debris removal, home renovation debris removal, kitchen removal dubai, renovation removal dubai | Transactional (homeowners) | Planned (needs approval + owner item list) | [SERP] |
+| `/services/debris-removal` | debris removal dubai | construction waste removal dubai, construction debris removal services, rubble removal dubai | Transactional (contractors, villa works) | Planned (blocked until DM C&D transport status confirmed) | [SERP] |
+| `/services/garden-waste-removal` | garden waste removal dubai | green waste removal dubai, garden waste collection dubai, garden waste disposal dubai, green waste collection dubai | Transactional | Planned (needs approval + owner item list) | [SERP] |
+
+### Planned articles (60)
+
+| Planned URL (ID) | Primary keyword | Secondary keywords | Intent | Target service | Status | Evidence |
+|---|---|---|---|---|---|---|
+| `/blog/how-to-choose-a-junk-removal-company-dubai` (A1) | how to choose a junk removal company in dubai | junk removal dubai reviews [SERP], junk removal companies dubai [S] | Commercial investigation | `/` | Planned | [S] |
+| `/blog/how-to-dispose-of-a-mattress-in-dubai` (A2) | how to dispose mattress in dubai | how to dispose old mattress in dubai [SERP], how to get rid of old mattress in dubai [SERP], where to throw away mattress [SERP] | Informational | `/services/furniture-removal` | Planned | [SERP] |
+| `/blog/furniture-with-bed-bugs-what-to-do-dubai` (A3) | disposing of furniture with bed bugs | how to get rid of bed bugs in dubai [SERP] (context only), bed bug mattress disposal [S] | Informational (problem-led) | `/services/furniture-removal` | Planned | [S] |
+| `/blog/clearing-a-loved-ones-home-dubai` (A4) | deceased estate clearance dubai | estate clearance dubai [S], clearing a parent's home [S] | Informational | `/services/moving-clear-outs` | Planned | [S] |
+| `/blog/what-happens-to-your-junk-after-collection-dubai` (A5) | what happens to junk after collection | does dubai recycle [SERP], dubai waste to energy [SERP] | Informational | `/` | Planned | [S] |
+| `/blog/moving-out-sale-dubai-sell-donate-clear` (A6) | moving out sale dubai | where to sell used furniture in dubai [SERP] | Informational / commercial | `/services/moving-clear-outs` | Planned | [SERP] |
+| `/blog/replacing-furniture-in-a-holiday-home-dubai` (A7) | holiday home furniture replacement dubai | holiday home refresh dubai [S] | Informational (B2B-leaning) | `/services/furniture-removal` | Planned | [S] |
+| `/blog/garage-clear-out-dubai-villa` (A8) | garage clear out dubai | villa storage clear out [S] | Informational | `/services/household-junk` | Planned | [S] |
+| `/blog/time-to-clear-your-storeroom` (A9) | storeroom declutter checklist | storeroom organisation apartment [S] | Informational | `/services/household-junk` | Planned | [S] |
+| `/blog/flood-damaged-furniture-disposal-dubai` (A10) | flood damaged furniture disposal dubai | water damaged furniture [S], wet carpet disposal [S] | Informational (problem-led) | `/services/furniture-removal` | Planned | [S] |
+| `/blog/how-to-prepare-for-a-junk-pickup` (A11) | how to prepare for junk removal | junk pickup checklist [S] | Informational (pre-conversion) | `/contact` | Planned | [S] |
+| `/blog/junk-removal-in-high-rise-buildings-dubai` (A12) | service lift booking dubai | move out permit dubai [SERP], junk removal apartment dubai [S] | Informational | `/` | Planned | [S] |
+| `/blog/how-junk-collection-works-dubai` (B1) | how does junk collection work | junk collection process [S] | Informational (pre-conversion) | `/` | Planned | [S] |
+| `/blog/dubai-municipality-bulky-waste-collection-guide` (B2) | dubai municipality bulky waste collection | dubai municipality bulky waste collection number [SERP], dubai municipality junk removal [SERP], free junk removal dubai municipality [SERP] | Informational / navigational | `/services/furniture-removal` | Planned | [SERP] |
+| `/blog/what-is-bulky-waste` (B3) | what is bulky waste | what happens to bulky waste [SERP], bulky waste examples [S] | Informational (definition) | `/services/furniture-removal` | Planned | [SERP] |
+| `/blog/office-clear-out-without-stopping-work` (B4) | office clearance checklist | office move clear out [S] | Informational (B2B) | `/services/office-clear-outs` | Planned | [S] |
+| `/blog/dispose-old-laptops-and-computers-securely-dubai` (B5) | how to dispose old laptops securely | data wiping before recycling [S], office it disposal dubai [S] | Informational | `/services/office-clear-outs` | Planned | [S] |
+| `/blog/how-to-clear-a-warehouse-dubai` (B6) | warehouse clear out | storage unit clear out dubai [S], warehouse clearance dubai [SERP — mostly "warehouse sale" intent] | Informational (B2B) | `/services/office-clear-outs` | Planned | [S] |
+| `/blog/closing-a-shop-clearing-fixtures-dubai` (B7) | shop closure clearance dubai | retail fixtures disposal [S] | Informational (B2B) | `/services/office-clear-outs` | Planned | [S] |
+| `/blog/clearing-a-rental-between-tenants-dubai` (B8) | landlord clearance between tenants dubai | abandoned furniture rental dubai [S] | Informational | `/services/moving-clear-outs` | Planned | [S] |
+| `/blog/how-to-dispose-of-gym-equipment-dubai` (B9) | gym equipment disposal dubai | treadmill disposal dubai [S] | Informational | `/services/furniture-removal` | Planned | [S] |
+| `/blog/outgrown-baby-and-kids-furniture-dubai` (B10) | what to do with old baby furniture | donate kids furniture dubai [S] | Informational | `/services/furniture-removal` | Planned | [S] |
+| `/blog/balcony-clutter-rules-dubai` (B11) | balcony rules dubai | balcony misuse fine dubai [S] | Informational | `/services/balcony-and-garden-junk` | Planned | [S] |
+| `/blog/movers-or-junk-removal-who-takes-leftovers-dubai` (B12) | movers vs junk removal | moving company dubai leftovers [S] | Commercial investigation | `/services/moving-clear-outs` | Planned | [S] |
+| `/blog/how-to-get-rid-of-garden-waste-dubai` (C1) | how to get rid of garden waste | free garden waste removal dubai [SERP], how to remove garden waste [SERP] | Informational | `/services/garden-waste-removal` | Planned | [SERP] |
+| `/blog/what-is-green-waste` (C2) | what is green waste | green waste examples [SERP], green waste rules [SERP] | Informational (definition) | `/services/garden-waste-removal` | Planned | [SERP] |
+| `/blog/palm-tree-frond-disposal-dubai` (C3) | palm tree waste disposal | palm frond removal dubai [S] | Informational | `/services/garden-waste-removal` | Planned | [S] |
+| `/blog/how-to-dispose-of-artificial-grass-dubai` (C4) | how to dispose artificial grass | artificial turf removal [S] | Informational | `/services/balcony-and-garden-junk` | Planned | [S] |
+| `/blog/how-to-dispose-of-electronic-waste-dubai` (C5) | how to dispose electronic waste in dubai | where to dispose electronic waste in dubai [SERP], e waste recycling in dubai [SERP], e waste dubai municipality [SERP] | Informational | `/services/appliance-removal` | Planned | [SERP] |
+| `/blog/where-to-dispose-batteries-dubai` (C6) | where to dispose batteries in dubai | how to dispose batteries in dubai [SERP], where to recycle batteries in dubai [SERP] | Informational | `/services/appliance-removal` | Planned | [SERP] |
+| `/blog/hazardous-household-waste-dubai` (C7) | hazardous household waste dubai | how to dispose paint dubai [S], gas cylinder disposal dubai [S] | Informational | `/` | Planned | [S] |
+| `/blog/waste-segregation-at-home-dubai` (C8) | waste segregation at home dubai | dubai two bins per home [S], green bin dubai [SERP] | Informational | `/` | Planned | [S] |
+| `/blog/dubai-landfill-closure-2027` (C9) | dubai landfills closure 2027 | dubai landfill free 2027 [SERP], al qusais landfill [SERP], dubai waste to energy plant [SERP] | Informational (news explainer) | `/` | Planned | [SERP] |
+| `/blog/waste-collection-company-or-junk-removal-dubai` (C10) | waste removal companies in dubai | waste collection companies in dubai [SERP], waste removal dubai [SERP] | Commercial investigation | `/` | Planned | [SERP] |
+| `/blog/recycling-centres-in-dubai` (C11) | recycling centres in dubai | recycling points dubai [S] | Informational | `/` | Planned | [S] |
+| `/blog/dubai-waste-management-law-explained` (C12) | dubai waste management law | law no 18 of 2024 dubai [S] | Informational | `/` | Planned | [S] |
+| `/blog/how-to-dispose-of-renovation-waste-dubai` (D1) | how to dispose of renovation waste | where to dump renovation waste [SERP], renovation waste disposal [SERP], renovation debris disposal [SERP] | Informational (pillar) | `/services/renovation-waste-removal` | Planned | [SERP] |
+| `/blog/clear-the-space-before-a-renovation` (D2) | clear room before renovation | prepare room for renovation [S] | Informational | `/services/household-junk` | Planned | [S] |
+| `/blog/old-kitchen-removal-what-to-do-dubai` (D3) | old kitchen cabinets disposal | kitchen removal dubai [SERP] (renovation page secondary), old worktop disposal [S] | Informational | `/services/renovation-waste-removal` | Planned | [S] |
+| `/blog/bathroom-renovation-waste-dubai` (D4) | bathroom renovation waste | old toilet disposal [S], vanity unit disposal [S] | Informational | `/services/renovation-waste-removal` | Planned | [S] |
+| `/blog/old-carpet-and-flooring-disposal-dubai` (D5) | old carpet disposal dubai | laminate flooring disposal [S], parquet removal waste [S] | Informational | `/services/renovation-waste-removal` | Planned | [S] |
+| `/blog/apartment-renovation-rules-dubai-waste` (D6) | apartment renovation rules dubai | renovation permit dubai [S], building management noc renovation [S] | Informational | `/services/renovation-waste-removal` | Planned | [S] |
+| `/blog/post-renovation-checklist-dubai` (D7) | post renovation checklist dubai | after renovation checklist [S] | Informational | `/services/renovation-waste-removal` | Planned | [S] |
+| `/blog/does-your-renovation-contractor-remove-debris` (D8) | renovation contractor debris removal | renovation contractors in dubai [SERP] (context) | Commercial investigation | `/services/renovation-waste-removal` | Planned | [S] |
+| `/blog/built-in-wardrobe-removal-dubai` (D9) | built in wardrobe removal | fitted wardrobe disposal [S] | Informational | `/services/renovation-waste-removal` | Planned | [S] |
+| `/blog/old-ac-and-water-heater-disposal-dubai` (D10) | old ac unit disposal dubai | water heater disposal dubai [S] | Informational | `/services/appliance-removal` | Planned | [S] |
+| `/blog/bagging-renovation-waste-what-goes-where` (D11) | renovation waste bags | renovation waste bin [SERP] | Informational | `/services/debris-removal` | Planned | [SERP] |
+| `/blog/declutter-before-selling-or-renting-dubai` (D12) | declutter home before selling dubai | prepare home for viewings dubai [S] | Informational | `/services/household-junk` | Planned | [S] |
+| `/blog/what-is-construction-debris` (E1) | what is construction debris | what is demolition waste [SERP], construction waste examples [SERP], what is considered rubble [SERP] | Informational (definition) | `/services/debris-removal` | Planned | [SERP] |
+| `/blog/construction-waste-disposal-dubai-rules` (E2) | construction waste disposal dubai | how to get rid of construction waste [SERP], construction waste management dubai [S] | Informational (pillar) | `/services/debris-removal` | Planned | [SERP] |
+| `/blog/how-to-dispose-of-rubble-dubai` (E3) | how to dispose of rubble | how to get rid of bricks and rubble [SERP], how to reuse concrete rubble [SERP] | Informational | `/services/debris-removal` | Planned | [SERP] |
+| `/blog/how-to-dispose-of-old-tiles` (E4) | how to dispose old tiles | where to dispose old tiles [SERP], how to recycle old tiles [SERP] | Informational | `/services/debris-removal` | Planned | [SERP] |
+| `/blog/gypsum-board-waste-disposal-dubai` (E5) | gypsum board disposal | false ceiling removal waste [S] | Informational | `/services/debris-removal` | Planned | [S] |
+| `/blog/skip-hire-or-junk-collection-dubai` (E6) | skip hire vs junk removal | skip hire dubai [SERP], skip bin dubai [SERP] | Commercial investigation | `/services/debris-removal` | Planned | [S] |
+| `/blog/illegal-dumping-fines-dubai` (E7) | illegal dumping fine dubai | dumping waste fine dubai [S] | Informational | `/services/debris-removal` | Planned | [S] |
+| `/blog/office-and-shop-strip-out-waste-dubai` (E8) | fit out strip out dubai | strip out waste removal [S] | Informational (B2B) | `/services/debris-removal` | Planned | [S] |
+| `/blog/site-clean-up-before-handover-dubai` (E9) | construction site clean up before handover dubai | construction handover checklist dubai [S] | Informational (B2B) | `/services/debris-removal` | Planned | [S] |
+| `/blog/construction-waste-recycling-dubai` (E10) | construction waste recycling dubai | recycled aggregate dubai [S] | Informational | `/services/debris-removal` | Planned | [S] |
+| `/blog/broken-glass-disposal-dubai` (E11) | broken glass disposal dubai | shower screen disposal [S], old window disposal [S] | Informational | `/services/debris-removal` | Planned | [S] |
+| `/blog/landscaping-debris-removal-dubai-villa` (E12) | landscaping debris removal | old paving stones disposal [S], garden hardscape removal [S] | Informational | `/services/debris-removal` | Planned | [S] |

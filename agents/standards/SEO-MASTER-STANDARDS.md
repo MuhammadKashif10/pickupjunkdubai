@@ -142,6 +142,7 @@ See the "To confirm" list in [../memory/SEO-PROJECT-CONTEXT.md](../memory/SEO-PR
 | [IMAGE-SEO-STANDARDS.md](IMAGE-SEO-STANDARDS.md) | Adding or replacing images |
 | [LOCAL-SEO-STANDARDS.md](LOCAL-SEO-STANDARDS.md) | Areas, business details, Google Business Profile |
 | [CONTENT-QUALITY-CHECKLIST.md](CONTENT-QUALITY-CHECKLIST.md) | Before publishing anything |
+| [../strategy/30-DAY-SEO-CONTENT-STRATEGY.md](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md) | 30-day content plan (with calendar, cluster map, analyses) |
 | [../memory/SEO-PROJECT-CONTEXT.md](../memory/SEO-PROJECT-CONTEXT.md) | Confirmed facts, architecture, constraints |
 | [../memory/COMPETITOR-RESEARCH.md](../memory/COMPETITOR-RESEARCH.md) | Competitor observations |
 | [../memory/CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md) | Every existing and planned page |

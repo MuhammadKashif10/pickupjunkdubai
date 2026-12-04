@@ -11,6 +11,8 @@ Before creating or changing any page, article, metadata, schema, internal link o
 3. `agents/memory/CONTENT-REGISTRY.md`, `agents/standards/KEYWORD-URL-MAPPING.md` and `agents/standards/KEYWORD-CANNIBALIZATION.md`
 4. `agents/memory/SEO-PROJECT-CONTEXT.md` for confirmed business facts and the "To confirm" list
 
+For planned content, follow `agents/strategy/30-DAY-PUBLISHING-CALENDAR.md` (only after the owner approves the plan).
+
 Then complete `agents/standards/CONTENT-QUALITY-CHECKLIST.md` and update the registry, mapping and `agents/memory/SEO-CHANGELOG.md`.
 
 ## Hard rules
