@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+# Environment files hold secrets (API keys) — never commit them.
+.env*
+!.env.example
+*.tsbuildinfo
+.DS_Store

@@ -1,0 +1,92 @@
+{
+  "01": {
+    "src": "/images/01-home-about.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Unwanted household items — a rattan chair, side table, boxes and a rolled rug — waiting by an apartment door"
+  },
+  "02": {
+    "src": "/images/02-about-team.webp",
+    "width": 896,
+    "height": 1200,
+    "alt": "Two people in work gloves lifting a cardboard box"
+  },
+  "03": {
+    "src": "/images/03-about-collection.webp",
+    "width": 896,
+    "height": 1200,
+    "alt": "An empty, cleared apartment room with afternoon light from a tall window"
+  },
+  "04": {
+    "src": "/images/04-moving-guide.webp",
+    "width": 1376,
+    "height": 768,
+    "alt": "A living room mid-move, with a covered sofa and stacked cardboard boxes"
+  },
+  "05": {
+    "src": "/images/05-blog-hand-back-keys.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Apartment keys on an empty kitchen counter"
+  },
+  "06": {
+    "src": "/images/06-blog-unwanted-furniture.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "An old armchair and side table alone in an empty room"
+  },
+  "07": {
+    "src": "/images/07-blog-office-clear-out.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Unused office desks, a chair and a filing cabinet by a window"
+  },
+  "08": {
+    "src": "/images/08-blog-storeroom.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "An open storeroom door showing shelves crowded with boxes"
+  },
+  "09": {
+    "src": "/images/09-blog-before-renovation.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "An empty room ready for renovation, with a drop cloth and masking tape"
+  },
+  "10": {
+    "src": "/images/10-service-furniture.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "An old sofa and a flat-packed wardrobe near an apartment door"
+  },
+  "11": {
+    "src": "/images/11-service-appliances.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "An old fridge and washing machine side by side"
+  },
+  "12": {
+    "src": "/images/12-service-household.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Boxes, a bag of old toys and a floor lamp gathered in a room corner"
+  },
+  "13": {
+    "src": "/images/13-service-office.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "An office chair and a dismantled desk beside a lift lobby"
+  },
+  "14": {
+    "src": "/images/14-service-moving.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "A half-empty apartment with packed boxes and a few unwanted items"
+  },
+  "15": {
+    "src": "/images/15-service-garden.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Old plastic chairs, plant pots and a parasol on an apartment balcony"
+  }
+}
