@@ -238,10 +238,10 @@ const areaData: AreaInput[] = [
   { name: 'Bur Dubai', kinds: ['apartments', 'offices'], nearby: ['Karama', 'Deira', 'Jumeirah'] },
   { name: 'Business Bay', kinds: ['apartments', 'offices'], nearby: ['Downtown Dubai', 'Al Quoz', 'Jumeirah'], indexable: true,
     intro: 'Business Bay is a district of office and apartment towers along the Dubai Water Canal.' },
-  { name: 'Deira', kinds: ['apartments', 'offices'], nearby: ['Bur Dubai', 'Karama', 'Al Qusais', 'Al Nahda'], indexable: true,
+  { name: 'Deira', kinds: ['apartments', 'offices'], nearby: ['Bur Dubai', 'Karama', 'Al Qusais', 'Al Nahda'], indexable: false, // hidden from Google: too similar to Business Bay; set true once it has its own local detail
     intro: 'Deira is one of Dubai’s oldest districts, with dense apartment buildings, shops and offices around Dubai Creek.' },
   { name: 'Discovery Gardens', kinds: ['apartments'], nearby: ['Al Furjan', 'Jumeirah Lake Towers'] },
-  { name: 'Downtown Dubai', kinds: ['apartments', 'offices'], nearby: ['Business Bay', 'Jumeirah', 'Al Quoz'], indexable: true,
+  { name: 'Downtown Dubai', kinds: ['apartments', 'offices'], nearby: ['Business Bay', 'Jumeirah', 'Al Quoz'], indexable: false, // hidden from Google: too similar to Business Bay; set true once it has its own local detail
     intro: 'Downtown Dubai is a district of high-rise apartments and offices around Burj Khalifa and Dubai Mall.' },
   { name: 'Dubai Hills Estate', kinds: ['villas', 'apartments'], nearby: ['Al Barsha', 'Al Quoz', 'Arabian Ranches'] },
   { name: 'Dubai Marina', kinds: ['apartments'], nearby: ['Jumeirah Beach Residence', 'Jumeirah Lake Towers', 'Palm Jumeirah', 'The Greens'], indexable: true,
