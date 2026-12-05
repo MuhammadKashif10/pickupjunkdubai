@@ -15,19 +15,30 @@
 
 ---
 
-### 2026-12-05 — Google UAE research, keyword plan PDF, home page, 2 service pages, area pages  (this commit, pushed: no)
+### 2026-12-05 — Day 1 articles: D1 renovation waste, C1 garden waste  (this commit, pushed: no)
+
+- **Published (locally):** `/blog/how-to-dispose-of-renovation-waste-dubai` (D1) and `/blog/how-to-get-rid-of-garden-waste-dubai` (C1), with `date: 2026-12-05`, after the owner approved the plan.
+- **Sources re-opened 5 Dec 2026 [AC, official]:** DM C&D waste collection and transportation guidelines v1.0 (22 Aug 2024); Dubai Law No. 18 of 2024 (issued 4 Sep 2024; Art. 6 dumping and open burning, Art. 20 fines up to AED 500,000 set by resolution); Executive Council Resolution No. 14 of 2015 (SN 7 C&D debris AED 5,000, SN 14 garden waste AED 1,000 — cited as "the 2015 schedule", readers told to check current amounts); DM free bulky waste release (12 Jul 2022; garden waste not mentioned).
+- **Could not open:** DM Technical Guidelines No. 4 (duty of care) and No. 10 (disposal of unwanted materials) — the URLs now serve the DM home page. Not cited.
+- **Business facts used:** `confirmed.renovationDebris`, `confirmed.greenWaste`, inside collection any room/floor, authorised disposal. No prices, speed, licence, hazardous-waste, soil or trimming claims.
+- **Links:** out to the renovation, appliance, garden-waste and balcony service pages, the furniture guide and /contact. In: renovation and garden-waste service pages (`related`), home "Helpful guides", /blog. Links to planned articles (D3, D6, D8, E2, E6, E7, C2, C3) will be added when those go live.
+- **Titles:** D1 seoTitle shortened to "How to Dispose of Renovation Waste" (54 characters with suffix).
+- **Checks:** lint, tsc, build (54 pages); both pages 200, one H1, canonical, BlogPosting JSON-LD; page_checks 0 findings; no overflow at 390/1366 px, no console errors; sitemap 25 URLs; internal links 0 broken.
+- **Image:** C1 reuses image 02 (gloves and box) until a real garden-waste photo exists.
+
+### 2026-12-05 — Google UAE research, keyword plan PDF, home page, 2 service pages, area pages  (`cf89185` + `859df54`, pushed 5 Dec 2026, live verified)
 - Research: 25 Google searches (`gl=ae&hl=en&pws=0`), People also ask and related searches recorded; 8 competitor pages crawled (Playwright). Findings: junk removal and junk collection share one SERP (home owns both); "renovation removal dubai" = demolition contractors (not targeted); "debris removal dubai" = general junk operators; area queries are led by operator area pages. [SERP]
 - Plan: new `agents/strategy/PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md` + `.pdf` (generated from the calendar's plan data). Calendar: E3, E4, D11 retargeted from the blocked debris page to the renovation page; blockers for D1/C1 updated. Topics, keywords, slugs and days unchanged. Validation: 30 days × 2, 12 per cluster, 60 unique primaries, 0 orphans; dependencies on unbuilt pages 24 → 10 (debris only).
 - Site (local, not deployed): `confirmed.renovationDebris` and `confirmed.greenWaste` added (owner answers of 4 Dec 2026). New `/services/renovation-waste-removal` and `/services/garden-waste-removal` (Service schema, sitemap, `llms.txt`, hub automatically). Home page rebuilt (intro, services, items we collect, how it works, reasons from confirmed facts, areas, published guides, 7 FAQs, CTA). Six indexable area pages: local geography paragraph, booking prompt, matching guides. Balcony ↔ garden-waste and household → guide links. `site.description` and `knowsAbout` updated.
 - URLs: `/`, `/services`, 2 new service pages, `/services/balcony-and-garden-junk`, `/services/household-junk`, 6 indexable area pages; all other area pages get the new services in their cards.
 - Verification: lint, `tsc`, production build pass; local checks — 42 routes 200, sitemap 23 URLs, 45 internal links / 0 broken, one H1 per page, canonicals correct, JSON-LD parses (LocalBusiness, WebSite, Service, BreadcrumbList, FAQPage), noindex kept on 19 areas, no horizontal overflow at 390 px and 1366 px, no console errors. Area similarity 58.0% → 51.3% average. Lab performance in [SEO-PERFORMANCE-TRACKING.md](../standards/SEO-PERFORMANCE-TRACKING.md#4-measurement-log).
 
-### 2026-12-05 — SEO documentation audit and finalisation  (`266538e`, pushed: no)
+### 2026-12-05 — SEO documentation audit and finalisation  (`266538e`, pushed 5 Dec 2026)
 - Change: documentation only. Added `agents/SEO-DOCUMENTATION-INDEX.md` (master index, reading order, dependencies) and `agents/standards/SEO-PERFORMANCE-TRACKING.md` (no tracking standard existed). Master standards: permanent 8-step rule (§3); plugin command table checked against the installed v2.7.1 skills (`/seo competitor-pages` corrected — it generates comparison pages, it doesn't research competitors; added `content-brief`, `sxo`, `drift`, `cluster` Audit Mode; `plan local-service`; `agentic` syntax). Article structure: step-by-step procedure for publishing planned articles. Schema: escape text corrected (`\u003c`). Cannibalisation, internal linking, AEO/GEO, local, service-page and keyword-research files updated for the planned pages and owner decisions. `agents/README.md` reduced to a pointer to the index (no duplicate lists).
 - Calendar: 31 links added so every planned article links to a service page and has at least one planned inbound link; each brief now lists "Linked from"; FAQ outline line aligned with the article template (no FAQ component). Topics, keywords, slugs and days unchanged.
 - Verification: calendar validator (30 days × 2, 12 per cluster, 60 unique primaries, none owned by a live page, approved CTA on all, 0 orphans); all internal doc links and anchors resolve; no planned item marked published.
 
-### 2026-12-04 — 30-day content strategy and publishing calendar (planning only)  (`c8ea777`, pushed: no)
+### 2026-12-04 — 30-day content strategy and publishing calendar (planning only)  (`c8ea777`, pushed 5 Dec 2026)
 - Change: added `agents/strategy/` (strategy, 60-article calendar, cluster map, opportunity analysis, competitor gap analysis). Planned rows added to the keyword mapping and content registry; owner decisions recorded in project context and keyword research. **No website changes; no article written or published.**
 - Owner decisions (4 Dec 2026): all renovation debris is collected; garden green waste is collected; autocomplete research allowed; volumes to be added later from Keyword Planner.
 - Research: plugin `keyword_discover.py --autocomplete` (3 batches, ok); 93 Google autocomplete queries gl=ae (399 suggestions); 14 web searches (DM rules, green waste, e-waste, landfills, skips, permits, competitors). No volumes or difficulty data.

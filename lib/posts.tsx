@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import type { ImageKey } from './content';
 
 /**
- * Blog posts. Only the first post has a written article.
+ * Blog posts. Posts with a body are published.
  * The others are SUGGESTED TOPICS: they are not published anywhere
  * (no page, no listing, not in the sitemap) until you add a `body`.
  */
@@ -138,6 +138,145 @@ export const posts: Post[] = [
           <li><strong>Worn out or broken</strong> — use the municipality’s service if your area is covered, or have it collected.</li>
           <li><strong>A lot of items, or a whole flat to clear</strong> — book a collection. When you’re moving out, see <Link href="/services/moving-clear-outs">moving-out house clearance</Link>.</li>
         </ul>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-dispose-of-renovation-waste-dubai',
+    title: 'How to dispose of renovation waste in Dubai',
+    seoTitle: 'How to Dispose of Renovation Waste',
+    excerpt: 'Rubble, tiles, plaster and old kitchen units: your options for disposing of renovation waste in Dubai, and what the rules say.',
+    topic: 'home',
+    image: '09',
+    date: '2026-12-05',
+    toc: [
+      { id: 'r1', label: 'Short answer' },
+      { id: 'r2', label: 'Types of renovation waste' },
+      { id: 'r3', label: 'Who is responsible: you or your contractor?' },
+      { id: 'r4', label: 'Check your building’s rules' },
+      { id: 'r5', label: 'Your options' },
+      { id: 'r6', label: 'Why you can’t just dump it' },
+      { id: 'r7', label: 'Where can I dump renovation waste?' },
+      { id: 'r8', label: 'Which option fits?' },
+    ],
+    body: (
+      <>
+        <p>To dispose of renovation waste in Dubai, have it collected and taken to an approved disposal or recycling facility, either by your contractor or by a waste collection service. Don’t leave rubble, tiles or old units by the bins or on the roadside: Dubai’s waste law bans dumping waste anywhere that isn’t designated for it.</p>
+        <p>This guide is for homeowners and tenants renovating a flat or villa. It covers the kinds of waste a renovation produces, who usually deals with it, and the options you have.</p>
+
+        <h2 id="r1">Short answer</h2>
+        <ul>
+          <li><strong>Ask your contractor first</strong> whether debris removal is included in the job.</li>
+          <li><strong>If it isn’t</strong>, book a collection for the rubble, tiles, plaster and old fittings.</li>
+          <li><strong>For a large project</strong>, a contractor or waste company may provide a container on site.</li>
+          <li><strong>Keep hazardous items separate</strong>, such as paint, solvents and anything you suspect contains asbestos.</li>
+          <li><strong>Never dump or burn it.</strong></li>
+        </ul>
+
+        <h2 id="r2">Types of renovation waste</h2>
+        <h3>Light waste</h3>
+        <p>Packaging, offcuts, old curtains and blinds, carpet, and the furniture you cleared out before the work started.</p>
+        <h3>Heavy waste</h3>
+        <p>Rubble, broken tiles, plaster, concrete pieces, old kitchen units and bathroom fittings such as basins, toilets and vanities. This is the part that bins and municipal bulky-waste services are not set up for.</p>
+        <h3>Hazardous waste</h3>
+        <p>Leftover paint, solvents, adhesives, some sealants and, in older buildings, materials that may contain asbestos. Keep these out of the general debris and ask your contractor or Dubai Municipality how they should be handled.</p>
+
+        <h2 id="r3">Who is responsible: you or your contractor?</h2>
+        <p>It depends on your agreement. Many contractors include debris removal; others leave it to you. Ask before the work starts, get the answer in writing, and ask where the debris will be taken.</p>
+        <p>Dubai Municipality’s technical guidelines on construction and demolition waste (version 1.0, dated 22 August 2024) say this waste should be transported by licensed waste management companies and delivered to an approved facility or proper disposal site. The same guidelines make the client or waste generator responsible for having containers ready at the collection point and giving the collector access. <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" rel="noopener noreferrer" target="_blank">Read the guidelines (PDF)</a>.</p>
+
+        <h2 id="r4">Check your building’s rules</h2>
+        <p>Buildings and communities set their own rules for renovation work, so check with your building or community management before you start. Ask:</p>
+        <ul>
+          <li>whether you need their approval for the work;</li>
+          <li>when the service lift can be used, and whether it needs to be booked or protected;</li>
+          <li>where debris may be stored while the work is going on;</li>
+          <li>which hours work and collections are allowed.</li>
+        </ul>
+
+        <h2 id="r5">Your options</h2>
+        <h3>Your contractor removes it</h3>
+        <p>The simplest route if it’s included in your contract. Confirm it covers everything, including the old units and fittings, not just the rubble.</p>
+        <h3>A container on site</h3>
+        <p>For a large villa project, a contractor or waste company may arrange a container. Check with your community management whether one can be placed outside your home, and for how long.</p>
+        <h3>A collection</h3>
+        <p>For a flat or a smaller job, a collection is often easier. We collect renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We collect from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> for what we collect.</p>
+        <p>If you’re replacing appliances as well, the old fridge or cooker can go in the same collection; see <Link href="/services/appliance-removal">appliance removal</Link>. For furniture you cleared out before the work, the options are in <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link>.</p>
+
+        <h2 id="r6">Why you can’t just dump it</h2>
+        <p>Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>, issued on 4 September 2024, bans dumping or leaving waste in public places or anywhere not designated for it, and bans disposing of waste by open burning. It allows fines of up to AED 500,000, with the specific violations and amounts set by a separate resolution.</p>
+        <p>The schedule of fines issued in 2015 (<a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20%2814%29%20of%202015.html" rel="noopener noreferrer" target="_blank">Executive Council Resolution No. 14 of 2015</a>) listed AED 5,000 for disposing of construction or demolition debris outside approved disposal sites. Amounts may have changed since the 2024 law, so check the current figure with Dubai Municipality.</p>
+
+        <h2 id="r7">Where can I dump renovation waste?</h2>
+        <p>You can’t dump it anywhere yourself. Renovation waste has to go to an approved disposal or recycling facility, carried by someone allowed to transport it. In practice, that means your contractor, a waste company or a collection service takes it there for you.</p>
+
+        <h2 id="r8">Which option fits?</h2>
+        <ul>
+          <li><strong>Removal is in your contract</strong>: let your contractor handle it, and confirm what’s included.</li>
+          <li><strong>A large villa project</strong>: ask about a container on site, and check with your community first.</li>
+          <li><strong>A flat, a smaller job, or debris left after the contractor has gone</strong>: book a collection.</li>
+        </ul>
+        <p>Have renovation debris to clear? <Link href="/contact">Tell us what needs to go</Link> and we’ll arrange the collection with you.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-get-rid-of-garden-waste-dubai',
+    title: 'How to get rid of garden waste in Dubai',
+    seoTitle: 'How to Get Rid of Garden Waste in Dubai',
+    excerpt: 'Cuttings, branches, palm fronds and grass: how to get rid of garden waste in Dubai, from your bin to composting and collection.',
+    topic: 'home',
+    image: '02',
+    date: '2026-12-05',
+    toc: [
+      { id: 'g1', label: 'Short answer' },
+      { id: 'g2', label: 'Small amounts: your bin' },
+      { id: 'g3', label: 'Bulk green waste: municipal and community options' },
+      { id: 'g4', label: 'A private collection' },
+      { id: 'g5', label: 'Why not to dump or burn it' },
+      { id: 'g6', label: 'Composting at home' },
+      { id: 'g7', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To get rid of garden waste in Dubai, put small amounts in your bin if your community allows it, and arrange a collection for larger loads of branches, palm fronds and grass. Never leave garden waste on the roadside or burn it: Dubai’s waste law bans both.</p>
+        <p>Villa gardens produce a lot of green waste, especially after a big trim. Here are the options, from the smallest jobs to the largest.</p>
+
+        <h2 id="g1">Short answer</h2>
+        <ul>
+          <li><strong>A few clippings</strong>: your household bin, if your community allows it.</li>
+          <li><strong>Bulk green waste</strong>: ask your community management and Dubai Municipality what they offer in your area.</li>
+          <li><strong>A big clear-up</strong>: book a collection.</li>
+          <li><strong>Leaves and soft cuttings</strong>: compost them at home.</li>
+        </ul>
+
+        <h2 id="g2">Small amounts: your bin</h2>
+        <p>Light clippings and a few leaves can often go in your household bin. Check your community’s rules first: some don’t want garden waste in general bins, and large branches can block a bin or stop it being emptied. Bag loose leaves and grass, and cut small branches to short lengths.</p>
+
+        <h2 id="g3">Bulk green waste: municipal and community options</h2>
+        <p>Dubai Municipality’s free bulky waste service is described, in its <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022 announcement</a>, as covering used household furniture, electrical appliances and electronics. That announcement does not mention garden waste, so ask Dubai Municipality whether green waste can be collected at your address before you rely on it.</p>
+        <p>Many villa communities have their own arrangements for garden waste, through community management or the landscaping contractor. Ask them what they collect, where it should be left, and when.</p>
+
+        <h2 id="g4">A private collection</h2>
+        <p>A collection makes sense after a big trim, when there’s more than your bin can take, or when you’d rather not deal with it yourself. We collect garden green waste, including cuttings, branches, palm fronds and grass, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/garden-waste-removal">garden waste removal</Link> for what we collect.</p>
+        <p>Clearing old outdoor furniture, pots or a broken parasol at the same time? See <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link>.</p>
+
+        <h2 id="g5">Why not to dump or burn it</h2>
+        <p>Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>, issued on 4 September 2024, bans dumping waste in public places or anywhere not designated for it, and bans disposing of waste by open burning.</p>
+        <p>The schedule of fines issued in 2015 (<a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20%2814%29%20of%202015.html" rel="noopener noreferrer" target="_blank">Executive Council Resolution No. 14 of 2015</a>) listed AED 1,000 for dumping tree or garden waste outside the places designated for it. Amounts may have changed since the 2024 law, so check the current figure with Dubai Municipality.</p>
+
+        <h2 id="g6">Composting at home</h2>
+        <p>Leaves, grass clippings and soft cuttings can be composted in a bin or a shaded corner of the garden. Mix green material such as grass with drier material such as dead leaves, keep the pile slightly damp, and turn it now and then.</p>
+        <p>Thick branches and palm fronds are tough and slow to break down, so they are usually better collected than composted.</p>
+
+        <h2 id="g7">Common questions</h2>
+        <h3>How do I get rid of garden waste in Dubai?</h3>
+        <p>Use your bin for small amounts if your community allows it, compost what you can, and arrange a collection for branches, palm fronds and larger loads.</p>
+        <h3>Is garden waste collection free in Dubai?</h3>
+        <p>Dubai Municipality’s free bulky waste service, as described in 2022, covers furniture, appliances and electronics, and doesn’t mention garden waste. Ask Dubai Municipality and your community management what is available at your address.</p>
+        <h3>Can I put branches in the bin?</h3>
+        <p>Small, cut-down branches may be fine if your community allows garden waste in household bins. Large branches and palm fronds can block bins, so arrange a collection for those.</p>
+        <p>Have a garden clear-up coming? <Link href="/contact">Tell us what needs to go</Link> and we’ll arrange the collection with you.</p>
       </>
     ),
   },

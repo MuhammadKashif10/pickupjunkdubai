@@ -55,7 +55,7 @@
 
 #### 1A · D1 — How to Dispose of Renovation Waste in Dubai
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Written 5 Dec 2026 (committed locally, not deployed) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/how-to-dispose-of-renovation-waste-dubai`
 - **Primary keyword:** how to dispose of renovation waste [SERP]
 - **Secondary keywords:** where to dump renovation waste [SERP] · renovation waste disposal [SERP] · renovation debris disposal [SERP]
@@ -82,7 +82,7 @@
 
 #### 1B · C1 — How to Get Rid of Garden Waste in Dubai
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Written 5 Dec 2026 (committed locally, not deployed) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/how-to-get-rid-of-garden-waste-dubai`
 - **Primary keyword:** how to get rid of garden waste [SERP]
 - **Secondary keywords:** free garden waste removal dubai [SERP] · how to remove garden waste [SERP]

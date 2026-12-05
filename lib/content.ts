@@ -212,6 +212,7 @@ export const services: Service[] = [
     related: [
       { before: 'Clearing furniture and boxes before the work starts? See ', href: '/services/household-junk', anchor: 'household junk removal', after: '.' },
       { before: 'Replacing the fridge or cooker too? See ', href: '/services/appliance-removal', anchor: 'appliance removal', after: '.' },
+      { before: 'Not sure who should remove the debris? Read ', href: '/blog/how-to-dispose-of-renovation-waste-dubai', anchor: 'how to dispose of renovation waste in Dubai', after: '.' },
     ],
   },
   {
@@ -258,6 +259,7 @@ export const services: Service[] = [
     },
     related: [
       { before: 'Old outdoor chairs, plant pots or a broken parasol? See ', href: '/services/balcony-and-garden-junk', anchor: 'balcony and garden junk removal', after: '.' },
+      { before: 'Bin, compost or collection? Read ', href: '/blog/how-to-get-rid-of-garden-waste-dubai', anchor: 'how to get rid of garden waste in Dubai', after: '.' },
     ],
   },
 ];
