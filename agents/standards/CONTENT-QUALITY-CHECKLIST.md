@@ -2,9 +2,10 @@
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
 > Complete **every** applicable item before publishing a new page or article, or a significant change. Paste the completed checklist into the commit message body or the report.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 ## A. Ownership and intent
+- [ ] Followed the permanent workflow in [SEO-MASTER-STANDARDS.md §3](SEO-MASTER-STANDARDS.md#3-mandatory-workflow-permanent-rule) (steps 1–8); planned articles: brief in the [calendar](../strategy/30-DAY-PUBLISHING-CALENDAR.md) checked, blockers cleared
 - [ ] Checked [CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md): this content doesn't already exist
 - [ ] Checked [KEYWORD-URL-MAPPING.md](KEYWORD-URL-MAPPING.md): the primary keyword isn't owned by another URL
 - [ ] Ran the [cannibalisation checklist](KEYWORD-CANNIBALIZATION.md#7-cannibalisation-audit-checklist)

@@ -1,7 +1,7 @@
 # Keyword Cannibalisation — Prevention Rules
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 Cannibalisation means two or more of our URLs compete for the same query **with the same intent**. Search engines then split signals or pick the wrong page.
 
@@ -51,6 +51,17 @@ For each competing pair, record:
 | `/services/office-clear-outs` vs `/services/furniture-removal` | Desks and chairs | Office owns office clearance; furniture stays about homes |
 | Business Bay vs JLT area pages | 86.6% similar | **Watch** — needs owner-provided local detail |
 | Deira / Downtown vs Business Bay | 87–90% similar | Resolved 4 Dec 2026: Deira and Downtown made `noindex,follow` |
+
+**Planned pairs (from the 30-day plan, not live yet) [S]** — resolutions to keep when building them; full list in [KEYWORD-CLUSTER-MAP.md §6](../strategy/KEYWORD-CLUSTER-MAP.md#6-cannibalisation-check-results):
+
+| Pair | Risk | Planned resolution |
+|---|---|---|
+| Proposed `/services/renovation-waste-removal` vs proposed `/services/debris-removal` | Highest: "renovation debris" fits both | Renovation = homeowners clearing renovation leftovers; debris = contractors and construction/demolition materials. **If a UAE SERP check shows the same results for both primaries, build one page instead of two** |
+| Proposed `/services/garden-waste-removal` vs `/services/balcony-and-garden-junk` | "Garden" on both | Garden-waste page = green waste; balcony page = outdoor furniture and items (unchanged, never retargeted) |
+| Planned C5 (e-waste article) vs `/services/appliance-removal` | E-waste | Article = "how to dispose electronic waste in dubai"; appliance page keeps the commercial "e-waste disposal dubai" |
+| Planned A2 (mattress article) vs `/services/furniture-removal` | Mattress | Article = "how to dispose mattress in dubai"; service keeps "mattress disposal dubai" |
+| Planned B2 (municipal guide) vs `/blog/furniture-you-no-longer-need` | Municipal option | B2 = how to request the municipal service; the private-vs-municipal comparison stays in the furniture article (decided 29 Nov 2026) |
+| Planned D1 vs planned E2 | Renovation vs construction waste disposal | D1 = homeowners; E2 = rules for contractors and building works |
 
 ## 5. Resolving competing pages — decision rules
 

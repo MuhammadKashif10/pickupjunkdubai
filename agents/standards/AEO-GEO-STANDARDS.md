@@ -1,7 +1,7 @@
 # AEO and GEO Standards — Answer Engines and Generative Search
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 **AEO** (answer engine optimisation): making content easy to lift as a direct answer (featured snippets, voice and AI answers).
 **GEO** (generative engine optimisation): making the business and its content clear, consistent and trustworthy, so AI systems describe it accurately.
@@ -32,6 +32,7 @@
 | Collects | Furniture, appliances, electronics, household clutter, office items, moving-out leftovers, balcony and garden items | `services` |
 | How | From inside, any room and floor, using the building's service lift | `confirmed.insideCollection` |
 | Where items go | Authorised waste disposal or recycling facilities | `confirmed.disposal` |
+| Pending (owner-confirmed 4 Dec 2026, **not yet in `confirmed`**) | Renovation debris; garden green waste | [SEO-PROJECT-CONTEXT.md](../memory/SEO-PROJECT-CONTEXT.md#1-confirmed-business-information-ac) — add to `confirmed` before any page, schema or `llms.txt` mentions them |
 
 Always describe the business with these exact facts. Never add "eco-friendly", "we recycle everything", "free" (about our service), "same-day", "24/7", "licensed" or "insured" unless they're confirmed and added to `confirmed`.
 

@@ -2,7 +2,7 @@
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
 > **Check this file before creating any page or changing any title, H1 or target.**
-> Last reviewed: 4 Dec 2026. Titles taken from the built site (commit `e49d344`).
+> Last reviewed: 5 Dec 2026 (documentation audit). Titles taken from the built site (commit `e49d344`).
 
 ## Rules
 
@@ -71,7 +71,7 @@ All target "junk removal {area}" [Transactional, local]. Audience: residents and
 | junk removal dubai price / cost | Blocked | Needs confirmed pricing. Would go in home and service FAQs, not a new page. |
 | e-waste disposal dubai | Reserved for the appliance / office electronics sections | Don't create a separate page without the cannibalisation review. Planned article C5 targets the informational "how to dispose electronic waste in dubai" and must not use this phrase as its title |
 | dubai municipality bulky waste vs private | Covered inside the furniture article | Don't create a separate comparison article (decided 29 Nov 2026) |
-| office clearance checklist | Reserved for the planned office article | Must link to the office service, not compete with it |
+| office clearance checklist | Reserved for the planned office article (B4, `/blog/office-clear-out-without-stopping-work`) | Must link to the office service, not compete with it |
 | garden waste removal dubai (+ green waste removal / garden waste collection / garden waste disposal dubai) | Planned | Owner confirmed green waste on 4 Dec 2026. Reserved for the **proposed** `/services/garden-waste-removal`. The balcony-and-garden page keeps its target (don't retarget it) |
 | renovation waste removal dubai (+ kitchen removal dubai) | Planned | Owner confirmed renovation debris on 4 Dec 2026. Reserved for the **proposed** `/services/renovation-waste-removal`. "renovation removal" has no observed searches [SERP] |
 | debris removal dubai (+ construction waste removal dubai, rubble removal dubai) | Planned | Reserved for the **proposed** `/services/debris-removal`. Blocked for commercial claims until DM C&D transport status is confirmed |

@@ -4,7 +4,7 @@ Next.js 15 website for a Dubai junk removal business, deployed on Hostinger from
 
 ## SEO and content work — mandatory
 
-Before creating or changing any page, article, metadata, schema, internal link or image, read and follow:
+Before creating or changing any page, article, metadata, schema, internal link or image, read and follow (full list, reading order and dependencies: `agents/SEO-DOCUMENTATION-INDEX.md`):
 
 1. `agents/standards/SEO-MASTER-STANDARDS.md` (workflow, evidence labels, verification rules)
 2. The relevant file(s) in `agents/standards/`

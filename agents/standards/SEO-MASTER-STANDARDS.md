@@ -1,7 +1,7 @@
 # SEO Master Standards — Pickup Junk Dubai
 
 > **Read this file first** before any SEO, content, metadata, schema or page work on this project.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit). Full list of documents and reading order: [../SEO-DOCUMENTATION-INDEX.md](../SEO-DOCUMENTATION-INDEX.md).
 
 Website: https://pickupjunkdubai.com · Repo: this folder (Next.js 15 App Router) · Hosting: Hostinger Node.js web app, auto-deploys from GitHub `main`.
 
@@ -28,30 +28,31 @@ Website: https://pickupjunkdubai.com · Repo: this folder (Next.js 15 App Router
 3. **No thin or doorway pages.** An area page is indexable only when it has its own written intro. Duplicate or near-duplicate pages stay `noindex,follow`.
 4. **Trust beats volume.** Only confirmed facts go on the site. Unconfirmed FAQs stay hidden.
 5. **Off-site matters as much as on-site.** [SERP] The results for "junk removal Dubai" are dominated by portals (Property Finder, Dubizzle, Bayut) and news sites. A Google Business Profile, directory listings and reviews are needed alongside on-page work. See [LOCAL-SEO-STANDARDS.md](LOCAL-SEO-STANDARDS.md).
-6. **Measure before re-targeting.** Get UAE volumes from Google Keyword Planner and data from Search Console before changing priorities based on how much something is searched.
+6. **Measure before re-targeting.** Get UAE volumes from Google Keyword Planner and data from Search Console before changing priorities based on how much something is searched. See [SEO-PERFORMANCE-TRACKING.md](SEO-PERFORMANCE-TRACKING.md).
+7. **Five keyword themes (owner brief, 4 Dec 2026):** junk removal Dubai, Dubai junk collection, waste removal, renovation removal, debris removal. The plan to grow them is in [../strategy/30-DAY-SEO-CONTENT-STRATEGY.md](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md). It is **planned, awaiting approval**; renovation, debris and green-waste pages need Phase 0 (owner facts in `confirmed`, new service pages) first.
 
 ---
 
-## 3. Mandatory workflow (every time content is created or optimised)
+## 3. Mandatory workflow (permanent rule)
 
-1. Read **this file**.
-2. Read the relevant specialist standards (table in §9).
-3. Review [../memory/CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md): does the content already exist or is it planned?
-4. Review [KEYWORD-URL-MAPPING.md](KEYWORD-URL-MAPPING.md): who owns the keyword?
-5. Check [KEYWORD-CANNIBALIZATION.md](KEYWORD-CANNIBALIZATION.md) and run its checklist.
-6. Verify search intent and the evidence for the keyword (label it).
-7. Prepare the content following [CONTENT-ARTICLE-STRUCTURE.md](CONTENT-ARTICLE-STRUCTURE.md) or [SERVICE-PAGE-STRUCTURE.md](SERVICE-PAGE-STRUCTURE.md).
-8. Run the relevant Claude SEO audits (§4) and the build checks (§7).
-9. Complete [CONTENT-QUALITY-CHECKLIST.md](CONTENT-QUALITY-CHECKLIST.md).
-10. Update the [content registry](../memory/CONTENT-REGISTRY.md), the [keyword mapping](KEYWORD-URL-MAPPING.md) and the [changelog](../memory/SEO-CHANGELOG.md).
+**This rule applies to every future content session, without exception.** Before creating or optimising any page or article, Claude **MUST**:
 
-**No new page or article may be created without steps 3–5.** If a keyword is already owned, improve the owning page instead.
+1. **Read this file** (SEO-MASTER-STANDARDS.md).
+2. **Read the relevant specialist standards** (routing table in [../SEO-DOCUMENTATION-INDEX.md](../SEO-DOCUMENTATION-INDEX.md#2-quick-routing-by-task)), plus [../memory/SEO-PROJECT-CONTEXT.md](../memory/SEO-PROJECT-CONTEXT.md) for confirmed facts.
+3. **Check [../memory/CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md):** does the content already exist, or is it planned (and with which slug and keyword)?
+4. **Check [KEYWORD-URL-MAPPING.md](KEYWORD-URL-MAPPING.md):** who owns the keyword (live, reserved or planned)?
+5. **Check [KEYWORD-CANNIBALIZATION.md](KEYWORD-CANNIBALIZATION.md)** and run its checklist.
+6. **Follow the appropriate content structure:** [CONTENT-ARTICLE-STRUCTURE.md](CONTENT-ARTICLE-STRUCTURE.md) (articles; planned articles also follow their brief in the [calendar](../strategy/30-DAY-PUBLISHING-CALENDAR.md)) or [SERVICE-PAGE-STRUCTURE.md](SERVICE-PAGE-STRUCTURE.md) (service pages). Verify search intent and label the keyword evidence.
+7. **Complete [CONTENT-QUALITY-CHECKLIST.md](CONTENT-QUALITY-CHECKLIST.md)**, including the relevant Claude SEO checks (§4) and the build checks (§7).
+8. **Update the registry and changelog after implementation** — [content registry](../memory/CONTENT-REGISTRY.md), [keyword mapping](KEYWORD-URL-MAPPING.md) and [changelog](../memory/SEO-CHANGELOG.md).
+
+**No new page or article may be created without steps 3–5.** If a keyword is already owned, improve the owning page instead. If a step can't be completed (missing owner fact, missing official source), stop that item and report it; don't work around it. The final report must state that steps 1–8 were followed, or which one wasn't and why.
 
 ---
 
 ## 4. Using the Claude SEO plugin (v2.7.1)
 
-Plugin skills load only in a Claude Code session started **after** the install. If `/seo` commands are not available, run the same bundled scripts directly (path below), and **say so in the report**. Never claim a skill, agent or external integration was used if it wasn't.
+Plugin skills load only in a Claude Code session started **after** the install (they were available from 5 Dec 2026). If `/seo` commands are not available, run the same bundled scripts directly (path below), and **say so in the report**. Never claim a skill, agent or external integration was used if it wasn't. Commands below were checked against the installed v2.7.1 skill list on 5 Dec 2026.
 
 | Task | Skill / command | Direct script fallback (`claude-seo run <script>`) |
 |---|---|---|
@@ -59,15 +60,19 @@ Plugin skills load only in a Claude Code session started **after** the install. 
 | Full-site audit | `/seo audit https://pickupjunkdubai.com` | `crawl_site.py`, `render_page.py`, `sitemap_discovery.py`, `keyword_discover.py` |
 | One page | `/seo page <url>` | `page_checks.py --url <url>` or `--file .next/server/app/<route>.html --base-url <url>` |
 | Technical | `/seo technical <url>` | `transport_check.py`, `preload_check.py` |
-| Content and E-E-A-T | `/seo content <url>`, `/seo content-brief <topic>` | `content_quality.py`, `metadata_template.py` |
+| Content and E-E-A-T | `/seo content <url>` (also cleans AI-typical phrasing in drafts) | `content_quality.py`, `metadata_template.py` |
+| Article brief before writing | `/seo content-brief <topic or url>` (start from the calendar brief) | — |
+| Search-intent / page-type mismatch | `/seo sxo <url>` | — |
 | Schema | `/seo schema <url>` | — |
 | Sitemap | `/seo sitemap <url>` | `sitemap_discovery.py` |
 | Images | `/seo images <url>` | `analyze_visual.py` |
 | Local | `/seo local <url>`, `/seo maps` (DataForSEO only) | — |
-| AI search | `/seo geo <url>`, `/seo agentic audit <url>` | `agentic_check.py` |
-| Keywords and clusters | `/seo cluster <seed>`, `/seo plan local` | `keyword_discover.py` (`--autocomplete` only with the owner's consent) |
-| Competitors | `/seo competitor-pages` | — |
-| Google data | `/seo google …` (needs Google API setup) | `pagespeed_check.py` (needs an API key; the keyless quota fails) |
+| AI search | `/seo geo <url>`, `/seo agentic <url>` (default mode = audit) | `agentic_check.py` |
+| Keywords and clusters | `/seo cluster <seed>` (SERP-overlap clustering; its Audit Mode adds PAA questions, a competitor snapshot and a content-gap matrix), `/seo plan local-service` | `keyword_discover.py` (`--autocomplete` only with the owner's consent; the owner agreed on 4 Dec 2026 for generic seed keywords) |
+| Competitor research | `/seo cluster` Audit Mode (competitor snapshot, gaps) and `/seo sxo <url>`; crawl a competitor with `crawl_site.py` | `crawl_site.py`, `render_page.py` |
+| Comparison pages ("X vs Y", "alternatives") | `/seo competitor-pages` — **generates comparison pages; not a research tool.** Not used on this site (no competitor-name targeting) | — |
+| Google data (GSC, CrUX, GA4, indexing) | `/seo google …` (needs Google API setup — not connected) | `pagespeed_check.py` (needs an API key; the keyless quota fails) |
+| Regression monitoring | `/seo drift baseline <url>` before a deploy, `/seo drift compare <url>` after | — |
 | Screenshots and mobile | `/seo audit` visual stage | `capture_screenshot.py --viewport mobile` |
 
 - **Script path (Windows):** `bash ~/.claude/plugins/cache/agricidaniel-claude-seo/claude-seo/2.7.1/scripts/claude-seo run <script>.py …`. Python 3.14 is at `C:\Users\DELL\AppData\Local\Python\bin`.
@@ -129,6 +134,8 @@ See the "To confirm" list in [../memory/SEO-PROJECT-CONTEXT.md](../memory/SEO-PR
 
 ## 9. Document index
 
+The complete, maintained list (purpose, location, when to read, dependencies) is [../SEO-DOCUMENTATION-INDEX.md](../SEO-DOCUMENTATION-INDEX.md). Summary:
+
 | File | Use when |
 |---|---|
 | [KEYWORD-RESEARCH.md](KEYWORD-RESEARCH.md) | Researching or prioritising keywords |
@@ -142,6 +149,7 @@ See the "To confirm" list in [../memory/SEO-PROJECT-CONTEXT.md](../memory/SEO-PR
 | [IMAGE-SEO-STANDARDS.md](IMAGE-SEO-STANDARDS.md) | Adding or replacing images |
 | [LOCAL-SEO-STANDARDS.md](LOCAL-SEO-STANDARDS.md) | Areas, business details, Google Business Profile |
 | [CONTENT-QUALITY-CHECKLIST.md](CONTENT-QUALITY-CHECKLIST.md) | Before publishing anything |
+| [SEO-PERFORMANCE-TRACKING.md](SEO-PERFORMANCE-TRACKING.md) | Measuring and reporting results |
 | [../strategy/30-DAY-SEO-CONTENT-STRATEGY.md](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md) | 30-day content plan (with calendar, cluster map, analyses) |
 | [../memory/SEO-PROJECT-CONTEXT.md](../memory/SEO-PROJECT-CONTEXT.md) | Confirmed facts, architecture, constraints |
 | [../memory/COMPETITOR-RESEARCH.md](../memory/COMPETITOR-RESEARCH.md) | Competitor observations |

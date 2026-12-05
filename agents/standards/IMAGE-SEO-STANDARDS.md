@@ -1,7 +1,7 @@
 # Image SEO Standards
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 ## 1. Current setup [AC]
 

@@ -1,7 +1,7 @@
 # Service Page Structure — Commercial Pages
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 All six service pages are generated from the `services` array in `lib/content.ts` by `app/services/[slug]/page.tsx` [AC]. **Change content in `lib/content.ts`, not in the page template.** A new service needs owner confirmation that the business offers it, plus a cannibalisation review.
 
@@ -48,6 +48,10 @@ All six service pages are generated from the `services` array in `lib/content.ts
 - **CTA:** "Request a collection" + WhatsApp; no urgency or discount language.
 - **Don't duplicate blog content.** A service page can answer a short question in one paragraph and link to the guide. It must not reproduce step-by-step guides.
 - **Don't duplicate other service pages.** Overlapping items are fine only when incidental (see cannibalisation §4).
+
+## Proposed new services (planned, not live)
+
+Three pages are proposed in the [30-day strategy, Phase 0](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#4-phase-0--prerequisites-before-day-1): renovation waste removal, debris removal and garden waste removal. Owner confirmed on 4 Dec 2026 that renovation debris and green waste are collected; that must be added to `confirmed` first. **The debris page must not make licence, permit or compliance claims** until the owner confirms Dubai Municipality registration for construction and demolition waste transport. Proposed primaries are in [KEYWORD-URL-MAPPING.md](KEYWORD-URL-MAPPING.md#planned-not-live).
 
 ## Adding a new service (only with owner confirmation)
 

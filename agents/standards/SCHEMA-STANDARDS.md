@@ -1,9 +1,9 @@
 # Structured Data (Schema.org) Standards
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
-All JSON-LD is built in **`lib/schema.ts`** and rendered by **`components/JsonLd.tsx`**, which escapes `<` as `<` [AC]. Never hand-write JSON-LD in a page. Add a builder to `lib/schema.ts`.
+All JSON-LD is built in **`lib/schema.ts`** and rendered by **`components/JsonLd.tsx`**, which escapes `<` as `\u003c` [AC]. Never hand-write JSON-LD in a page. Add a builder to `lib/schema.ts`.
 
 ## 1. Current implementation [AC, verified on the live site 4 Dec 2026]
 
@@ -29,6 +29,8 @@ All JSON-LD is built in **`lib/schema.ts`** and rendered by **`components/JsonLd
 8. **Deprecated or unsuitable types:** don't use `HowTo` (rich result retired). Check the plugin reference `skills/seo-schema/references/deprecated-types-2024-2026.md` before adding a type.
 9. **Type choice:** `LocalBusiness` is kept deliberately. No schema.org subtype fits junk removal for both homes and offices exactly. Changing the type needs a documented reason.
 10. **Blog dates:** `datePublished` / `dateModified` only from real `date` / `updated` values. Never default to "today".
+
+**Planned changes [S]:** each new service added to `services` in `lib/content.ts` (e.g. the three proposed in the [30-day strategy](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#4-phase-0--prerequisites-before-day-1)) automatically gets a `Service` block and joins `hasOfferCatalog`. Its `description` must contain only confirmed facts (no licence or compliance claims for debris until confirmed). Articles keep using BlogPosting only; no FAQPage for articles unless the article template gets an FAQ component (code change, owner approval).
 
 ## 3. Adding or changing schema
 

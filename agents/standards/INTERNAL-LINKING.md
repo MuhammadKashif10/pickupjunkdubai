@@ -1,7 +1,7 @@
 # Internal Linking Standards
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 ## 1. Hub and spoke model [AC: current architecture]
 
@@ -34,7 +34,9 @@ Header/footer: Services, Areas, About, Blog, Contact on every page.
 - appliance-removal ↔ household-junk
 - Every article → its service(s) and the other articles
 
-Gaps [S]: office-clear-outs, appliance-removal and balcony-and-garden-junk have no article yet. Don't link them to off-topic articles just to add links.
+Gaps [S]: office-clear-outs, appliance-removal and balcony-and-garden-junk have no article yet. Don't link them to off-topic articles just to add links. The 30-day plan fills these gaps (e.g. B4 → office, C5 → appliance, B11 → balcony) once published.
+
+**Planned content [S]:** every brief in the [calendar](../strategy/30-DAY-PUBLISHING-CALENDAR.md) lists its outgoing links and the planned articles that link to it ("Linked from"; validated 5 Dec 2026: every planned article links to a service page and has at least one planned inbound link). Rules: link only to **live** URLs; links to proposed service pages wait until those pages exist; when an article goes live, add the "Linked from" links in articles already published. Pillars: D1 (renovation), E2 (debris), C1 (garden waste), B2 (municipal service) — each proposed service page should link down to its pillar once both are live.
 
 ## 3. Location links
 

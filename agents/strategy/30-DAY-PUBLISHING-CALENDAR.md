@@ -1,6 +1,6 @@
 # 30-Day Publishing Calendar — 60 Planned Articles
 
-> Strategy file. **Status of every article: PLANNED — not written, not published.** Created 4 Dec 2026. Awaiting owner approval.
+> Strategy file. **Status of every article: PLANNED — not written, not published.** Created 4 Dec 2026; links revised 5 Dec 2026 (documentation audit). Awaiting owner approval.
 > Read first: [30-DAY-SEO-CONTENT-STRATEGY.md](30-DAY-SEO-CONTENT-STRATEGY.md) (prerequisites, rules, cadence), [KEYWORD-CLUSTER-MAP.md](KEYWORD-CLUSTER-MAP.md) (keyword ownership) and [CONTENT-ARTICLE-STRUCTURE.md](../standards/CONTENT-ARTICLE-STRUCTURE.md) (template).
 > "Day 1" = the first publishing day after approval **and** after the Phase 0 prerequisites are done. Days are relative; record real dates in the registry when each article goes live.
 
@@ -9,7 +9,8 @@
 1. Take the next unpublished article in day order. Check its **Blockers / checks** line first: if an owner confirmation or official source is missing, skip to the next ready article and note it in the changelog.
 2. Re-check the sources (they are dated 4 Dec 2026) and the live SERP for the primary keyword. Labels: [AC] confirmed · [SERP] observed in search · [S] suggested/unverified. **No search volumes exist yet** — see the strategy file.
 3. Write to the article template, complete the [quality checklist](../standards/CONTENT-QUALITY-CHECKLIST.md), add internal links, then update [CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md), [KEYWORD-URL-MAPPING.md](../standards/KEYWORD-URL-MAPPING.md) (move the row from Planned to Articles) and [SEO-CHANGELOG.md](../memory/SEO-CHANGELOG.md).
-4. Links to `PROPOSED` service pages may only be added once those pages are live.
+4. Links to `PROPOSED` service pages may only be added once those pages are live. Links to planned articles are added only once the target article is live. When an article is published, also add the links listed under **Linked from** in articles that are already live (orphan prevention).
+5. Full step-by-step procedure: [CONTENT-ARTICLE-STRUCTURE.md — Publishing a planned article](../standards/CONTENT-ARTICLE-STRUCTURE.md#publishing-a-planned-article-from-the-calendar).
 
 **Source keys** used below are listed at the end of this file. **Service keys:** RW = `/services/renovation-waste-removal` (proposed) · DB = `/services/debris-removal` (proposed) · GW = `/services/garden-waste-removal` (proposed).
 
@@ -68,9 +69,10 @@
   - H2: Building rules (check with management)
   - H2: Options: contractor removal, skip, collection
   - H2: Why you can't just dump it (link E7)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of renovation waste in Dubai? · Where can I dump renovation waste? · Does my contractor have to remove the debris?
-- **Internal links:** `/services/renovation-waste-removal`, `/services/debris-removal`, D8 `/blog/does-your-renovation-contractor-remove-debris`, E7 `/blog/illegal-dumping-fines-dubai`, E2 `/blog/construction-waste-disposal-dubai-rules`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, `/services/debris-removal`, D8 `/blog/does-your-renovation-contractor-remove-debris`, E7 `/blog/illegal-dumping-fines-dubai`, E2 `/blog/construction-waste-disposal-dubai-rules`, D3 `/blog/old-kitchen-removal-what-to-do-dubai`, E6 `/blog/skip-hire-or-junk-collection-dubai`, D6 `/blog/apartment-renovation-rules-dubai-waste`
+- **Linked from (planned articles):** D2, D3, D6, D8, D11, E2, E6; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Options list; PAA "where to dump renovation waste"
 - **GEO:** DM C&D guideline and duty of care cited
@@ -94,9 +96,10 @@
   - H2: A private collection
   - H2: Why not to dump it (link E7)
   - H2: Composting at home
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I get rid of garden waste in Dubai? · Is garden waste collection free in Dubai? · Can I put branches in the bin?
-- **Internal links:** `/services/garden-waste-removal`, C2 `/blog/what-is-green-waste`, C3 `/blog/palm-tree-frond-disposal-dubai`, E7 `/blog/illegal-dumping-fines-dubai`
+- **Internal links (from this article):** `/services/garden-waste-removal`, C2 `/blog/what-is-green-waste`, C3 `/blog/palm-tree-frond-disposal-dubai`, E7 `/blog/illegal-dumping-fines-dubai`
+- **Linked from (planned articles):** C2, C3, E7; also from its target service page's `related` list once published
 - **Target service page:** `/services/garden-waste-removal` (Garden & green waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Options list; PAA "how to get rid of garden waste"
 - **GEO:** DM and community schemes with dates
@@ -122,9 +125,10 @@
   - H2: Disposal permits (current official system — verify)
   - H2: Choosing a transporter: ask for registration and receipts
   - H2: Penalties (Law No. 18 of 2024 — verify)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of construction waste in Dubai? · Who can transport construction waste? · Do I need a permit?
-- **Internal links:** `/services/debris-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, E7 `/blog/illegal-dumping-fines-dubai`, C12 `/blog/dubai-waste-management-law-explained`
+- **Internal links (from this article):** `/services/debris-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, E7 `/blog/illegal-dumping-fines-dubai`, C12 `/blog/dubai-waste-management-law-explained`
+- **Linked from (planned articles):** C12, D1, E1, E7, E9; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Contact Us
 - **AEO:** Steps + PAA
 - **GEO:** Primary DM and legal sources
@@ -151,9 +155,10 @@
   - H2: Preparing a mattress for collection
   - H2: What happens to old mattresses
   - H2: FAQ
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Can I leave a mattress next to the building bin? · Does Dubai Municipality collect mattresses? · Can I donate a used mattress in Dubai?
-- **Internal links:** `/services/furniture-removal`, `/blog/furniture-you-no-longer-need`, A3 `/blog/furniture-with-bed-bugs-what-to-do-dubai`, B2 `/blog/dubai-municipality-bulky-waste-collection-guide`
+- **Internal links (from this article):** `/services/furniture-removal`, `/blog/furniture-you-no-longer-need`, A3 `/blog/furniture-with-bed-bugs-what-to-do-dubai`, B2 `/blog/dubai-municipality-bulky-waste-collection-guide`
+- **Linked from (planned articles):** A3; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** Book a Pickup
 - **AEO:** Numbered-options snippet; PAA "where to throw away mattress"
 - **GEO:** DM bulky waste described with source date
@@ -178,9 +183,10 @@
   - H2: Who it does not cover (development zones, free zones per DM)
   - H2: How to request it (current official channel — verify)
   - H2: When a private collection makes sense (one paragraph; link the furniture article)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Is Dubai Municipality bulky waste collection free? · What items does Dubai Municipality collect? · Is my community covered?
-- **Internal links:** `/blog/furniture-you-no-longer-need`, B3 `/blog/what-is-bulky-waste`, `/services/furniture-removal`, `/services/appliance-removal`
+- **Internal links (from this article):** `/blog/furniture-you-no-longer-need`, B3 `/blog/what-is-bulky-waste`, `/services/furniture-removal`, `/services/appliance-removal`
+- **Linked from (planned articles):** A1, A2, B3; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** Arrange Collection
 - **AEO:** Direct answer + list; PAA on cost and coverage
 - **GEO:** DM as an entity; dated official citations
@@ -203,9 +209,10 @@
   - H2: Drop-off and recycling options (official or approved)
   - H2: Larger items: collection
   - H2: Data first (link B5)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of e-waste in Dubai? · Does Dubai Municipality collect e-waste? · Where can I recycle electronics?
-- **Internal links:** `/services/appliance-removal`, B5 `/blog/dispose-old-laptops-and-computers-securely-dubai`, C6 `/blog/where-to-dispose-batteries-dubai`, `/services/office-clear-outs`
+- **Internal links (from this article):** `/services/appliance-removal`, B5 `/blog/dispose-old-laptops-and-computers-securely-dubai`, C6 `/blog/where-to-dispose-batteries-dubai`, `/services/office-clear-outs`, D10 `/blog/old-ac-and-water-heater-disposal-dubai`
+- **Linked from (planned articles):** A5, B5, C6, C11, D10; also from its target service page's `related` list once published
 - **Target service page:** `/services/appliance-removal` (Appliance removal) · **CTA:** Arrange Collection
 - **AEO:** Options list; PAA
 - **GEO:** DM WEEE guideline cited
@@ -230,9 +237,10 @@
   - H2: Reuse options (link E10)
   - H2: Bagging or loading (link D11)
   - H2: Collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I get rid of rubble? · Can concrete rubble be reused?
-- **Internal links:** `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`
+- **Internal links (from this article):** `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`
+- **Linked from (planned articles):** D11, E1, E10; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Direct answer
 - **GEO:** DM sorting rules cited
@@ -259,9 +267,10 @@
   - H2: Red flags (copycat names, no fixed contact, no written confirmation)
   - H2: Free, municipal or paid: which fits your job
   - H2: What to send when you ask for a quote
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I know a junk removal company in Dubai is genuine? · What should a junk removal quote include? · Should I ask where my junk is taken? · When is a free or municipal service enough?
-- **Internal links:** `/`, `/services`, `/blog/furniture-you-no-longer-need`, B2 `/blog/dubai-municipality-bulky-waste-collection-guide`, A11 `/blog/how-to-prepare-for-a-junk-pickup`
+- **Internal links (from this article):** `/`, `/services`, `/blog/furniture-you-no-longer-need`, B2 `/blog/dubai-municipality-bulky-waste-collection-guide`, A11 `/blog/how-to-prepare-for-a-junk-pickup`
+- **Linked from (planned articles):** A11, B1; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Book a Pickup
 - **AEO:** Checklist snippet; PAA "how to choose…"
 - **GEO:** Brand facts (inside collection, authorised disposal) stated consistently; cites The National copycat warning
@@ -286,9 +295,10 @@
   - H2: Heavy worktops
   - H2: Old appliances (link the appliance service)
   - H2: Booking removal
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I get rid of old kitchen cabinets? · Who disconnects gas and water before removal?
-- **Internal links:** `/services/renovation-waste-removal`, `/services/appliance-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, `/services/appliance-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, D9 `/blog/built-in-wardrobe-removal-dubai`, D10 `/blog/old-ac-and-water-heater-disposal-dubai`
+- **Linked from (planned articles):** D1, D4; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Steps
 - **GEO:** —
@@ -310,9 +320,10 @@
   - H2: Examples table: green waste vs not (soil, stones, pots)
   - H2: Why it is collected separately
   - H2: Getting it collected
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What is green waste? · Is soil green waste? · Are palm fronds green waste?
-- **Internal links:** C1 `/blog/how-to-get-rid-of-garden-waste-dubai`, `/services/garden-waste-removal`, C3 `/blog/palm-tree-frond-disposal-dubai`
+- **Internal links (from this article):** C1 `/blog/how-to-get-rid-of-garden-waste-dubai`, `/services/garden-waste-removal`, C3 `/blog/palm-tree-frond-disposal-dubai`
+- **Linked from (planned articles):** C1; also from its target service page's `related` list once published
 - **Target service page:** `/services/garden-waste-removal` (Garden & green waste removal (PROPOSED page)) · **CTA:** Arrange Collection
 - **AEO:** Definition + table
 - **GEO:** —
@@ -336,9 +347,10 @@
   - H2: Types table: inert, mixed, hazardous (asbestos — specialists only)
   - H2: How each is handled in Dubai
   - H2: Getting it collected
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What is construction debris? · What is demolition waste? · What is considered rubble?
-- **Internal links:** E2 `/blog/construction-waste-disposal-dubai-rules`, E3 `/blog/how-to-dispose-of-rubble-dubai`, `/services/debris-removal`
+- **Internal links (from this article):** E2 `/blog/construction-waste-disposal-dubai-rules`, E3 `/blog/how-to-dispose-of-rubble-dubai`, `/services/debris-removal`
+- **Linked from (planned articles):** E10; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Arrange Collection
 - **AEO:** Definition + table
 - **GEO:** DM terminology cited
@@ -362,9 +374,10 @@
   - H2: Waste-to-energy at Warsan
   - H2: Landfills and the 2027 target
   - H2: What you can do before collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Does Dubai recycle? · Where does junk go in Dubai? · What is the Warsan waste-to-energy centre?
-- **Internal links:** `/about`, C9 `/blog/dubai-landfill-closure-2027`, C11 `/blog/recycling-centres-in-dubai`, C5 `/blog/how-to-dispose-of-electronic-waste-dubai`
+- **Internal links (from this article):** `/about`, C9 `/blog/dubai-landfill-closure-2027`, C11 `/blog/recycling-centres-in-dubai`, C5 `/blog/how-to-dispose-of-electronic-waste-dubai`
+- **Linked from (planned articles):** B1, C9, C11; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Arrange Collection
 - **AEO:** Definition-style answer; PAA "does dubai recycle"
 - **GEO:** Entities: Dubai Municipality, Warsan Waste-to-Energy Centre; our confirmed disposal fact
@@ -389,9 +402,10 @@
   - H2: Broken tiles: inert waste
   - H2: Bagging safely (sharp edges)
   - H2: Collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Where can I dispose of old tiles? · Can old tiles be recycled?
-- **Internal links:** D4 `/blog/bathroom-renovation-waste-dubai`, `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`
+- **Internal links (from this article):** D4 `/blog/bathroom-renovation-waste-dubai`, `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`
+- **Linked from (planned articles):** D4; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Direct answer
 - **GEO:** —
@@ -414,9 +428,10 @@
   - H2: On collection day
   - H2: Where the items go
   - H2: What we don't collect
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How does junk collection work? · What happens to my items after collection?
-- **Internal links:** `/`, `/contact`, A11 `/blog/how-to-prepare-for-a-junk-pickup`, A5 `/blog/what-happens-to-your-junk-after-collection-dubai`
+- **Internal links (from this article):** `/`, `/contact`, A11 `/blog/how-to-prepare-for-a-junk-pickup`, A5 `/blog/what-happens-to-your-junk-after-collection-dubai`, A1 `/blog/how-to-choose-a-junk-removal-company-dubai`
+- **Linked from (planned articles):** A11; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Book a Pickup
 - **AEO:** HowTo-style list
 - **GEO:** Brand facts restated exactly
@@ -440,9 +455,10 @@
   - H2: Questions to ask before signing
   - H2: What "debris removal" should include
   - H2: When to book a separate collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Is debris removal included in a renovation quote? · What should I ask my contractor about waste?
-- **Internal links:** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, `/services/renovation-waste-removal`, `/services/debris-removal`
+- **Internal links (from this article):** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, `/services/renovation-waste-removal`, `/services/debris-removal`, D2 `/blog/clear-the-space-before-a-renovation`
+- **Linked from (planned articles):** D1, D7; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Contact Us
 - **AEO:** Checklist
 - **GEO:** DM duty of care: the waste producer's responsibility
@@ -465,9 +481,10 @@
   - H2: Drop-off points (official or approved only)
   - H2: Large batteries (tape the terminals)
   - H2: Devices with batteries: collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Where can I dispose of batteries in Dubai? · Can batteries go in the household bin?
-- **Internal links:** C5 `/blog/how-to-dispose-of-electronic-waste-dubai`, C7 `/blog/hazardous-household-waste-dubai`, `/services/appliance-removal`
+- **Internal links (from this article):** C5 `/blog/how-to-dispose-of-electronic-waste-dubai`, C7 `/blog/hazardous-household-waste-dubai`, `/services/appliance-removal`
+- **Linked from (planned articles):** C5, C7; also from its target service page's `related` list once published
 - **Target service page:** `/services/appliance-removal` (Appliance removal) · **CTA:** Contact Us
 - **AEO:** Direct answer
 - **GEO:** DM battery guideline cited
@@ -492,9 +509,10 @@
   - H2: When a collection suits (apartments, no space)
   - H2: Permission to place a skip (check with building or authority)
   - H2: Questions to ask
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Do I need a skip for renovation waste? · Can I put a skip outside my villa in Dubai?
-- **Internal links:** `/services/debris-removal`, `/services/renovation-waste-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`
+- **Internal links (from this article):** `/services/debris-removal`, `/services/renovation-waste-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`
+- **Linked from (planned articles):** D1, D11; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Contact Us
 - **AEO:** Comparison table
 - **GEO:** —
@@ -517,9 +535,10 @@
   - H2: Move-out permits vs a junk collection
   - H2: Loading bays and parking
   - H2: Collection from any floor
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Do I need a permit to remove furniture from my building? · How do I book a service lift in Dubai?
-- **Internal links:** A11 `/blog/how-to-prepare-for-a-junk-pickup`, `/services/moving-clear-outs`, `/blog/clearing-out-before-handing-back-keys`
+- **Internal links (from this article):** A11 `/blog/how-to-prepare-for-a-junk-pickup`, `/services/moving-clear-outs`, `/blog/clearing-out-before-handing-back-keys`, D6 `/blog/apartment-renovation-rules-dubai-waste`, B9 `/blog/how-to-dispose-of-gym-equipment-dubai`, B11 `/blog/balcony-clutter-rules-dubai`
+- **Linked from (planned articles):** A7, A11, B9, D6; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Arrange Collection
 - **AEO:** PAA answers
 - **GEO:** Confirmed inside-collection fact; building rules framed as "check with management"
@@ -544,9 +563,10 @@
   - H2: Tiles (link E4)
   - H2: Glass screens (link E11)
   - H2: Bagging and collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of an old toilet? · What do I do with bathroom renovation waste?
-- **Internal links:** `/services/renovation-waste-removal`, E4 `/blog/how-to-dispose-of-old-tiles`, E11 `/blog/broken-glass-disposal-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, E4 `/blog/how-to-dispose-of-old-tiles`, E11 `/blog/broken-glass-disposal-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`, D3 `/blog/old-kitchen-removal-what-to-do-dubai`
+- **Linked from (planned articles):** E4, E11; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** —
@@ -569,9 +589,10 @@
   - H2: The Warsan Waste-to-Energy Centre
   - H2: What changes for households
   - H2: Recycling and reuse
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Is Dubai closing its landfills? · What is the Warsan plant? · What happens to Al Qusais landfill?
-- **Internal links:** A5 `/blog/what-happens-to-your-junk-after-collection-dubai`, C11 `/blog/recycling-centres-in-dubai`, `/about`
+- **Internal links (from this article):** A5 `/blog/what-happens-to-your-junk-after-collection-dubai`, C11 `/blog/recycling-centres-in-dubai`, `/about`
+- **Linked from (planned articles):** A5; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Arrange Collection
 - **AEO:** Direct answer + dated facts
 - **GEO:** Entities: Warsan WtE, Al Qusais, Dubai Municipality
@@ -596,9 +617,10 @@
   - H2: Who trims vs who collects
   - H2: Getting it collected
   - H2: What happens to palm waste (official or academic source)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of palm fronds? · Who collects palm tree waste in Dubai?
-- **Internal links:** `/services/garden-waste-removal`, C1 `/blog/how-to-get-rid-of-garden-waste-dubai`
+- **Internal links (from this article):** `/services/garden-waste-removal`, C1 `/blog/how-to-get-rid-of-garden-waste-dubai`
+- **Linked from (planned articles):** C1, C2; also from its target service page's `related` list once published
 - **Target service page:** `/services/garden-waste-removal` (Garden & green waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Steps
 - **GEO:** Dubai/UAE palm context (source to find)
@@ -621,9 +643,10 @@
   - H2: IT equipment and data (link B5)
   - H2: Furniture: reuse, sell, dispose
   - H2: Checklist
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I clear an office without disrupting work? · What do I do with old office IT?
-- **Internal links:** `/services/office-clear-outs`, B5 `/blog/dispose-old-laptops-and-computers-securely-dubai`, E8 `/blog/office-and-shop-strip-out-waste-dubai`
+- **Internal links (from this article):** `/services/office-clear-outs`, B5 `/blog/dispose-old-laptops-and-computers-securely-dubai`, E8 `/blog/office-and-shop-strip-out-waste-dubai`
+- **Linked from (planned articles):** B5, E8; also from its target service page's `related` list once published
 - **Target service page:** `/services/office-clear-outs` (Office clearance) · **CTA:** Contact Us
 - **AEO:** Checklist snippet
 - **GEO:** B2B context
@@ -648,9 +671,10 @@
   - H2: Storing debris during the work
   - H2: Working hours and noise (official)
   - H2: Getting debris out
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Do I need a permit to renovate my apartment in Dubai? · Where can renovation debris be stored?
-- **Internal links:** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, `/services/renovation-waste-removal`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`
+- **Internal links (from this article):** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, `/services/renovation-waste-removal`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`
+- **Linked from (planned articles):** A12, D1; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Contact Us
 - **AEO:** PAA answers
 - **GEO:** Official DM / Dubai Building Permit links
@@ -673,9 +697,10 @@
   - H2: Pricing to sell fast (no figures)
   - H2: What will not sell: donate or dispose
   - H2: Last-week leftovers: book a collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How early should I start a moving-out sale? · What do I do with furniture that does not sell? · Can leftovers be collected after the sale?
-- **Internal links:** `/blog/moving-out-room-by-room-guide`, `/blog/clearing-out-before-handing-back-keys`, `/services/moving-clear-outs`, `/blog/furniture-you-no-longer-need`
+- **Internal links (from this article):** `/blog/moving-out-room-by-room-guide`, `/blog/clearing-out-before-handing-back-keys`, `/services/moving-clear-outs`, `/blog/furniture-you-no-longer-need`, D12 `/blog/declutter-before-selling-or-renting-dubai`, B12 `/blog/movers-or-junk-removal-who-takes-leftovers-dubai`
+- **Linked from (planned articles):** B12; also from its target service page's `related` list once published
 - **Target service page:** `/services/moving-clear-outs` (Moving-out house clearance) · **CTA:** Schedule a Pickup
 - **AEO:** Timeline list snippet
 - **GEO:** Dubai context: notice periods and handover (link the handover article)
@@ -699,9 +724,10 @@
   - H2: Sorting materials
   - H2: Building and landlord requirements (check)
   - H2: Collection in phases
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What happens to strip-out waste? · Who removes fit-out debris?
-- **Internal links:** `/services/debris-removal`, B7 `/blog/closing-a-shop-clearing-fixtures-dubai`, `/services/office-clear-outs`, E5 `/blog/gypsum-board-waste-disposal-dubai`
+- **Internal links (from this article):** `/services/debris-removal`, B7 `/blog/closing-a-shop-clearing-fixtures-dubai`, `/services/office-clear-outs`, E5 `/blog/gypsum-board-waste-disposal-dubai`, B4 `/blog/office-clear-out-without-stopping-work`
+- **Linked from (planned articles):** B4, B7, E5; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Contact Us
 - **AEO:** List snippet
 - **GEO:** —
@@ -723,9 +749,10 @@
   - H2: Items junk collectors usually cannot take
   - H2: Where these items go (official)
   - H2: Storing them safely meanwhile
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of old paint in Dubai? · What items can't go in a junk collection?
-- **Internal links:** C6 `/blog/where-to-dispose-batteries-dubai`, A8 `/blog/garage-clear-out-dubai-villa`, B3 `/blog/what-is-bulky-waste`
+- **Internal links (from this article):** C6 `/blog/where-to-dispose-batteries-dubai`, A8 `/blog/garage-clear-out-dubai-villa`, B3 `/blog/what-is-bulky-waste`, `/`
+- **Linked from (planned articles):** A8, B3, C6, C8; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Contact Us
 - **AEO:** List snippet
 - **GEO:** DM hazardous waste guideline cited
@@ -749,9 +776,10 @@
   - H2: What to keep, store or remove
   - H2: Protecting what stays
   - H2: Booking a clear-out before the contractor arrives
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Should I remove furniture before renovating? · What should I clear before a renovation?
-- **Internal links:** `/services/household-junk`, `/services/furniture-removal`, `/services/renovation-waste-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`
+- **Internal links (from this article):** `/services/household-junk`, `/services/furniture-removal`, `/services/renovation-waste-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, D9 `/blog/built-in-wardrobe-removal-dubai`
+- **Linked from (planned articles):** D8; also from its target service page's `related` list once published
 - **Target service page:** `/services/household-junk` (Household junk removal) · **CTA:** Schedule a Pickup
 - **AEO:** Checklist
 - **GEO:** —
@@ -773,9 +801,10 @@
   - H2: What a junk collection covers
   - H2: Using both on moving day
   - H2: Questions to ask your mover
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Do movers take unwanted furniture? · Can I book junk removal on moving day?
-- **Internal links:** `/services/moving-clear-outs`, `/blog/moving-out-room-by-room-guide`, `/blog/clearing-out-before-handing-back-keys`
+- **Internal links (from this article):** `/services/moving-clear-outs`, `/blog/moving-out-room-by-room-guide`, `/blog/clearing-out-before-handing-back-keys`, A6 `/blog/moving-out-sale-dubai-sell-donate-clear`
+- **Linked from (planned articles):** A6; also from its target service page's `related` list once published
 - **Target service page:** `/services/moving-clear-outs` (Moving-out house clearance) · **CTA:** Schedule a Pickup
 - **AEO:** Comparison table
 - **GEO:** —
@@ -800,9 +829,10 @@
   - H2: Common dumping situations
   - H2: Legal alternatives
   - H2: Reporting dumping (official channel)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Is there a fine for dumping waste in Dubai? · What should I do with construction waste instead?
-- **Internal links:** E2 `/blog/construction-waste-disposal-dubai-rules`, C1 `/blog/how-to-get-rid-of-garden-waste-dubai`, `/services/debris-removal`
+- **Internal links (from this article):** E2 `/blog/construction-waste-disposal-dubai-rules`, C1 `/blog/how-to-get-rid-of-garden-waste-dubai`, `/services/debris-removal`
+- **Linked from (planned articles):** C1, C12, D1, E2; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Call Now
 - **AEO:** Direct answer
 - **GEO:** Primary legal source
@@ -825,9 +855,10 @@
   - H2: Moving items through corridors and lifts
   - H2: Telling your collector before the pickup
   - H2: After removal: treating the home
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Should I throw away a mattress with bed bugs? · How do I wrap furniture with bed bugs? · Do I need pest control before disposal?
-- **Internal links:** A2 `/blog/how-to-dispose-of-a-mattress-in-dubai`, `/services/furniture-removal`, `/services/household-junk`
+- **Internal links (from this article):** A2 `/blog/how-to-dispose-of-a-mattress-in-dubai`, `/services/furniture-removal`, `/services/household-junk`
+- **Linked from (planned articles):** A2; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** Contact Us
 - **AEO:** Steps snippet
 - **GEO:** DM public-health guidance (official source to find)
@@ -852,9 +883,10 @@
   - H2: What a one-off junk collection covers
   - H2: Duty of care: who is responsible (official)
   - H2: Which to choose
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Do I need a waste management company? · What is the difference between waste collection and junk removal?
-- **Internal links:** `/`, `/services`, `/services/debris-removal`, `/services/office-clear-outs`
+- **Internal links (from this article):** `/`, `/services`, `/services/debris-removal`, `/services/office-clear-outs`
+- **Linked from (planned articles):** C12; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Contact Us
 - **AEO:** Comparison table
 - **GEO:** DM duty of care cited
@@ -877,9 +909,10 @@
   - H2: Vinyl
   - H2: Preparing for collection
   - H2: Reuse options
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of an old carpet? · Can laminate flooring be recycled?
-- **Internal links:** `/services/renovation-waste-removal`, A10 `/blog/flood-damaged-furniture-disposal-dubai`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, A10 `/blog/flood-damaged-furniture-disposal-dubai`
+- **Linked from (planned articles):** A10; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** —
@@ -903,9 +936,10 @@
   - H2: Disposal records (official requirement)
   - H2: Common leftover items
   - H2: Booking the final collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What must be cleared before handover? · Do I need disposal receipts?
-- **Internal links:** `/services/debris-removal`, D7 `/blog/post-renovation-checklist-dubai`, E2 `/blog/construction-waste-disposal-dubai-rules`
+- **Internal links (from this article):** `/services/debris-removal`, D7 `/blog/post-renovation-checklist-dubai`, E2 `/blog/construction-waste-disposal-dubai-rules`
+- **Linked from (planned articles):** D7; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Contact Us
 - **AEO:** Checklist
 - **GEO:** DM record-keeping requirement cited
@@ -929,9 +963,10 @@
   - H2: Parking and loading
   - H2: Separate what stays
   - H2: On the day
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What should I do before a junk pickup? · Do I need to book the service lift?
-- **Internal links:** `/contact`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`, B1 `/blog/how-junk-collection-works-dubai`
+- **Internal links (from this article):** `/contact`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`, B1 `/blog/how-junk-collection-works-dubai`, A1 `/blog/how-to-choose-a-junk-removal-company-dubai`
+- **Linked from (planned articles):** A1, A7, A12, B1; also from its target service page's `related` list once published
 - **Target service page:** `/contact` (Contact / booking) · **CTA:** Book a Pickup
 - **AEO:** Numbered steps; matches the "Helpful to tell us" panel
 - **GEO:** Confirmed fact: collection from any room and floor using the service lift
@@ -956,9 +991,10 @@
   - H2: Duties for households
   - H2: Duties for businesses and waste producers
   - H2: Where to read the law
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What is Dubai's waste management law? · What are my responsibilities as a household?
-- **Internal links:** C10 `/blog/waste-collection-company-or-junk-removal-dubai`, E2 `/blog/construction-waste-disposal-dubai-rules`, E7 `/blog/illegal-dumping-fines-dubai`
+- **Internal links (from this article):** C10 `/blog/waste-collection-company-or-junk-removal-dubai`, E2 `/blog/construction-waste-disposal-dubai-rules`, E7 `/blog/illegal-dumping-fines-dubai`, `/`
+- **Linked from (planned articles):** E2; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Contact Us
 - **AEO:** Summary snippet
 - **GEO:** Primary legal source
@@ -980,9 +1016,10 @@
   - H2: Dismantling (by a carpenter or contractor)
   - H2: Wall repairs after removal
   - H2: Clearing the panels
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How are built-in wardrobes removed? · Can a wardrobe be reused?
-- **Internal links:** `/services/renovation-waste-removal`, `/services/furniture-removal`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, `/services/furniture-removal`
+- **Linked from (planned articles):** D2, D3; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Steps
 - **GEO:** —
@@ -1005,9 +1042,10 @@
   - H2: Why gypsum is separated (official or technical source)
   - H2: Keeping it dry and separate
   - H2: Collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of gypsum board? · Can gypsum be mixed with rubble?
-- **Internal links:** `/services/debris-removal`, E8 `/blog/office-and-shop-strip-out-waste-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`
+- **Internal links (from this article):** `/services/debris-removal`, E8 `/blog/office-and-shop-strip-out-waste-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`
+- **Linked from (planned articles):** E8; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Direct answer
 - **GEO:** Technical source required
@@ -1030,9 +1068,10 @@
   - H2: Shelving and racking
   - H2: Lease-end obligations (check your contract)
   - H2: Arranging collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I clear a storage unit before the lease ends? · What do I do with old shelving?
-- **Internal links:** `/services/office-clear-outs`, `/services/household-junk`
+- **Internal links (from this article):** `/services/office-clear-outs`, `/services/household-junk`
+- **Linked from (planned articles):** B7; also from its target service page's `related` list once published
 - **Target service page:** `/services/office-clear-outs` (Office clearance) · **CTA:** Contact Us
 - **AEO:** Checklist
 - **GEO:** —
@@ -1056,9 +1095,10 @@
   - H2: Cutting and rolling for collection
   - H2: Infill sand and rubber
   - H2: Booking a collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I get rid of old artificial grass? · Can artificial grass be recycled?
-- **Internal links:** `/services/balcony-and-garden-junk`, `/services/garden-waste-removal`, E12 `/blog/landscaping-debris-removal-dubai-villa`
+- **Internal links (from this article):** `/services/balcony-and-garden-junk`, `/services/garden-waste-removal`, E12 `/blog/landscaping-debris-removal-dubai-villa`
+- **Linked from (planned articles):** E12; also from its target service page's `related` list once published
 - **Target service page:** `/services/balcony-and-garden-junk` (Balcony & garden junk) · **CTA:** Book a Pickup
 - **AEO:** Steps snippet
 - **GEO:** —
@@ -1081,9 +1121,10 @@
   - H2: Clearing from abroad
   - H2: Items that need special care (papers, devices with data, medication)
   - H2: Arranging a collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** When can I clear a relative's flat in Dubai? · What should I keep before a clearance? · Can the clearance be arranged from abroad?
-- **Internal links:** `/services/moving-clear-outs`, `/services/household-junk`, B5 `/blog/dispose-old-laptops-and-computers-securely-dubai`
+- **Internal links (from this article):** `/services/moving-clear-outs`, `/services/household-junk`, B5 `/blog/dispose-old-laptops-and-computers-securely-dubai`
+- **Linked from (planned articles):** B8; also from its target service page's `related` list once published
 - **Target service page:** `/services/moving-clear-outs` (Moving-out house clearance) · **CTA:** Contact Us
 - **AEO:** Ordered steps; empathetic answer-first intro
 - **GEO:** Official inheritance/tenancy links only (to find)
@@ -1108,9 +1149,10 @@
   - H2: Packaging and offcuts
   - H2: Cleaning (by others)
   - H2: Final collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What should I check after a renovation? · Who removes leftover materials?
-- **Internal links:** `/services/renovation-waste-removal`, D8 `/blog/does-your-renovation-contractor-remove-debris`, E9 `/blog/site-clean-up-before-handover-dubai`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, D8 `/blog/does-your-renovation-contractor-remove-debris`, E9 `/blog/site-clean-up-before-handover-dubai`, D12 `/blog/declutter-before-selling-or-renting-dubai`
+- **Linked from (planned articles):** E9; also from its target service page's `related` list once published
 - **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Schedule a Pickup
 - **AEO:** Checklist
 - **GEO:** —
@@ -1133,9 +1175,10 @@
   - H2: Recycling options in Dubai (official links)
   - H2: Office IT clear-outs
   - H2: What we collect (electronics are confirmed)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I wipe a laptop before recycling? · Where can I recycle computers in Dubai?
-- **Internal links:** C5 `/blog/how-to-dispose-of-electronic-waste-dubai`, `/services/office-clear-outs`, `/services/appliance-removal`
+- **Internal links (from this article):** C5 `/blog/how-to-dispose-of-electronic-waste-dubai`, `/services/office-clear-outs`, `/services/appliance-removal`, B4 `/blog/office-clear-out-without-stopping-work`
+- **Linked from (planned articles):** A4, B4, C5; also from its target service page's `related` list once published
 - **Target service page:** `/services/office-clear-outs` (Office clearance) · **CTA:** Contact Us
 - **AEO:** Steps snippet
 - **GEO:** DM WEEE guideline cited
@@ -1159,9 +1202,10 @@
   - H2: Recycled aggregate (official sources)
   - H2: Why separation matters
   - H2: How collection supports recycling
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Is construction waste recycled in Dubai? · What is recycled aggregate?
-- **Internal links:** E3 `/blog/how-to-dispose-of-rubble-dubai`, E1 `/blog/what-is-construction-debris`, `/services/debris-removal`
+- **Internal links (from this article):** E3 `/blog/how-to-dispose-of-rubble-dubai`, E1 `/blog/what-is-construction-debris`, `/services/debris-removal`
+- **Linked from (planned articles):** E3, E4; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Arrange Collection
 - **AEO:** Direct answer
 - **GEO:** DM recycling guidelines cited
@@ -1184,9 +1228,10 @@
   - H2: Items a junk collection cannot take (paint, chemicals — link C7)
   - H2: Selling and donating
   - H2: Booking a collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I clear a garage quickly? · What can't go in a junk collection?
-- **Internal links:** `/services/household-junk`, C7 `/blog/hazardous-household-waste-dubai`, `/services/balcony-and-garden-junk`
+- **Internal links (from this article):** `/services/household-junk`, C7 `/blog/hazardous-household-waste-dubai`, `/services/balcony-and-garden-junk`, A9 `/blog/time-to-clear-your-storeroom`
+- **Linked from (planned articles):** C7; also from its target service page's `related` list once published
 - **Target service page:** `/services/household-junk` (Household junk removal) · **CTA:** Book a Pickup
 - **AEO:** Steps snippet
 - **GEO:** Villa-community context
@@ -1210,9 +1255,10 @@
   - H2: How to separate at home
   - H2: What goes in neither bin
   - H2: Bulky and special items
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Is Dubai introducing two bins per home? · What goes in the green bin?
-- **Internal links:** B3 `/blog/what-is-bulky-waste`, C7 `/blog/hazardous-household-waste-dubai`, C11 `/blog/recycling-centres-in-dubai`
+- **Internal links (from this article):** B3 `/blog/what-is-bulky-waste`, C7 `/blog/hazardous-household-waste-dubai`, C11 `/blog/recycling-centres-in-dubai`, `/`, B11 `/blog/balcony-clutter-rules-dubai`
+- **Linked from (planned articles):** C11; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Arrange Collection
 - **AEO:** Direct answer
 - **GEO:** Dubai Municipality policy, dated
@@ -1235,9 +1281,10 @@
   - H2: Clear-out vs strip-out (link E8)
   - H2: Waste rules for commercial premises (official links)
   - H2: Timeline
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What do I need to clear before handing back a shop? · Who removes shop fit-out waste?
-- **Internal links:** E8 `/blog/office-and-shop-strip-out-waste-dubai`, `/services/office-clear-outs`, `/services/debris-removal`
+- **Internal links (from this article):** E8 `/blog/office-and-shop-strip-out-waste-dubai`, `/services/office-clear-outs`, `/services/debris-removal`, B6 `/blog/how-to-clear-a-warehouse-dubai`
+- **Linked from (planned articles):** E8; also from its target service page's `related` list once published
 - **Target service page:** `/services/office-clear-outs` (Office clearance) · **CTA:** Contact Us
 - **AEO:** Timeline list
 - **GEO:** Official DM commercial-waste references
@@ -1262,9 +1309,10 @@
   - H2: What should not (sharp, hazardous)
   - H2: Keeping corridors clear (building rules)
   - H2: Booking collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How should I bag renovation waste? · Can tiles and plaster go in the same bag?
-- **Internal links:** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, E3 `/blog/how-to-dispose-of-rubble-dubai`, `/services/debris-removal`
+- **Internal links (from this article):** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, E3 `/blog/how-to-dispose-of-rubble-dubai`, `/services/debris-removal`, E6 `/blog/skip-hire-or-junk-collection-dubai`
+- **Linked from (planned articles):** D4, E3, E5; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** DM sorting requirement cited
@@ -1286,9 +1334,10 @@
   - H2: A one-afternoon plan
   - H2: Keep, donate, dispose
   - H2: Getting it collected
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I declutter a storeroom? · What should I throw away first?
-- **Internal links:** `/services/household-junk`, `/blog/moving-out-room-by-room-guide`
+- **Internal links (from this article):** `/services/household-junk`, `/blog/moving-out-room-by-room-guide`, B10 `/blog/outgrown-baby-and-kids-furniture-dubai`
+- **Linked from (planned articles):** A8; also from its target service page's `related` list once published
 - **Target service page:** `/services/household-junk` (Household junk removal) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** —
@@ -1312,9 +1361,10 @@
   - H2: Wrapping and labelling
   - H2: Glass recycling (official)
   - H2: Collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I dispose of broken glass? · Can old windows be recycled?
-- **Internal links:** D4 `/blog/bathroom-renovation-waste-dubai`, `/services/debris-removal`
+- **Internal links (from this article):** D4 `/blog/bathroom-renovation-waste-dubai`, `/services/debris-removal`
+- **Linked from (planned articles):** D4; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Steps
 - **GEO:** DM glass guideline cited
@@ -1336,9 +1386,10 @@
   - H2: Items left behind (official guidance only)
   - H2: Clearing and refreshing
   - H2: Booking a collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What can a landlord do with items left behind? · How quickly can a unit be cleared?
-- **Internal links:** `/services/moving-clear-outs`, `/blog/clearing-out-before-handing-back-keys`, `/services/furniture-removal`
+- **Internal links (from this article):** `/services/moving-clear-outs`, `/blog/clearing-out-before-handing-back-keys`, `/services/furniture-removal`, A4 `/blog/clearing-a-loved-ones-home-dubai`, A7 `/blog/replacing-furniture-in-a-holiday-home-dubai`
+- **Linked from (planned articles):** D12; also from its target service page's `related` list once published
 - **Target service page:** `/services/moving-clear-outs` (Moving-out house clearance) · **CTA:** Contact Us
 - **AEO:** Checklist
 - **GEO:** Official RERA/DLD links only (to find)
@@ -1362,9 +1413,10 @@
   - H2: By material: paper, plastic, glass, metal, e-waste
   - H2: Large items: collection
   - H2: Check before you go
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Where are recycling centres in Dubai? · What can I recycle?
-- **Internal links:** C5 `/blog/how-to-dispose-of-electronic-waste-dubai`, C8 `/blog/waste-segregation-at-home-dubai`, A5 `/blog/what-happens-to-your-junk-after-collection-dubai`
+- **Internal links (from this article):** C5 `/blog/how-to-dispose-of-electronic-waste-dubai`, C8 `/blog/waste-segregation-at-home-dubai`, A5 `/blog/what-happens-to-your-junk-after-collection-dubai`, `/services/appliance-removal`
+- **Linked from (planned articles):** A5, C8, C9; also from its target service page's `related` list once published
 - **Target service page:** `/` (Home (junk removal dubai)) · **CTA:** Arrange Collection
 - **AEO:** Table by material
 - **GEO:** Verify every location before publishing
@@ -1387,9 +1439,10 @@
   - H2: What can be saved
   - H2: Clearing soaked furniture, carpets and appliances
   - H2: Preventing mould
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Can water-damaged furniture be saved? · How do I dispose of flood-damaged furniture?
-- **Internal links:** `/services/furniture-removal`, `/services/appliance-removal`, D5 `/blog/old-carpet-and-flooring-disposal-dubai`
+- **Internal links (from this article):** `/services/furniture-removal`, `/services/appliance-removal`, D5 `/blog/old-carpet-and-flooring-disposal-dubai`
+- **Linked from (planned articles):** D5; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** Call Now
 - **AEO:** Steps snippet
 - **GEO:** Official UAE weather/emergency guidance (to find)
@@ -1413,9 +1466,10 @@
   - H2: Who usually takes the old unit
   - H2: Collecting old units
   - H2: Recycling metal and components
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What do I do with an old AC unit? · Can an old water heater be collected?
-- **Internal links:** `/services/appliance-removal`, `/services/renovation-waste-removal`, C5 `/blog/how-to-dispose-of-electronic-waste-dubai`
+- **Internal links (from this article):** `/services/appliance-removal`, `/services/renovation-waste-removal`, C5 `/blog/how-to-dispose-of-electronic-waste-dubai`
+- **Linked from (planned articles):** C5, D3; also from its target service page's `related` list once published
 - **Target service page:** `/services/appliance-removal` (Appliance removal) · **CTA:** Contact Us
 - **AEO:** Direct answer
 - **GEO:** Official refrigerant/e-waste rules (to find)
@@ -1437,9 +1491,10 @@
   - H2: Why gym equipment is hard to move
   - H2: Preparing it for collection (unplug, fold, clear the route)
   - H2: Booking a collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I get rid of a treadmill in Dubai? · Can gym equipment be collected from an apartment?
-- **Internal links:** `/services/furniture-removal`, `/services/appliance-removal`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`
+- **Internal links (from this article):** `/services/furniture-removal`, `/services/appliance-removal`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`
+- **Linked from (planned articles):** A12; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** Book a Pickup
 - **AEO:** Steps snippet
 - **GEO:** —
@@ -1463,9 +1518,10 @@
   - H2: Paving, kerbs and stones
   - H2: Old pergolas and fencing
   - H2: Collection
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I get rid of old paving stones? · Is soil collected with garden waste?
-- **Internal links:** `/services/garden-waste-removal`, `/services/debris-removal`, C4 `/blog/how-to-dispose-of-artificial-grass-dubai`
+- **Internal links (from this article):** `/services/garden-waste-removal`, `/services/debris-removal`, C4 `/blog/how-to-dispose-of-artificial-grass-dubai`
+- **Linked from (planned articles):** C4; also from its target service page's `related` list once published
 - **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
 - **AEO:** Direct answer
 - **GEO:** —
@@ -1487,9 +1543,10 @@
   - H2: Donate or sell
   - H2: What should be disposed of
   - H2: Getting it collected
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Can I donate a used cot? · What should not be passed on?
-- **Internal links:** `/services/furniture-removal`, `/services/household-junk`
+- **Internal links (from this article):** `/services/furniture-removal`, `/services/household-junk`
+- **Linked from (planned articles):** A9; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** Official product-safety guidance (to find)
@@ -1513,9 +1570,10 @@
   - H2: Examples table: bulky, not bulky, hazardous
   - H2: What happens to bulky waste
   - H2: How to get it collected (link B2 and services)
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** What is bulky waste? · Is a mattress bulky waste? · What happens to bulky waste?
-- **Internal links:** B2 `/blog/dubai-municipality-bulky-waste-collection-guide`, `/services/furniture-removal`, `/services/appliance-removal`, C7 `/blog/hazardous-household-waste-dubai`
+- **Internal links (from this article):** B2 `/blog/dubai-municipality-bulky-waste-collection-guide`, `/services/furniture-removal`, `/services/appliance-removal`, C7 `/blog/hazardous-household-waste-dubai`
+- **Linked from (planned articles):** B2, C7, C8; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** Book a Pickup
 - **AEO:** Definition + table snippet
 - **GEO:** DM terminology cited
@@ -1538,9 +1596,10 @@
   - H2: Old furniture: resell, donate, dispose
   - H2: Building access and timing
   - H2: A refresh checklist
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I replace furniture without losing bookings? · What do I do with the old holiday-home furniture?
-- **Internal links:** `/services/furniture-removal`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`, A11 `/blog/how-to-prepare-for-a-junk-pickup`
+- **Internal links (from this article):** `/services/furniture-removal`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`, A11 `/blog/how-to-prepare-for-a-junk-pickup`
+- **Linked from (planned articles):** B8; also from its target service page's `related` list once published
 - **Target service page:** `/services/furniture-removal` (Old furniture removal) · **CTA:** WhatsApp Us
 - **AEO:** Checklist snippet
 - **GEO:** Dubai holiday-home sector context (official DET link to find)
@@ -1564,9 +1623,10 @@
   - H2: What Dubai Municipality says (official source only)
   - H2: Building and community rules (check with management)
   - H2: Clearing the balcony
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Can I store items on my balcony in Dubai? · Is there a fine for balcony misuse?
-- **Internal links:** `/services/balcony-and-garden-junk`, `/services/household-junk`
+- **Internal links (from this article):** `/services/balcony-and-garden-junk`, `/services/household-junk`
+- **Linked from (planned articles):** A12, C8; also from its target service page's `related` list once published
 - **Target service page:** `/services/balcony-and-garden-junk` (Balcony & garden junk) · **CTA:** Book a Pickup
 - **AEO:** Direct answer
 - **GEO:** Official DM source required for any fine
@@ -1589,9 +1649,10 @@
   - H2: Storage vs disposal
   - H2: Quick fixes before photos
   - H2: Booking a clear-out
-  - H2: FAQ (2–4 confirmed or sourced answers) · closing CTA band
+  - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Should I declutter before selling? · What should I remove before property photos?
-- **Internal links:** `/services/household-junk`, `/services/furniture-removal`, `/blog/moving-out-room-by-room-guide`
+- **Internal links (from this article):** `/services/household-junk`, `/services/furniture-removal`, `/blog/moving-out-room-by-room-guide`, B8 `/blog/clearing-a-rental-between-tenants-dubai`
+- **Linked from (planned articles):** A6, D7; also from its target service page's `related` list once published
 - **Target service page:** `/services/household-junk` (Household junk removal) · **CTA:** Schedule a Pickup
 - **AEO:** Checklist
 - **GEO:** —

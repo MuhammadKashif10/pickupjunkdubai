@@ -1,7 +1,7 @@
 # Local SEO Standards — Dubai
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 ## 1. Business model [AC]
 
@@ -37,7 +37,8 @@ See [INTERNAL-LINKING.md](INTERNAL-LINKING.md#3-location-links): services → re
 
 - Create or verify the profile as a **service-area business** (hide the address), name "Pickup Junk Dubai", phone +971 55 356 3316, website https://pickupjunkdubai.com.
 - Primary category [S]: choose the closest available category for junk removal / rubbish removal in GBP. Don't add categories for services not offered.
-- Services in GBP = the six site services, worded the same.
+- Services in GBP = the services live on the site (six today; more only once their pages are live), worded the same.
+- GBP posts [S]: once the profile exists, one post per week summarising a genuinely useful published article, with real photos only and no offers (see the [strategy §9](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#9-distribution)).
 - Service areas = Dubai and the communities actually served.
 - Description = consistent with `site.description`; no claims beyond [AC] facts.
 - Reviews: ask real customers; never buy, write or incentivise reviews; reply to all reviews.

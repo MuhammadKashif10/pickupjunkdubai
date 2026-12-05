@@ -1,7 +1,7 @@
 # Blog Article Structure — Template and Rules
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 Articles live in `lib/posts.tsx` as `Post` objects [AC]. A post is **published only when it has a `body`**. Without a body it has no page, no listing and no sitemap entry. The article page (`app/blog/[slug]/page.tsx`) renders the H1, date (if set), table of contents (`toc`), body, related posts and a CTA, and emits BlogPosting JSON-LD.
 
@@ -11,7 +11,7 @@ Articles live in `lib/posts.tsx` as `Post` objects [AC]. A post is **published o
 
 1. Complete steps 1–6 of the master workflow: registry → mapping → cannibalisation → intent.
 2. Write a one-line **brief**: target question, primary keyword, reader, the answer in one sentence, and which service page it should hand off to.
-3. Optional: `/seo content-brief "<topic>"` (or note that it wasn't available).
+3. Recommended: `/seo content-brief "<topic>"`, starting from the calendar brief for planned articles (or note that it wasn't available).
 4. List the facts the article needs. Each must be [AC] (owner-confirmed or from an official source you'll link to). Anything else is general advice phrased as advice, or `TO CONFIRM` and left out.
 
 ## Template
@@ -86,3 +86,17 @@ Include the entities and sub-topics a knowledgeable answer would mention (e.g. f
 2. Add links **to** it from the owning service page (`related` in `lib/content.ts`) and from related articles where natural.
 3. Build and verify (master §7), complete [CONTENT-QUALITY-CHECKLIST.md](CONTENT-QUALITY-CHECKLIST.md).
 4. Update the registry, mapping and changelog.
+
+## Publishing a planned article from the calendar
+
+Only after the owner has approved the [30-day plan](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#12-approval-gate).
+
+1. **Pick** the next brief in day order from [30-DAY-PUBLISHING-CALENDAR.md](../strategy/30-DAY-PUBLISHING-CALENDAR.md). Read its **Blockers / checks** line. If an owner confirmation, an official source or a proposed service page it needs is missing, skip it, note it in the changelog, and take the next ready brief. Never write around a blocker.
+2. **Run the master workflow steps 1–5** (the brief does not replace them): registry, mapping, cannibalisation checklist.
+3. **Re-verify the research:** reopen every source in the brief (dated 4 Dec 2026), date it again, and drop any that are dead or outdated. News and portal sources are context only. Check the primary keyword in a current search.
+4. **Brief → draft:** `/seo content-brief` if available. Follow the template above and the brief's outline and questions. Facts come only from `lib/site.ts`, `confirmed` or official sources.
+5. **Code:** if the slug already exists in `lib/posts.tsx` (B4, A9, D2), add the `body` to that object; otherwise add a new post with the brief's slug (never change a slug after publishing). Set `date` to the real publish date.
+6. **Links:** add the brief's "Internal links (from this article)" that point to **live** pages only. Then add links **to** the new article from its target service page's `related` list and from the live articles listed under "Linked from".
+7. **Verify:** build, local checks, `/seo page` or `page_checks.py`, `/seo content` on the draft; complete the quality checklist.
+8. **Records:** move the article's row in the [registry](../memory/CONTENT-REGISTRY.md) from "Planned" to "Published — indexable" (real date, inlinks); move its mapping row from "Planned (not live)" to "Articles" with status `Implemented` and the real title; add a changelog entry.
+9. **Deploy only with the owner's go-ahead.** After the live check, record it in the changelog. Request indexing in Search Console once connected ([SEO-PERFORMANCE-TRACKING.md](SEO-PERFORMANCE-TRACKING.md)).

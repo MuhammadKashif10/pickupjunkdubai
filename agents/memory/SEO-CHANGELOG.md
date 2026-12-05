@@ -15,7 +15,12 @@
 
 ---
 
-### 2026-12-04 — 30-day content strategy and publishing calendar (planning only)  (this commit, pushed: no)
+### 2026-12-05 — SEO documentation audit and finalisation  (this commit, pushed: no)
+- Change: documentation only. Added `agents/SEO-DOCUMENTATION-INDEX.md` (master index, reading order, dependencies) and `agents/standards/SEO-PERFORMANCE-TRACKING.md` (no tracking standard existed). Master standards: permanent 8-step rule (§3); plugin command table checked against the installed v2.7.1 skills (`/seo competitor-pages` corrected — it generates comparison pages, it doesn't research competitors; added `content-brief`, `sxo`, `drift`, `cluster` Audit Mode; `plan local-service`; `agentic` syntax). Article structure: step-by-step procedure for publishing planned articles. Schema: escape text corrected (`\u003c`). Cannibalisation, internal linking, AEO/GEO, local, service-page and keyword-research files updated for the planned pages and owner decisions. `agents/README.md` reduced to a pointer to the index (no duplicate lists).
+- Calendar: 31 links added so every planned article links to a service page and has at least one planned inbound link; each brief now lists "Linked from"; FAQ outline line aligned with the article template (no FAQ component). Topics, keywords, slugs and days unchanged.
+- Verification: calendar validator (30 days × 2, 12 per cluster, 60 unique primaries, none owned by a live page, approved CTA on all, 0 orphans); all internal doc links and anchors resolve; no planned item marked published.
+
+### 2026-12-04 — 30-day content strategy and publishing calendar (planning only)  (`c8ea777`, pushed: no)
 - Change: added `agents/strategy/` (strategy, 60-article calendar, cluster map, opportunity analysis, competitor gap analysis). Planned rows added to the keyword mapping and content registry; owner decisions recorded in project context and keyword research. **No website changes; no article written or published.**
 - Owner decisions (4 Dec 2026): all renovation debris is collected; garden green waste is collected; autocomplete research allowed; volumes to be added later from Keyword Planner.
 - Research: plugin `keyword_discover.py --autocomplete` (3 batches, ok); 93 Google autocomplete queries gl=ae (399 suggestions); 14 web searches (DM rules, green waste, e-waste, landfills, skips, permits, competitors). No volumes or difficulty data.

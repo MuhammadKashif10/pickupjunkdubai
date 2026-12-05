@@ -3,7 +3,7 @@
 > Project memory. Every entry is [SERP] (observed) unless labelled otherwise, with source and date.
 > These observations come from a US-based web search tool and Google autocomplete (gl=ae). They are **not** localised Dubai rankings.
 > **Never copy competitor claims onto our site.** Our claims must be [AC].
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 ## 1. SERP landscape — "junk removal Dubai"
 
@@ -45,7 +45,7 @@ Same-day service, 24/7 availability, free pickup, recycling and donation, truck 
 4 Dec 2026: content-type and gap analysis for the five themes is in [COMPETITOR-CONTENT-GAP-ANALYSIS.md](../strategy/COMPETITOR-CONTENT-GAP-ANALYSIS.md). New observations [SERP, web search 4 Dec 2026]: templated "construction debris removal {community}" promo pages with near-identical text (e.g. on `*.it.com` domains); green-waste results are mostly 2015–2016 news; renovation results are dominated by cleaning companies and contractors; debris results by DM guidelines and a Meydan FZ business guide.
 
 
-Not yet analysed page by page. Next step: `/seo competitor-pages` or manual review of 2–3 operator sites (service page sections, FAQs, schema, trust signals). Record findings here with URLs and dates.
+Not yet analysed page by page. Next step: `/seo cluster` Audit Mode (competitor snapshot) or `crawl_site.py` on 2–3 operator sites that appear in a localised UAE SERP, or a manual review (`/seo competitor-pages` only generates comparison pages; it is not a research tool) (service page sections, FAQs, schema, trust signals). Record findings here with URLs and dates.
 
 ## 6. Log format for new entries
 

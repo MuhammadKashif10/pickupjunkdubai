@@ -1,7 +1,7 @@
 # SEO Project Context — Pickup Junk Dubai
 
 > Project memory. Update whenever a business fact is confirmed or the architecture changes.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 ## 1. Confirmed business information [AC]
 
@@ -93,4 +93,5 @@ Old furniture removal · Appliance removal · Household junk removal · Office c
 | Google Analytics 4 | Not connected |
 | PageSpeed Insights API key | None (keyless quota fails) |
 | Google Ads / Keyword Planner | Not available |
-| Claude SEO plugin | v2.7.1 installed; runtime ready (`/seo doctor` ready: true, 4 Dec 2026) |
+| Claude SEO plugin | v2.7.1 installed; runtime ready (`/seo doctor` ready: true, 4 Dec 2026); `/seo` skills and agents loaded in sessions from 5 Dec 2026 |
+| DataForSEO / SERP API | Not connected (needed for volumes, difficulty and localised SERP checks) |

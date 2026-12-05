@@ -1,7 +1,7 @@
 # Keyword Research — Pickup Junk Dubai
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
-> Last reviewed: 4 Dec 2026.
+> Last reviewed: 5 Dec 2026 (documentation audit).
 
 **No search volumes, keyword difficulty or rankings exist for this site yet.** No measured tool has been connected (Keyword Planner, Search Console, DataForSEO, Ahrefs, Semrush). Every keyword below is labelled with its evidence.
 
@@ -110,6 +110,8 @@ Priority = (intent fit × the site can genuinely satisfy it × evidence strength
 | 3 | price / cost queries | High intent | **Owner must confirm pricing** |
 | 4 | e-waste, mattress, bulky-waste questions | Long-tail | Partial coverage exists |
 
+**Five-theme plan (4 Dec 2026):** priorities for waste removal, renovation removal, debris removal, green waste and the 60 planned articles are set in [CONTENT-OPPORTUNITY-ANALYSIS.md](../strategy/CONTENT-OPPORTUNITY-ANALYSIS.md) and the [calendar](../strategy/30-DAY-PUBLISHING-CALENDAR.md) order. Both supersede this table for those topics; re-prioritise all of them together when Keyword Planner data arrives.
+
 ---
 
 ## 6. Excluded and restricted keywords
@@ -131,7 +133,8 @@ Priority = (intent fit × the site can genuinely satisfy it × evidence strength
 
 | Source | What it proves | Label | Status |
 |---|---|---|---|
-| Google autocomplete (gl=ae) | The phrase exists | [SERP] | Used 29 Nov 2026 |
+| Google autocomplete (gl=ae) | The phrase exists | [SERP] | Used 29 Nov and 4 Dec 2026 (93 queries) |
+| Claude SEO `keyword_discover.py --autocomplete` | Phrases and questions exist (Google + DuckDuckGo) | [SERP] | Run 4 Dec 2026 with the owner's consent |
 | Web search results (US-based search tool) | Who competes, result types | [SERP] | Used 29 Nov and 4 Dec 2026 |
 | Claude SEO `keyword_discover.py` | On-site n-grams and cannibalisation candidates | [AC] (on-site only, no volumes) | Run 4 Dec 2026 |
 | Google Keyword Planner (UAE) | Volume ranges | [AC] when recorded | **Not yet run — owner's Google Ads account needed** |
