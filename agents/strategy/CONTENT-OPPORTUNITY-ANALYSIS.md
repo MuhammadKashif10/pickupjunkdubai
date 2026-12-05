@@ -3,6 +3,20 @@
 > Strategy file. Created 4 Dec 2026. Evidence: Google autocomplete gl=ae and the Claude SEO plugin's `keyword_discover.py` (4 Dec 2026), web research (4 Dec 2026), earlier research in [KEYWORD-RESEARCH.md](../standards/KEYWORD-RESEARCH.md) (29 Nov 2026).
 > Labels: [AC] confirmed · [SERP] observed · [S] suggested. **Search volume, keyword difficulty and SERP features: not measured.** Wherever this file says "demand", it means "observed in autocomplete", not a quantity.
 
+## Update 5 Dec 2026 — live Google UAE results [SERP]
+
+25 searches on google.com (`gl=ae&hl=en&pws=0`, searcher outside the UAE, so indicative only) plus 8 competitor pages crawled. Full tables: [PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md](PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md).
+
+| Theme | What the results showed | Effect on this analysis |
+|---|---|---|
+| Junk Removal Dubai | 6 operator home pages + Dubai Municipality's free bulky-waste page + a Facebook page. People also ask: free pick-up, minimum charge, how to get rid of junk | Confirms the home page as owner. "Free / municipality" is the strongest informational angle (B2, B3, live furniture article). Price questions stay blocked |
+| Dubai Junk Collection | Almost the same domains as theme 1 | Same intent → no separate page (confirmed) |
+| Waste Removal | Licensed waste firms (Averda), dm.gov.ae, u.ae, junk operators; related: construction waste, garden waste, DM garbage number | Split intent confirmed; cluster C stays informational, plus green waste with its own (new) page |
+| Renovation Removal | "renovation removal dubai" → demolition contractors; "renovation waste removal dubai" → waste/junk operators and skip hire | Target "renovation waste removal dubai" (new page). Don't use "renovation removal" as a primary |
+| Debris Removal | "debris removal dubai" → general junk operators; "rubble removal" / "construction waste removal" → licensed waste firms, rubble-bag services, DM circulars, demolition-waste carriers | Homeowner debris goes to the renovation page now (E3, E4, D11 retargeted); construction-waste page waits for the DM answer |
+
+No topic was replaced: the observed questions map to existing briefs (see the plan's §3). Rejected from the observed data: competitor brand questions ("Is Take My Junk UAE free?", "800 Junk"), scrap-price questions, Abu Dhabi and Sharjah variants.
+
 ## How opportunities were judged [S]
 
 No metrics exist, so each topic was judged on four qualitative factors. These are judgements, not scores to report as data:

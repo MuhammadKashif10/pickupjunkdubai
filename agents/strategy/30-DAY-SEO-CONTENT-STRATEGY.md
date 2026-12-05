@@ -49,10 +49,10 @@ Articles in clusters C (green waste), D and E point to service pages that don't 
 
 | # | Task | Why | Owner input needed |
 |---|---|---|---|
-| P1 | Add renovation debris and green waste to `confirmed` in `lib/content.ts` | Business facts may only come from there | Exact wording of what is and isn't collected (e.g. asbestos, chemicals, soil excluded?) |
-| P2 | Create `/services/renovation-waste-removal` | Commercial owner for theme 4 | Items, any limits, whether bags are supplied |
+| P1 | Add renovation debris and green waste to `confirmed` in `lib/content.ts` | Business facts may only come from there | Exact wording of what is and isn't collected (e.g. asbestos, chemicals, soil excluded?) — **Done 5 Dec 2026** (`confirmed.renovationDebris`, `confirmed.greenWaste`; not deployed) |
+| P2 | Create `/services/renovation-waste-removal` | Commercial owner for theme 4 | Items, any limits, whether bags are supplied — **Built 5 Dec 2026, not deployed**; bags and exclusions still open |
 | P3 | Create `/services/debris-removal` | Commercial owner for theme 5 | **Whether the business (or its disposal partner) is registered/permitted by Dubai Municipality to transport construction and demolition waste**, and whether disposal receipts are given. DM rules require licensed transporters and a waste manifest ([duty of care](https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf)). Do not publish commercial debris claims until answered. |
-| P4 | Create `/services/garden-waste-removal` | Commercial owner for green waste; the balcony page stays as is | Items (cuttings, branches, palm fronds, grass, soil?), whether trimming is offered |
+| P4 | Create `/services/garden-waste-removal` | Commercial owner for green waste; the balcony page stays as is | Items (cuttings, branches, palm fronds, grass, soil?), whether trimming is offered — **Built 5 Dec 2026, not deployed**; soil and trimming still open |
 | P5 | Lengthen the handover article's meta description (63 → 70+ characters) | Existing known issue | — |
 | P6 | Set real publish `date`s on the 3 published posts | Articles need dates for BlogPosting schema and freshness | Dates |
 | P7 | Connect Google Search Console | Only reliable way to measure impressions and queries per article | Owner access |

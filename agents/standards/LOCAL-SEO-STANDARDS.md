@@ -25,6 +25,8 @@ On the site these come only from `lib/site.ts`: header top bar, footer, About fa
 - Coverage statement: "We collect across Dubai, from apartments, villas and offices." [AC]
 - **25 community pages** exist at `/areas/{slug}`; **6 are indexable** (Al Barsha, Business Bay, Dubai Marina, JLT, JVC, Mirdif) [AC, 4 Dec 2026].
 - An area page becomes indexable **only** when it has an owner-informed unique `intro` and passes the < 80% similarity check. No doorway pages: never mass-produce area pages by swapping names.
+- **Local detail (`local` in `lib/content.ts`, 5 Dec 2026):** each indexable area has one short paragraph of **public geography** (e.g. JLT's lettered clusters, JVC's numbered districts, Al Barsha 1/2/3) and one booking prompt. Prompts ask the customer for information; they never state building rules. Similarity of the 6 indexable pages fell from 58.0% to 51.3% on average (highest pair 84.1% → 68.7%) [AC, local build].
+- Next area candidates [S] (only with unique content and the owner's OK): Palm Jumeirah, Arabian Ranches, Dubai Hills Estate, Jumeirah Beach Residence, Al Quoz. Google UAE shows competitors' area landing pages for every area query tested on 5 Dec 2026 [SERP].
 - **Never invent local facts:** building rules, service-lift booking rules, parking, permits, community regulations, "we've cleared X flats in Y".
 - Changing which areas are indexable needs Keyword Planner data (see [KEYWORD-RESEARCH.md](KEYWORD-RESEARCH.md#43-area-terms)) and the cannibalisation review.
 - LocalBusiness `areaServed` lists Dubai plus all 25 communities (visible on `/areas`).

@@ -44,6 +44,19 @@ al-furjan, al-nahda, al-quoz, al-qusais, arabian-ranches, bur-dubai, deira*, dis
 | `/llms.txt` | AI summary generated from site data | Live |
 | `/api/contact` | Form endpoint (POST) | Code live; emailing goes live with commit `e49d344` + Hostinger env vars |
 
+## Built locally — not deployed (5 Dec 2026)
+
+> **Not live.** Committed locally; becomes live only after the owner approves a push (a push deploys). After deploying: check live, then move rows into "Published — indexable" with the real date.
+
+| Title (H1) | URL | Type | Primary keyword | Status | Change | Inlinks (local build) |
+|---|---|---|---|---|---|---|
+| Renovation waste removal in Dubai | `/services/renovation-waste-removal` | Service (new) | renovation waste removal dubai | Built, not deployed | New page from owner-confirmed facts (`confirmed.renovationDebris`). No licence, permit, bag or price claims | Home (card + item list), services hub, apartment and villa area pages |
+| Garden waste removal in Dubai | `/services/garden-waste-removal` | Service (new) | garden waste removal dubai | Built, not deployed | New page from `confirmed.greenWaste`. Soil/trimming FAQs hidden until confirmed. Image is a placeholder (needs a real photo) | Home, services hub, balcony page, villa area pages |
+| Junk removal and collection in Dubai | `/` | Home (rebuilt) | junk removal dubai | Built, not deployed | Intro, 8 service cards, "Items we collect", how it works, "Why people call us" (confirmed facts only), areas, "Helpful guides" (published posts only, automatic), 7 FAQs, CTA | — |
+| 6 indexable area pages | `/areas/{al-barsha, business-bay, dubai-marina, jumeirah-lake-towers, jumeirah-village-circle, mirdif}` | Area (improved) | junk removal {area} | Built, not deployed | "Collecting in {area}" (public geography), area-specific booking prompt, 1–2 matching guides | — |
+
+Sitemap in the local build: **23** URLs (21 live + the 2 new service pages). Area pages still `noindex`: 19 (unchanged).
+
 ## Planned
 
 > **Nothing in this section is published.** Source: [30-DAY-PUBLISHING-CALENDAR.md](../strategy/30-DAY-PUBLISHING-CALENDAR.md) (4 Dec 2026), awaiting owner approval. When an article goes live: move its row to "Published — indexable" with the real publish date, inlinks and outbound links, and record it in the changelog. Never mark an article published before it is live.
@@ -52,9 +65,9 @@ al-furjan, al-nahda, al-quoz, al-qusais, arabian-ranches, bur-dubai, deira*, dis
 
 | Title | Planned URL | Primary keyword | Status | Blocker |
 |---|---|---|---|---|
-| Renovation waste removal in Dubai | `/services/renovation-waste-removal` | renovation waste removal dubai | Planned | Owner approval; item list; `confirmed` wording |
+| Renovation waste removal in Dubai | `/services/renovation-waste-removal` | renovation waste removal dubai | **Built 5 Dec 2026, not deployed** (see above) | Open: bags supplied? excluded materials? |
 | Debris and construction waste removal in Dubai | `/services/debris-removal` | debris removal dubai | Planned | DM C&D transport registration status; disposal receipts |
-| Garden and green waste removal in Dubai | `/services/garden-waste-removal` | garden waste removal dubai | Planned | Owner approval; item list (soil? trimming?) |
+| Garden waste removal in Dubai | `/services/garden-waste-removal` | garden waste removal dubai | **Built 5 Dec 2026, not deployed** (see above) | Open: soil? trimming? real photo |
 
 ### Planned articles (60)
 
@@ -108,12 +121,12 @@ B4, A9 and D2 reuse the three slugs already in `lib/posts.tsx` (no body yet). Th
 | D8 | Does Your Renovation Contractor Remove the Debris? | `/blog/does-your-renovation-contractor-remove-debris` | Renovation Removal | renovation contractor debris removal [S] | Commercial investigation | Day 8A | `/services/renovation-waste-removal` | Planned |
 | D9 | Removing Built-In Wardrobes: What to Expect | `/blog/built-in-wardrobe-removal-dubai` | Renovation Removal | built in wardrobe removal [S] | Informational | Day 18B | `/services/renovation-waste-removal` | Planned |
 | D10 | Replacing AC Units or Water Heaters: What Happens to the Old Ones | `/blog/old-ac-and-water-heater-disposal-dubai` | Renovation Removal | old ac unit disposal dubai [S] | Informational | Day 27A | `/services/appliance-removal` | Planned |
-| D11 | Bagging Renovation Waste: What Goes Where | `/blog/bagging-renovation-waste-what-goes-where` | Renovation Removal | renovation waste bags [SERP] | Informational | Day 24A | `/services/debris-removal` | Planned |
+| D11 | Bagging Renovation Waste: What Goes Where | `/blog/bagging-renovation-waste-what-goes-where` | Renovation Removal | renovation waste bags [SERP] | Informational | Day 24A | `/services/renovation-waste-removal` | Planned |
 | D12 | Declutter Before Selling or Renting Out Your Dubai Home | `/blog/declutter-before-selling-or-renting-dubai` | Renovation Removal | declutter home before selling dubai [S] | Informational | Day 30B | `/services/household-junk` | Planned |
 | E1 | What Is Construction Debris? Types and How They're Handled | `/blog/what-is-construction-debris` | Debris Removal | what is construction debris [SERP] | Informational (definition) | Day 6A | `/services/debris-removal` | Planned |
 | E2 | Construction Waste Disposal in Dubai: The Rules Explained | `/blog/construction-waste-disposal-dubai-rules` | Debris Removal | construction waste disposal dubai [SERP] | Informational (pillar) | Day 2A | `/services/debris-removal` | Planned |
-| E3 | How to Dispose of Rubble, Bricks and Concrete | `/blog/how-to-dispose-of-rubble-dubai` | Debris Removal | how to dispose of rubble [SERP] | Informational | Day 4A | `/services/debris-removal` | Planned |
-| E4 | How to Dispose of Old Tiles | `/blog/how-to-dispose-of-old-tiles` | Debris Removal | how to dispose old tiles [SERP] | Informational | Day 7A | `/services/debris-removal` | Planned |
+| E3 | How to Dispose of Rubble, Bricks and Concrete | `/blog/how-to-dispose-of-rubble-dubai` | Debris Removal | how to dispose of rubble [SERP] | Informational | Day 4A | `/services/renovation-waste-removal` | Planned |
+| E4 | How to Dispose of Old Tiles | `/blog/how-to-dispose-of-old-tiles` | Debris Removal | how to dispose old tiles [SERP] | Informational | Day 7A | `/services/renovation-waste-removal` | Planned |
 | E5 | Gypsum Board and False Ceiling Waste: How to Dispose of It | `/blog/gypsum-board-waste-disposal-dubai` | Debris Removal | gypsum board disposal [S] | Informational | Day 19A | `/services/debris-removal` | Planned |
 | E6 | Skip Hire or Junk Collection for Renovation Waste? | `/blog/skip-hire-or-junk-collection-dubai` | Debris Removal | skip hire vs junk removal [S] | Commercial investigation | Day 9A | `/services/debris-removal` | Planned |
 | E7 | Illegal Dumping in Dubai: Why It's Risky and What to Do Instead | `/blog/illegal-dumping-fines-dubai` | Debris Removal | illegal dumping fine dubai [S] | Informational | Day 15A | `/services/debris-removal` | Planned |

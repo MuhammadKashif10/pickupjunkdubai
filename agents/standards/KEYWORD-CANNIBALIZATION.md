@@ -56,11 +56,13 @@ For each competing pair, record:
 
 | Pair | Risk | Planned resolution |
 |---|---|---|
-| Proposed `/services/renovation-waste-removal` vs proposed `/services/debris-removal` | Highest: "renovation debris" fits both | Renovation = homeowners clearing renovation leftovers; debris = contractors and construction/demolition materials. **If a UAE SERP check shows the same results for both primaries, build one page instead of two** |
-| Proposed `/services/garden-waste-removal` vs `/services/balcony-and-garden-junk` | "Garden" on both | Garden-waste page = green waste; balcony page = outdoor furniture and items (unchanged, never retargeted) |
+| `/services/renovation-waste-removal` (built 5 Dec 2026, not deployed) vs proposed `/services/debris-removal` | Highest: "renovation debris" fits both | Renovation page = homeowners clearing renovation leftovers, including rubble, tiles and plaster [AC]; debris page (blocked) = contractors and construction/demolition waste. Google UAE, 5 Dec 2026: "debris removal dubai" returns general junk operators, "construction waste removal dubai" returns licensed waste firms [SERP]. **Re-check before building the debris page; if the SERPs match, keep one page** |
+| `/services/garden-waste-removal` (built 5 Dec 2026, not deployed) vs `/services/balcony-and-garden-junk` | "Garden" on both | Garden-waste page = green waste (cuttings, branches, palm fronds, grass); balcony page = outdoor furniture and items (unchanged, never retargeted). The two pages link to each other with distinct anchors |
 | Planned C5 (e-waste article) vs `/services/appliance-removal` | E-waste | Article = "how to dispose electronic waste in dubai"; appliance page keeps the commercial "e-waste disposal dubai" |
 | Planned A2 (mattress article) vs `/services/furniture-removal` | Mattress | Article = "how to dispose mattress in dubai"; service keeps "mattress disposal dubai" |
 | Planned B2 (municipal guide) vs `/blog/furniture-you-no-longer-need` | Municipal option | B2 = how to request the municipal service; the private-vs-municipal comparison stays in the furniture article (decided 29 Nov 2026) |
+| Home vs "dubai junk collection" | Same Google UAE results as "junk removal dubai" [SERP, 5 Dec 2026] | One URL (home) for both; never create a separate junk-collection page |
+| Planned E3, E4, D11 vs the renovation page | Rubble, tiles, bags | Retargeted to the renovation page on 5 Dec 2026; articles keep informational primaries ("how to dispose of rubble", "how to dispose old tiles", "renovation waste bags"); the service page keeps "renovation waste removal dubai" |
 | Planned D1 vs planned E2 | Renovation vs construction waste disposal | D1 = homeowners; E2 = rules for contractors and building works |
 
 ## 5. Resolving competing pages — decision rules

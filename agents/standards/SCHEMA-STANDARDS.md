@@ -30,7 +30,7 @@ All JSON-LD is built in **`lib/schema.ts`** and rendered by **`components/JsonLd
 9. **Type choice:** `LocalBusiness` is kept deliberately. No schema.org subtype fits junk removal for both homes and offices exactly. Changing the type needs a documented reason.
 10. **Blog dates:** `datePublished` / `dateModified` only from real `date` / `updated` values. Never default to "today".
 
-**Planned changes [S]:** each new service added to `services` in `lib/content.ts` (e.g. the three proposed in the [30-day strategy](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#4-phase-0--prerequisites-before-day-1)) automatically gets a `Service` block and joins `hasOfferCatalog`. Its `description` must contain only confirmed facts (no licence or compliance claims for debris until confirmed). Articles keep using BlogPosting only; no FAQPage for articles unless the article template gets an FAQ component (code change, owner approval).
+**New services (5 Dec 2026, not deployed) [AC, local build]:** the renovation and garden-waste pages got a `Service` block and joined `hasOfferCatalog` automatically; `knowsAbout` gained "Renovation waste removal" and "Garden waste removal". Descriptions contain only confirmed facts (no licence or compliance claims). Articles keep using BlogPosting only; no FAQPage for articles unless the article template gets an FAQ component (code change, owner approval).
 
 ## 3. Adding or changing schema
 

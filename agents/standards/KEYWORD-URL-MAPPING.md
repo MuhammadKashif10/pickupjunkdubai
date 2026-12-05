@@ -2,7 +2,7 @@
 
 > Part of the SEO documentation system. Read [SEO-MASTER-STANDARDS.md](SEO-MASTER-STANDARDS.md) first.
 > **Check this file before creating any page or changing any title, H1 or target.**
-> Last reviewed: 5 Dec 2026 (documentation audit). Titles taken from the built site (commit `e49d344`).
+> Last reviewed: 5 Dec 2026 (documentation audit; then updated for the home page, two new service pages and the Google UAE SERP research of 5 Dec 2026). Titles taken from the built site (commit `e49d344`), plus the locally built pages in the next section.
 
 ## Rules
 
@@ -36,6 +36,17 @@
 | `/services/office-clear-outs` | office clearance dubai | office junk removal dubai [S], office furniture disposal dubai [S], office electronics disposal [S] | Transactional (B2B) | Office managers, businesses | Office Clearance in Dubai — Pickup Junk Dubai | Implemented | [SERP] / [S] |
 | `/services/moving-clear-outs` | house clearance dubai (moving out) | house clearance company dubai, moving out junk removal dubai [S] | Transactional (by situation) | Tenants and owners moving out | Moving-Out House Clearance in Dubai — Pickup Junk Dubai | Implemented | [SERP] |
 | `/services/balcony-and-garden-junk` | balcony and garden junk removal dubai | outdoor furniture disposal dubai [S] | Transactional | Villa and apartment residents | Balcony & Garden Junk Removal in Dubai — Pickup Junk Dubai | Implemented (**do not retarget to "garden waste"**) | [S] |
+
+### Built locally, not deployed (5 Dec 2026)
+
+These pages exist in the code and the local build (sitemap: 23 URLs locally) but **not on the live site** until the owner approves a push. Move them into the table above once deployed and checked live.
+
+| URL | Primary keyword | Secondary keywords | Intent | Audience | Current title | Status | Evidence |
+|---|---|---|---|---|---|---|---|
+| `/services/renovation-waste-removal` | renovation waste removal dubai | renovation debris removal dubai, home renovation debris removal, kitchen removal dubai | Transactional (homeowners) | Households after a kitchen, bathroom or flooring job | Renovation Waste Removal in Dubai — Pickup Junk Dubai | Implemented (not deployed) | [SERP] 5 Dec 2026: the phrase returns waste and junk operators; [AC] items confirmed 4 Dec 2026. **Not** "renovation removal dubai": that query returns demolition contractors [SERP 5 Dec 2026] |
+| `/services/garden-waste-removal` | garden waste removal dubai | green waste removal dubai, garden waste collection dubai, garden waste disposal dubai, green waste collection dubai | Transactional | Villa owners and households | Garden Waste Removal in Dubai — Pickup Junk Dubai | Implemented (not deployed); FAQ gaps (soil, trimming) | [SERP] 5 Dec 2026 (operator service pages rank); [AC] items confirmed 4 Dec 2026 |
+
+**Home page (5 Dec 2026, not deployed):** primary unchanged (junk removal dubai; "junk collection dubai" secondary). Google UAE returns almost the same results for both [SERP, 5 Dec 2026], which confirms one URL for both. The new home page links to all 8 services, 6 areas and the published guides.
 
 ### Indexable area pages (6)
 
@@ -72,10 +83,11 @@ All target "junk removal {area}" [Transactional, local]. Audience: residents and
 | e-waste disposal dubai | Reserved for the appliance / office electronics sections | Don't create a separate page without the cannibalisation review. Planned article C5 targets the informational "how to dispose electronic waste in dubai" and must not use this phrase as its title |
 | dubai municipality bulky waste vs private | Covered inside the furniture article | Don't create a separate comparison article (decided 29 Nov 2026) |
 | office clearance checklist | Reserved for the planned office article (B4, `/blog/office-clear-out-without-stopping-work`) | Must link to the office service, not compete with it |
-| garden waste removal dubai (+ green waste removal / garden waste collection / garden waste disposal dubai) | Planned | Owner confirmed green waste on 4 Dec 2026. Reserved for the **proposed** `/services/garden-waste-removal`. The balcony-and-garden page keeps its target (don't retarget it) |
-| renovation waste removal dubai (+ kitchen removal dubai) | Planned | Owner confirmed renovation debris on 4 Dec 2026. Reserved for the **proposed** `/services/renovation-waste-removal`. "renovation removal" has no observed searches [SERP] |
-| debris removal dubai (+ construction waste removal dubai, rubble removal dubai) | Planned | Reserved for the **proposed** `/services/debris-removal`. Blocked for commercial claims until DM C&D transport status is confirmed |
-| waste removal dubai | Reserved, unassigned | Autocomplete is dominated by contracted waste management; decide after a UAE SERP check ([strategy §5](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#5-cluster-strategy)) |
+| garden waste removal dubai (+ green waste removal / garden waste collection / garden waste disposal dubai) | Assigned | `/services/garden-waste-removal` (Built 5 Dec 2026 — committed locally, **not deployed**). The balcony-and-garden page keeps its target (don't retarget it) |
+| renovation waste removal dubai (+ kitchen removal dubai) | Assigned | `/services/renovation-waste-removal` (Built 5 Dec 2026 — committed locally, **not deployed**). "renovation removal dubai" is **not** used as a target: Google UAE returns demolition contractors for it [SERP, 5 Dec 2026] |
+| debris removal dubai (+ construction waste removal dubai) | Reserved, blocked | For the proposed `/services/debris-removal` (contractors, construction and demolition waste). Blocked until the DM C&D transport status is confirmed. Google UAE [SERP, 5 Dec 2026]: "debris removal dubai" returns general junk removal operators; "construction waste removal dubai" returns licensed waste firms and DM circulars. Homeowner rubble, tiles and plaster are covered by the renovation page. If both SERPs still match when the page is built, keep one page |
+| rubble removal dubai | Secondary of the renovation page (homeowners) | Planned article E3 takes the informational "how to dispose of rubble" |
+| waste removal dubai | Reserved, unassigned | Google UAE [SERP, 5 Dec 2026]: mixed — contracted waste firms (Averda), government (dm.gov.ae, u.ae), junk operators. No dedicated page; the home page and cluster C articles serve it ([strategy §5](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#5-cluster-strategy)) |
 | skip hire dubai, post renovation cleaning dubai | Excluded | Not offered unless confirmed |
 
 ## Planned (not live)
@@ -86,9 +98,9 @@ All target "junk removal {area}" [Transactional, local]. Audience: residents and
 
 | URL | Primary keyword | Secondary keywords | Intent | Status | Evidence |
 |---|---|---|---|---|---|
-| `/services/renovation-waste-removal` | renovation waste removal dubai | renovation debris removal, home renovation debris removal, kitchen removal dubai, renovation removal dubai | Transactional (homeowners) | Planned (needs approval + owner item list) | [SERP] |
+| `/services/renovation-waste-removal` | renovation waste removal dubai | — | — | Built 5 Dec 2026 — see "Built locally, not deployed" above | [SERP] |
 | `/services/debris-removal` | debris removal dubai | construction waste removal dubai, construction debris removal services, rubble removal dubai | Transactional (contractors, villa works) | Planned (blocked until DM C&D transport status confirmed) | [SERP] |
-| `/services/garden-waste-removal` | garden waste removal dubai | green waste removal dubai, garden waste collection dubai, garden waste disposal dubai, green waste collection dubai | Transactional | Planned (needs approval + owner item list) | [SERP] |
+| `/services/garden-waste-removal` | garden waste removal dubai | — | — | Built 5 Dec 2026 — see "Built locally, not deployed" above | [SERP] |
 
 ### Planned articles (60)
 
@@ -140,12 +152,12 @@ All target "junk removal {area}" [Transactional, local]. Audience: residents and
 | `/blog/does-your-renovation-contractor-remove-debris` (D8) | renovation contractor debris removal | renovation contractors in dubai [SERP] (context) | Commercial investigation | `/services/renovation-waste-removal` | Planned | [S] |
 | `/blog/built-in-wardrobe-removal-dubai` (D9) | built in wardrobe removal | fitted wardrobe disposal [S] | Informational | `/services/renovation-waste-removal` | Planned | [S] |
 | `/blog/old-ac-and-water-heater-disposal-dubai` (D10) | old ac unit disposal dubai | water heater disposal dubai [S] | Informational | `/services/appliance-removal` | Planned | [S] |
-| `/blog/bagging-renovation-waste-what-goes-where` (D11) | renovation waste bags | renovation waste bin [SERP] | Informational | `/services/debris-removal` | Planned | [SERP] |
+| `/blog/bagging-renovation-waste-what-goes-where` (D11) | renovation waste bags | renovation waste bin [SERP] | Informational | `/services/renovation-waste-removal` | Planned | [SERP] |
 | `/blog/declutter-before-selling-or-renting-dubai` (D12) | declutter home before selling dubai | prepare home for viewings dubai [S] | Informational | `/services/household-junk` | Planned | [S] |
 | `/blog/what-is-construction-debris` (E1) | what is construction debris | what is demolition waste [SERP], construction waste examples [SERP], what is considered rubble [SERP] | Informational (definition) | `/services/debris-removal` | Planned | [SERP] |
 | `/blog/construction-waste-disposal-dubai-rules` (E2) | construction waste disposal dubai | how to get rid of construction waste [SERP], construction waste management dubai [S] | Informational (pillar) | `/services/debris-removal` | Planned | [SERP] |
-| `/blog/how-to-dispose-of-rubble-dubai` (E3) | how to dispose of rubble | how to get rid of bricks and rubble [SERP], how to reuse concrete rubble [SERP] | Informational | `/services/debris-removal` | Planned | [SERP] |
-| `/blog/how-to-dispose-of-old-tiles` (E4) | how to dispose old tiles | where to dispose old tiles [SERP], how to recycle old tiles [SERP] | Informational | `/services/debris-removal` | Planned | [SERP] |
+| `/blog/how-to-dispose-of-rubble-dubai` (E3) | how to dispose of rubble | how to get rid of bricks and rubble [SERP], how to reuse concrete rubble [SERP] | Informational | `/services/renovation-waste-removal` | Planned | [SERP] |
+| `/blog/how-to-dispose-of-old-tiles` (E4) | how to dispose old tiles | where to dispose old tiles [SERP], how to recycle old tiles [SERP] | Informational | `/services/renovation-waste-removal` | Planned | [SERP] |
 | `/blog/gypsum-board-waste-disposal-dubai` (E5) | gypsum board disposal | false ceiling removal waste [S] | Informational | `/services/debris-removal` | Planned | [S] |
 | `/blog/skip-hire-or-junk-collection-dubai` (E6) | skip hire vs junk removal | skip hire dubai [SERP], skip bin dubai [SERP] | Commercial investigation | `/services/debris-removal` | Planned | [S] |
 | `/blog/illegal-dumping-fines-dubai` (E7) | illegal dumping fine dubai | dumping waste fine dubai [S] | Informational | `/services/debris-removal` | Planned | [S] |

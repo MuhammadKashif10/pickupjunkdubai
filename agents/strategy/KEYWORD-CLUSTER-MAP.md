@@ -1,6 +1,6 @@
 # Keyword Cluster Map — Five Themes, 60 Planned Articles
 
-> Strategy file. Created 4 Dec 2026. **All articles and the three new service pages are PLANNED, not live.**
+> Strategy file. Created 4 Dec 2026; updated 5 Dec 2026. **All 60 articles are PLANNED, not live.** The renovation and garden-waste service pages were built on 5 Dec 2026 (committed locally, **not deployed**); the debris page is still proposed and blocked. Live Google UAE research (5 Dec 2026): [PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md](PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md) §2–4.
 > Ownership rules: [KEYWORD-URL-MAPPING.md](../standards/KEYWORD-URL-MAPPING.md) and [KEYWORD-CANNIBALIZATION.md](../standards/KEYWORD-CANNIBALIZATION.md). One primary keyword per URL; a primary appears once across the site.
 > Labels: [AC] confirmed · [SERP] observed in Google autocomplete gl=ae (4 Dec 2026 unless stated) · [S] suggested, no direct evidence. **Volume and difficulty: no data** — columns stay empty until a Keyword Planner export is added.
 
@@ -9,9 +9,9 @@
 ```
 Home  /  ── owns "junk removal dubai", "junk collection dubai"
  ├─ Existing services (furniture, appliance, household, office, moving, balcony & garden)
- ├─ PROPOSED /services/renovation-waste-removal ── Cluster D articles
+ ├─ BUILT (not deployed) /services/renovation-waste-removal ── Cluster D + E3, E4, D11
  ├─ PROPOSED /services/debris-removal ──────────── Cluster E articles
- ├─ PROPOSED /services/garden-waste-removal ────── Cluster C green-waste articles
+ ├─ BUILT (not deployed) /services/garden-waste-removal ────── Cluster C green-waste articles
  └─ /blog ── Clusters A–E (60 planned) + 3 published articles
 ```
 
@@ -22,9 +22,9 @@ Articles link **up** to their service page and **across** to 2–4 related artic
 | URL | Status | Primary keyword | Secondary keywords | Evidence |
 |---|---|---|---|---|
 | `/` | Live | junk removal dubai | junk collection dubai, dubai junk collection [SERP], junk pick up dubai, junk disposal dubai, rubbish removal dubai | [SERP] — unchanged |
-| `/services/renovation-waste-removal` | **Proposed** | renovation waste removal dubai | renovation waste removal [SERP], renovation debris removal [SERP], home renovation debris removal [SERP], kitchen removal dubai [SERP], renovation removal dubai [S — no observed suggestions] | [SERP] |
+| `/services/renovation-waste-removal` | **Built 5 Dec 2026 (not deployed)** | renovation waste removal dubai | renovation waste removal [SERP], renovation debris removal [SERP], home renovation debris removal [SERP], kitchen removal dubai [SERP], renovation removal dubai [S — no observed suggestions] | [SERP] |
 | `/services/debris-removal` | **Proposed** | debris removal dubai | construction waste removal dubai [SERP], construction debris removal services [SERP], rubble removal dubai [S], construction waste removal companies [SERP] | [SERP] |
-| `/services/garden-waste-removal` | **Proposed** | garden waste removal dubai | green waste removal dubai [SERP], garden waste collection dubai [SERP], garden waste disposal dubai [SERP], green waste collection dubai [SERP] | [SERP] |
+| `/services/garden-waste-removal` | **Built 5 Dec 2026 (not deployed)** | garden waste removal dubai | green waste removal dubai [SERP], garden waste collection dubai [SERP], garden waste disposal dubai [SERP], green waste collection dubai [SERP] | [SERP] |
 | `/services/balcony-and-garden-junk` | Live | balcony and garden junk removal dubai | outdoor furniture disposal dubai [S] | Unchanged — **not** retargeted to green waste |
 | Other live services | Live | Unchanged | Unchanged | See mapping |
 
@@ -74,7 +74,7 @@ Commercial destination: `/` + office, moving, furniture services.
 
 ### Cluster C — Waste Removal
 
-Commercial destination: PROPOSED `/services/garden-waste-removal`, `/services/appliance-removal`, `/`.
+Commercial destination: `/services/garden-waste-removal` (built 5 Dec 2026, not deployed), `/services/appliance-removal`, `/`.
 
 | ID | Day | Primary keyword | Evidence | Intent | Slug | Service link | Volume | KD |
 |---|---|---|---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Commercial destination: PROPOSED `/services/garden-waste-removal`, `/services/ap
 
 ### Cluster D — Renovation Removal
 
-Commercial destination: PROPOSED `/services/renovation-waste-removal`.
+Commercial destination: `/services/renovation-waste-removal` (built 5 Dec 2026, not deployed).
 
 | ID | Day | Primary keyword | Evidence | Intent | Slug | Service link | Volume | KD |
 |---|---|---|---|---|---|---|---|---|
@@ -107,19 +107,19 @@ Commercial destination: PROPOSED `/services/renovation-waste-removal`.
 | D8 | 8A | renovation contractor debris removal | [S] | Commercial investigation | `/blog/does-your-renovation-contractor-remove-debris` | `/services/renovation-waste-removal` | — | — |
 | D9 | 18B | built in wardrobe removal | [S] | Informational | `/blog/built-in-wardrobe-removal-dubai` | `/services/renovation-waste-removal` | — | — |
 | D10 | 27A | old ac unit disposal dubai | [S] | Informational | `/blog/old-ac-and-water-heater-disposal-dubai` | `/services/appliance-removal` | — | — |
-| D11 | 24A | renovation waste bags | [SERP] | Informational | `/blog/bagging-renovation-waste-what-goes-where` | `/services/debris-removal` | — | — |
+| D11 | 24A | renovation waste bags | [SERP] | Informational | `/blog/bagging-renovation-waste-what-goes-where` | `/services/renovation-waste-removal` | — | — |
 | D12 | 30B | declutter home before selling dubai | [S] | Informational | `/blog/declutter-before-selling-or-renting-dubai` | `/services/household-junk` | — | — |
 
 ### Cluster E — Debris Removal
 
-Commercial destination: PROPOSED `/services/debris-removal`.
+Commercial destination: PROPOSED `/services/debris-removal` (blocked). E3 and E4 (homeowner rubble and tiles) point to the renovation page since 5 Dec 2026.
 
 | ID | Day | Primary keyword | Evidence | Intent | Slug | Service link | Volume | KD |
 |---|---|---|---|---|---|---|---|---|
 | E1 | 6A | what is construction debris | [SERP] | Informational (definition) | `/blog/what-is-construction-debris` | `/services/debris-removal` | — | — |
 | E2 | 2A | construction waste disposal dubai | [SERP] | Informational (pillar) | `/blog/construction-waste-disposal-dubai-rules` | `/services/debris-removal` | — | — |
-| E3 | 4A | how to dispose of rubble | [SERP] | Informational | `/blog/how-to-dispose-of-rubble-dubai` | `/services/debris-removal` | — | — |
-| E4 | 7A | how to dispose old tiles | [SERP] | Informational | `/blog/how-to-dispose-of-old-tiles` | `/services/debris-removal` | — | — |
+| E3 | 4A | how to dispose of rubble | [SERP] | Informational | `/blog/how-to-dispose-of-rubble-dubai` | `/services/renovation-waste-removal` | — | — |
+| E4 | 7A | how to dispose old tiles | [SERP] | Informational | `/blog/how-to-dispose-of-old-tiles` | `/services/renovation-waste-removal` | — | — |
 | E5 | 19A | gypsum board disposal | [S] | Informational | `/blog/gypsum-board-waste-disposal-dubai` | `/services/debris-removal` | — | — |
 | E6 | 9A | skip hire vs junk removal | [S] | Commercial investigation | `/blog/skip-hire-or-junk-collection-dubai` | `/services/debris-removal` | — | — |
 | E7 | 15A | illegal dumping fine dubai | [S] | Informational | `/blog/illegal-dumping-fines-dubai` | `/services/debris-removal` | — | — |

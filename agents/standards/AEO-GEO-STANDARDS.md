@@ -32,7 +32,7 @@
 | Collects | Furniture, appliances, electronics, household clutter, office items, moving-out leftovers, balcony and garden items | `services` |
 | How | From inside, any room and floor, using the building's service lift | `confirmed.insideCollection` |
 | Where items go | Authorised waste disposal or recycling facilities | `confirmed.disposal` |
-| Pending (owner-confirmed 4 Dec 2026, **not yet in `confirmed`**) | Renovation debris; garden green waste | [SEO-PROJECT-CONTEXT.md](../memory/SEO-PROJECT-CONTEXT.md#1-confirmed-business-information-ac) — add to `confirmed` before any page, schema or `llms.txt` mentions them |
+| Renovation debris; garden green waste | Owner-confirmed 4 Dec 2026 | `confirmed.renovationDebris`, `confirmed.greenWaste` (added 5 Dec 2026; also in `site.description`, schema and `llms.txt` once deployed) |
 
 Always describe the business with these exact facts. Never add "eco-friendly", "we recycle everything", "free" (about our service), "same-day", "24/7", "licensed" or "insured" unless they're confirmed and added to `confirmed`.
 

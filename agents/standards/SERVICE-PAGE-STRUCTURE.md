@@ -49,9 +49,9 @@ All six service pages are generated from the `services` array in `lib/content.ts
 - **Don't duplicate blog content.** A service page can answer a short question in one paragraph and link to the guide. It must not reproduce step-by-step guides.
 - **Don't duplicate other service pages.** Overlapping items are fine only when incidental (see cannibalisation §4).
 
-## Proposed new services (planned, not live)
+## New and proposed services
 
-Three pages are proposed in the [30-day strategy, Phase 0](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#4-phase-0--prerequisites-before-day-1): renovation waste removal, debris removal and garden waste removal. Owner confirmed on 4 Dec 2026 that renovation debris and green waste are collected; that must be added to `confirmed` first. **The debris page must not make licence, permit or compliance claims** until the owner confirms Dubai Municipality registration for construction and demolition waste transport. Proposed primaries are in [KEYWORD-URL-MAPPING.md](KEYWORD-URL-MAPPING.md#planned-not-live).
+Built on 5 Dec 2026 (committed locally, **not deployed**): `/services/renovation-waste-removal` and `/services/garden-waste-removal`, from `confirmed.renovationDebris` and `confirmed.greenWaste` only. Unanswered questions (bags, exclusions, soil, trimming, price) are `null` FAQs, so they stay hidden. Still proposed and **blocked**: `/services/debris-removal` ([strategy Phase 0](../strategy/30-DAY-SEO-CONTENT-STRATEGY.md#4-phase-0--prerequisites-before-day-1)). **The debris page must not make licence, permit or compliance claims** until the owner confirms Dubai Municipality registration for construction and demolition waste transport. Primaries: [KEYWORD-URL-MAPPING.md](KEYWORD-URL-MAPPING.md#built-locally-not-deployed-5-dec-2026).
 
 ## Adding a new service (only with owner confirmation)
 

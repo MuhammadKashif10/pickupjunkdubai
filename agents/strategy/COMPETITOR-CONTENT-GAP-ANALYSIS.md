@@ -24,7 +24,7 @@
 | Government (dm.gov.ae, dlp.dubai.gov.ae) | PDFs, circulars, laws | Accurate but hard for residents to read; no practical steps for households |
 | Meydan FZ construction-waste guide | Long article, table of contents, compliance focus for businesses | Commercial (free-zone sales); not homeowner-focused |
 
-**Internal linking and schema:** not analysed. Competitor sites weren't crawled in this session. Next step: crawl 2–3 operator sites that appear in a localised UAE SERP (`/seo cluster` Audit Mode or `crawl_site.py`; `/seo competitor-pages` only generates comparison pages) and record their service-page sections, FAQ coverage, schema and internal links.
+**Internal linking and schema:** 8 pages crawled on 5 Dec 2026 (see [COMPETITOR-RESEARCH.md §5b](../memory/COMPETITOR-RESEARCH.md#5b-observations-5-dec-2026--google-uae-and-page-crawl-serp)): 37–102 internal links per page, FAQPage on most, self-serving review markup on one. Earlier note: Next step: crawl 2–3 operator sites that appear in a localised UAE SERP (`/seo cluster` Audit Mode or `crawl_site.py`; `/seo competitor-pages` only generates comparison pages) and record their service-page sections, FAQ coverage, schema and internal links.
 
 ## 3. Common competitor claims [SERP] — not to copy
 

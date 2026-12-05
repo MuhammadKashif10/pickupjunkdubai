@@ -1,6 +1,6 @@
 # 30-Day Publishing Calendar — 60 Planned Articles
 
-> Strategy file. **Status of every article: PLANNED — not written, not published.** Created 4 Dec 2026; links revised 5 Dec 2026 (documentation audit). Awaiting owner approval.
+> Strategy file. **Status of every article: PLANNED — not written, not published.** Created 4 Dec 2026; links revised 5 Dec 2026 (documentation audit); E3, E4 and D11 retargeted to the new renovation page and research added 5 Dec 2026. Awaiting owner approval.
 > Read first: [30-DAY-SEO-CONTENT-STRATEGY.md](30-DAY-SEO-CONTENT-STRATEGY.md) (prerequisites, rules, cadence), [KEYWORD-CLUSTER-MAP.md](KEYWORD-CLUSTER-MAP.md) (keyword ownership) and [CONTENT-ARTICLE-STRUCTURE.md](../standards/CONTENT-ARTICLE-STRUCTURE.md) (template).
 > "Day 1" = the first publishing day after approval **and** after the Phase 0 prerequisites are done. Days are relative; record real dates in the registry when each article goes live.
 
@@ -12,7 +12,7 @@
 4. Links to `PROPOSED` service pages may only be added once those pages are live. Links to planned articles are added only once the target article is live. When an article is published, also add the links listed under **Linked from** in articles that are already live (orphan prevention).
 5. Full step-by-step procedure: [CONTENT-ARTICLE-STRUCTURE.md — Publishing a planned article](../standards/CONTENT-ARTICLE-STRUCTURE.md#publishing-a-planned-article-from-the-calendar).
 
-**Source keys** used below are listed at the end of this file. **Service keys:** RW = `/services/renovation-waste-removal` (proposed) · DB = `/services/debris-removal` (proposed) · GW = `/services/garden-waste-removal` (proposed).
+**Source keys** used below are listed at the end of this file. **Service keys:** RW = `/services/renovation-waste-removal` (new page, not yet deployed) · DB = `/services/debris-removal` (proposed, blocked) · GW = `/services/garden-waste-removal` (new page, not yet deployed).
 
 ## Calendar overview
 
@@ -73,12 +73,12 @@
 - **Questions to answer:** How do I dispose of renovation waste in Dubai? · Where can I dump renovation waste? · Does my contractor have to remove the debris?
 - **Internal links (from this article):** `/services/renovation-waste-removal`, `/services/debris-removal`, D8 `/blog/does-your-renovation-contractor-remove-debris`, E7 `/blog/illegal-dumping-fines-dubai`, E2 `/blog/construction-waste-disposal-dubai-rules`, D3 `/blog/old-kitchen-removal-what-to-do-dubai`, E6 `/blog/skip-hire-or-junk-collection-dubai`, D6 `/blog/apartment-renovation-rules-dubai-waste`
 - **Linked from (planned articles):** D2, D3, D6, D8, D11, E2, E6; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** Options list; PAA "where to dump renovation waste"
 - **GEO:** DM C&D guideline and duty of care cited
 - **Research sources:** AC, PLG, DMCD, DMDOC, DMTG10
 - **Why publish:** Pillar for the renovation cluster; observed questions
-- **Blockers / checks:** Needs the renovation page live and renovation debris added to `confirmed`
+- **Blockers / checks:** Renovation debris added to `confirmed` and the renovation page built on 5 Dec 2026 (deploy pending)
 
 #### 1B · C1 — How to Get Rid of Garden Waste in Dubai
 
@@ -100,12 +100,12 @@
 - **Questions to answer:** How do I get rid of garden waste in Dubai? · Is garden waste collection free in Dubai? · Can I put branches in the bin?
 - **Internal links (from this article):** `/services/garden-waste-removal`, C2 `/blog/what-is-green-waste`, C3 `/blog/palm-tree-frond-disposal-dubai`, E7 `/blog/illegal-dumping-fines-dubai`
 - **Linked from (planned articles):** C2, C3, E7; also from its target service page's `related` list once published
-- **Target service page:** `/services/garden-waste-removal` (Garden & green waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/garden-waste-removal` (Garden waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** Options list; PAA "how to get rid of garden waste"
 - **GEO:** DM and community schemes with dates
 - **Research sources:** AC, PLG, GNGREEN, DMBULKY
 - **Why publish:** Observed questions; first article for the newly confirmed green-waste service
-- **Blockers / checks:** Needs green waste added to `confirmed` and the garden-waste page live. "garden waste removal / disposal / collection dubai" belong to that page
+- **Blockers / checks:** Green waste added to `confirmed` and the garden-waste page built on 5 Dec 2026 (deploy pending). "garden waste removal / disposal / collection dubai" belong to that page
 
 ### Day 2
 
@@ -239,9 +239,9 @@
   - H2: Collection
   - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How do I get rid of rubble? · Can concrete rubble be reused?
-- **Internal links (from this article):** `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`
 - **Linked from (planned articles):** D11, E1, E10; also from its target service page's `related` list once published
-- **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** Direct answer
 - **GEO:** DM sorting rules cited
 - **Research sources:** AC, PLG, DMCD
@@ -299,7 +299,7 @@
 - **Questions to answer:** How do I get rid of old kitchen cabinets? · Who disconnects gas and water before removal?
 - **Internal links (from this article):** `/services/renovation-waste-removal`, `/services/appliance-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, D9 `/blog/built-in-wardrobe-removal-dubai`, D10 `/blog/old-ac-and-water-heater-disposal-dubai`
 - **Linked from (planned articles):** D1, D4; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** Steps
 - **GEO:** —
 - **Research sources:** AC, OWN
@@ -324,7 +324,7 @@
 - **Questions to answer:** What is green waste? · Is soil green waste? · Are palm fronds green waste?
 - **Internal links (from this article):** C1 `/blog/how-to-get-rid-of-garden-waste-dubai`, `/services/garden-waste-removal`, C3 `/blog/palm-tree-frond-disposal-dubai`
 - **Linked from (planned articles):** C1; also from its target service page's `related` list once published
-- **Target service page:** `/services/garden-waste-removal` (Garden & green waste removal (PROPOSED page)) · **CTA:** Arrange Collection
+- **Target service page:** `/services/garden-waste-removal` (Garden waste removal (new page, 5 Dec 2026)) · **CTA:** Arrange Collection
 - **AEO:** Definition + table
 - **GEO:** —
 - **Research sources:** AC
@@ -404,9 +404,9 @@
   - H2: Collection
   - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** Where can I dispose of old tiles? · Can old tiles be recycled?
-- **Internal links (from this article):** D4 `/blog/bathroom-renovation-waste-dubai`, `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, D4 `/blog/bathroom-renovation-waste-dubai`, `/services/debris-removal`, E10 `/blog/construction-waste-recycling-dubai`
 - **Linked from (planned articles):** D4; also from its target service page's `related` list once published
-- **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** Direct answer
 - **GEO:** —
 - **Research sources:** AC, DMCD
@@ -459,7 +459,7 @@
 - **Questions to answer:** Is debris removal included in a renovation quote? · What should I ask my contractor about waste?
 - **Internal links (from this article):** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, `/services/renovation-waste-removal`, `/services/debris-removal`, D2 `/blog/clear-the-space-before-a-renovation`
 - **Linked from (planned articles):** D1, D7; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Contact Us
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Contact Us
 - **AEO:** Checklist
 - **GEO:** DM duty of care: the waste producer's responsibility
 - **Research sources:** DMDOC, AC
@@ -567,7 +567,7 @@
 - **Questions to answer:** How do I dispose of an old toilet? · What do I do with bathroom renovation waste?
 - **Internal links (from this article):** `/services/renovation-waste-removal`, E4 `/blog/how-to-dispose-of-old-tiles`, E11 `/blog/broken-glass-disposal-dubai`, D11 `/blog/bagging-renovation-waste-what-goes-where`, D3 `/blog/old-kitchen-removal-what-to-do-dubai`
 - **Linked from (planned articles):** E4, E11; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** —
 - **Research sources:** OWN
@@ -621,7 +621,7 @@
 - **Questions to answer:** How do I dispose of palm fronds? · Who collects palm tree waste in Dubai?
 - **Internal links (from this article):** `/services/garden-waste-removal`, C1 `/blog/how-to-get-rid-of-garden-waste-dubai`
 - **Linked from (planned articles):** C1, C2; also from its target service page's `related` list once published
-- **Target service page:** `/services/garden-waste-removal` (Garden & green waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/garden-waste-removal` (Garden waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** Steps
 - **GEO:** Dubai/UAE palm context (source to find)
 - **Research sources:** FIND, OWN
@@ -675,7 +675,7 @@
 - **Questions to answer:** Do I need a permit to renovate my apartment in Dubai? · Where can renovation debris be stored?
 - **Internal links (from this article):** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, `/services/renovation-waste-removal`, A12 `/blog/junk-removal-in-high-rise-buildings-dubai`
 - **Linked from (planned articles):** A12, D1; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Contact Us
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Contact Us
 - **AEO:** PAA answers
 - **GEO:** Official DM / Dubai Building Permit links
 - **Research sources:** LO3, DMCD, FIND
@@ -913,7 +913,7 @@
 - **Questions to answer:** How do I dispose of an old carpet? · Can laminate flooring be recycled?
 - **Internal links (from this article):** `/services/renovation-waste-removal`, A10 `/blog/flood-damaged-furniture-disposal-dubai`
 - **Linked from (planned articles):** A10; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** —
 - **Research sources:** OWN
@@ -1020,7 +1020,7 @@
 - **Questions to answer:** How are built-in wardrobes removed? · Can a wardrobe be reused?
 - **Internal links (from this article):** `/services/renovation-waste-removal`, `/services/furniture-removal`
 - **Linked from (planned articles):** D2, D3; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** Steps
 - **GEO:** —
 - **Research sources:** OWN
@@ -1153,7 +1153,7 @@
 - **Questions to answer:** What should I check after a renovation? · Who removes leftover materials?
 - **Internal links (from this article):** `/services/renovation-waste-removal`, D8 `/blog/does-your-renovation-contractor-remove-debris`, E9 `/blog/site-clean-up-before-handover-dubai`, D12 `/blog/declutter-before-selling-or-renting-dubai`
 - **Linked from (planned articles):** E9; also from its target service page's `related` list once published
-- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (PROPOSED page)) · **CTA:** Schedule a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Schedule a Pickup
 - **AEO:** Checklist
 - **GEO:** —
 - **Research sources:** AC, OWN
@@ -1311,9 +1311,9 @@
   - H2: Booking collection
   - H2: Common questions — 2–4 of the questions below as H2/H3 headings in the body (articles have no FAQ component or FAQPage schema; see the article template, element 11) · closing CTA sentence
 - **Questions to answer:** How should I bag renovation waste? · Can tiles and plaster go in the same bag?
-- **Internal links (from this article):** D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, E3 `/blog/how-to-dispose-of-rubble-dubai`, `/services/debris-removal`, E6 `/blog/skip-hire-or-junk-collection-dubai`
+- **Internal links (from this article):** `/services/renovation-waste-removal`, D1 `/blog/how-to-dispose-of-renovation-waste-dubai`, E3 `/blog/how-to-dispose-of-rubble-dubai`, `/services/debris-removal`, E6 `/blog/skip-hire-or-junk-collection-dubai`
 - **Linked from (planned articles):** D4, E3, E5; also from its target service page's `related` list once published
-- **Target service page:** `/services/debris-removal` (Debris & construction waste removal (PROPOSED page)) · **CTA:** Book a Pickup
+- **Target service page:** `/services/renovation-waste-removal` (Renovation waste removal (new page, 5 Dec 2026)) · **CTA:** Book a Pickup
 - **AEO:** List snippet
 - **GEO:** DM sorting requirement cited
 - **Research sources:** AC, DMCD

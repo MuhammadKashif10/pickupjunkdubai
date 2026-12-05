@@ -20,7 +20,7 @@
 | Organic sessions and landing pages | GA4; or `/seo posthog` if PostHog is used | **Not connected** | Monthly |
 | Leads: contact-form submissions, `tel:` and WhatsApp clicks | GA4 events (needs a code change and owner approval), Resend email count, owner's call/WhatsApp log | **Not set up** | Weekly |
 | Core Web Vitals (field) | CrUX via PageSpeed Insights API, `/seo google` | **No API key** (keyless quota fails) | Monthly |
-| Core Web Vitals (lab) | Playwright lab run, `pagespeed_check.py` with a key | Lab measured 4 Dec 2026 (CLS 0) | After template or image changes |
+| Core Web Vitals (lab) | Playwright lab run, `pagespeed_check.py` with a key (Lighthouse CLI not installed locally) | Lab measured 4 and 5 Dec 2026 (CLS 0); see log | After template or image changes |
 | Search volumes (UAE) | Google Keyword Planner | **Not available** | When the owner exports it |
 | On-page regressions | `/seo drift baseline <url>` then `/seo drift compare <url>` | No baseline yet | Baseline before the next deploy; compare after each deploy |
 | Local visibility | Google Business Profile Insights; `/seo maps` (DataForSEO only) | GBP not set up | Monthly |
@@ -40,7 +40,9 @@ Add one row per measurement. Newest first. Leave this table empty until real dat
 
 | Date | URL or scope | Metric | Value | Source | Notes |
 |---|---|---|---|---|---|
-| — | — | — | — | — | No measurements yet: Search Console, GA4 and PSI not connected (5 Dec 2026) |
+| 2026-12-05 | `/` (new home page, local build) | Lab LCP / FCP / CLS / transfer (median of 5) | 3.24 s / 2.74 s / 0 / 213 KB | Playwright lab run, mobile, 4× CPU, ~1.6 Mbps, 150 ms latency | Lab only, not field data. Previous home page (3 runs, same method): LCP 2.67–3.27 s, FCP 2.26–3.08 s, CLS 0, 246 KB → no clear regression |
+| 2026-12-05 | `/services/renovation-waste-removal`, `/areas/mirdif` (local build) | Lab LCP / CLS | 2.44 s / 0; 2.67 s / 0 | Same lab method, 1 run each | Lab only |
+| — | Search and traffic metrics | — | — | — | No measurements yet: Search Console, GA4 and PSI not connected (5 Dec 2026) |
 
 ## 5. Before data exists
 

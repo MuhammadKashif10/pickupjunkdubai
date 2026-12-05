@@ -80,6 +80,7 @@ Also read [memory/SEO-PROJECT-CONTEXT.md](memory/SEO-PROJECT-CONTEXT.md) for con
 | [KEYWORD-CLUSTER-MAP.md](strategy/KEYWORD-CLUSTER-MAP.md) | Five themes, ownership incl. proposed service pages, cannibalisation results, SERP evidence | Keyword decisions for planned content | Mapping |
 | [CONTENT-OPPORTUNITY-ANALYSIS.md](strategy/CONTENT-OPPORTUNITY-ANALYSIS.md) | Analysis of the five keyword groups; rejected topics | Changing topics or priorities | Keyword research |
 | [COMPETITOR-CONTENT-GAP-ANALYSIS.md](strategy/COMPETITOR-CONTENT-GAP-ANALYSIS.md) | Competitor content types and gaps | Planning new topics | Competitor research |
+| [PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md](strategy/PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md) (+ `.pdf`) | Owner-facing research report: Google UAE SERP research (5 Dec 2026), five keyword strategies, competitor findings, intent, area plan, day-by-day calendar and all 60 briefs. Generated from the same plan data as the calendar | Presenting or reviewing the plan; checking SERP evidence | Calendar (working briefs), cluster map, mapping |
 
 ### Outside `agents/`
 

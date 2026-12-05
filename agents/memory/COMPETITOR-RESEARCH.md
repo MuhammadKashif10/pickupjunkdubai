@@ -47,6 +47,15 @@ Same-day service, 24/7 availability, free pickup, recycling and donation, truck 
 
 Not yet analysed page by page. Next step: `/seo cluster` Audit Mode (competitor snapshot) or `crawl_site.py` on 2–3 operator sites that appear in a localised UAE SERP, or a manual review (`/seo competitor-pages` only generates comparison pages; it is not a research tool) (service page sections, FAQs, schema, trust signals). Record findings here with URLs and dates.
 
+## 5b. Observations 5 Dec 2026 — Google UAE and page crawl [SERP]
+
+- **Method:** google.com `gl=ae&hl=en&pws=0` (25 queries, searcher outside the UAE — indicative only) and a Playwright crawl of 8 pages. Details and tables: [../strategy/PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md §4](../strategy/PICKUP-JUNK-DUBAI-30-DAY-SEO-KEYWORD-PLAN.md#4-competitor-research-findings).
+- **Recurring domains:** takemyjunkuae.com, junkserviceindubai.com, alphajunkremoving.com, dubaijunkcollection.com, junkremovaldubai24.com, dubaiwaste.com, takemyjunk.services, junkremovalservices.ae; Averda for waste and construction-waste queries; dm.gov.ae on most commercial queries.
+- **Home pages:** 990–2,216 words; pattern = services grid, process, why us, areas, latest guides, FAQ (FAQPage), CTA.
+- **Area pages:** every area query tested is led by operator area pages (667–1,455 words, 3–5 area FAQs, BreadcrumbList + Service + FAQPage); local claims (parking, lift rules) are unverified.
+- **Schema:** LocalBusiness with AggregateRating and many Review items on the operator's own site (junkserviceindubai) — not eligible for review stars; we don't copy it.
+- **Claims seen, never copied:** free, same-day, from AED 150/350/400, insured, uniformed, DM-licensed, waste-transfer note in 24h, 92% recycling, customer counts.
+
 ## 6. Log format for new entries
 
 `| YYYY-MM-DD | Observation | Source URL or tool |` — label anything that isn't directly observed as [S].

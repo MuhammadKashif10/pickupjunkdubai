@@ -34,7 +34,9 @@ Header/footer: Services, Areas, About, Blog, Contact on every page.
 - appliance-removal ↔ household-junk
 - Every article → its service(s) and the other articles
 
-Gaps [S]: office-clear-outs, appliance-removal and balcony-and-garden-junk have no article yet. Don't link them to off-topic articles just to add links. The 30-day plan fills these gaps (e.g. B4 → office, C5 → appliance, B11 → balcony) once published.
+Gaps [S]: office-clear-outs and appliance-removal have no article yet (household-junk now links to the room-by-room guide; balcony ↔ garden-waste link to each other since 5 Dec 2026). Don't link them to off-topic articles just to add links. The 30-day plan fills these gaps (e.g. B4 → office, C5 → appliance, B11 → balcony) once published.
+
+**Implemented 5 Dec 2026 (local build, not deployed) [AC]:** home → all 8 services (cards and "Items we collect"), 6 areas and the published guides ("Helpful guides", updates automatically); renovation → household junk and appliances; household junk → room-by-room guide; area pages → 1–2 guides matching their property type (apartments: handover and room-by-room guides; villas: furniture and room-by-room guides). 45 internal links checked, 0 broken.
 
 **Planned content [S]:** every brief in the [calendar](../strategy/30-DAY-PUBLISHING-CALENDAR.md) lists its outgoing links and the planned articles that link to it ("Linked from"; validated 5 Dec 2026: every planned article links to a service page and has at least one planned inbound link). Rules: link only to **live** URLs; links to proposed service pages wait until those pages exist; when an article goes live, add the "Linked from" links in articles already published. Pillars: D1 (renovation), E2 (debris), C1 (garden waste), B2 (municipal service) — each proposed service page should link down to its pillar once both are live.
 
