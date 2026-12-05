@@ -25,6 +25,8 @@ export const metadata: Metadata = {
   },
   description: 'Junk removal and collection in Dubai for homes and offices: old furniture, appliances, electronics and household and office junk.',
   applicationName: site.name,
+  // Google Search Console ownership (URL-prefix property https://pickupjunkdubai.com/). Keep this tag.
+  verification: { google: 'ZD_oNnGVP4GvuJVUKeA30QpENyBmWv073t5YhUFKKMI' },
   openGraph: {
     type: 'website',
     siteName: site.name,
