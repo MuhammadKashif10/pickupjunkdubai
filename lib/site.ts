@@ -9,7 +9,7 @@ export const site = {
   url: 'https://pickupjunkdubai.com',
   domain: 'pickupjunkdubai.com',
   description:
-    'Pickup Junk Dubai is a junk removal and collection service in Dubai. We collect old furniture, appliances, electronics and household and office junk from homes and offices across Dubai, from any room and any floor, and take it to authorised waste disposal or recycling facilities.',
+    'Pickup Junk Dubai is a junk removal and collection service in Dubai. We collect old furniture, appliances, electronics, household and office junk, renovation debris and garden green waste from homes and offices across Dubai, from any room and any floor, and take it to authorised waste disposal or recycling facilities.',
 
   // Shown as written; links are built from the digits. Set to null to hide.
   whatsapp: '+971 55 356 3316' as string | null,

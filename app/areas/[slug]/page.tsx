@@ -13,6 +13,7 @@ import {
   type ImageKey,
   type PropertyKind,
 } from '@/lib/content';
+import { publishedPosts } from '@/lib/posts';
 import { pageMeta } from '@/lib/seo';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -25,6 +26,15 @@ export function generateStaticParams() {
 const KIND_IMAGE: Record<PropertyKind, ImageKey> = { apartments: '03', villas: '12', offices: '13' };
 
 const KIND_LABEL: Record<PropertyKind, string> = { apartments: 'apartments', villas: 'villas', offices: 'offices' };
+
+/** Published guides that fit the area's main property type (none for offices until an office guide is live). */
+const KIND_GUIDES: Record<PropertyKind, string[]> = {
+  apartments: ['clearing-out-before-handing-back-keys', 'moving-out-room-by-room-guide'],
+  villas: ['furniture-you-no-longer-need', 'moving-out-room-by-room-guide'],
+  offices: [],
+};
+const guidesForArea = (a: Area) =>
+  publishedPosts.filter((p) => a.kinds.some((k) => KIND_GUIDES[k].includes(p.slug))).slice(0, 2);
 
 /** "apartments, villas and offices" */
 const listText = (items: string[]) =>
@@ -56,6 +66,8 @@ export default async function AreaPage({ params }: Props) {
   const primary = a.kinds[0];
   const areaServices = servicesForArea(a);
   const nearby = a.nearby.filter((n) => areas.some((o) => o.name === n));
+  const guides = a.indexable ? guidesForArea(a) : [];
+  const checklist = a.local ? [a.local.tip, ...bookingChecklist[primary]] : bookingChecklist[primary];
 
   return (
     <>
@@ -91,10 +103,25 @@ export default async function AreaPage({ params }: Props) {
           </div>
         </section>
 
-        <section className="section" aria-label="Helpful details" style={{ paddingTop: 0 }}>
+        {a.local && (
+          <section className="section soft" aria-labelledby="local-title">
+            <div className="wrap two-narrow">
+              <h2 id="local-title" className="h2">Collecting in {a.name}</h2>
+              <div className="copy">
+                <p className="lede">{a.local.text}</p>
+                <p className="muted">
+                  We collect from any room and any floor, so you don’t need to bring anything down first. Tell us
+                  what needs to go and we’ll arrange the collection with you.
+                </p>
+              </div>
+            </div>
+          </section>
+        )}
+
+        <section className="section" aria-label="Helpful details" style={a.local ? undefined : { paddingTop: 0 }}>
           <div className="wrap">
-            <Panel split title="Helpful to tell us" text="Mention these when you contact us.">
-              <Ticks one items={bookingChecklist[primary]} />
+            <Panel split title="Helpful to tell us" text={`Mention these when you contact us about a collection in ${a.name}.`}>
+              <Ticks one items={checklist} />
             </Panel>
           </div>
         </section>
@@ -102,6 +129,22 @@ export default async function AreaPage({ params }: Props) {
         <HowItWorks />
 
         <FaqSection title={`Junk removal in ${a.name}: questions`} items={areaFaq(a)} firstOpen={false} />
+
+        {guides.length > 0 && (
+          <section className="section line-top" aria-labelledby="guides-title">
+            <div className="wrap">
+              <div className="sec-head">
+                <h2 id="guides-title" className="h2">Helpful guides</h2>
+                <Link className="more" href="/blog">All guides</Link>
+              </div>
+              <ul className="chips">
+                {guides.map((p) => (
+                  <li key={p.slug}><Link href={`/blog/${p.slug}`}>{p.title}</Link></li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
 
         {nearby.length > 0 && (
           <section className="section line-top" aria-labelledby="near-title">

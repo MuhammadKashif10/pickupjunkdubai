@@ -381,3 +381,18 @@ fieldset.field{border:0;margin:0;padding:0}
 /* Keep the last footer line clear of the floating buttons */
 .footer{padding-bottom:96px}
 @media print{.float-btn{display:none}}
+
+/* Home: items we collect, and reasons (confirmed facts only) */
+.itemgroups,.reasons{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.itemgroups li{padding-top:18px;border-top:2px solid #E4E1E3}
+.itemgroups .ig-title{font-family:var(--heading);font-weight:600;font-size:18px;margin:0}
+.itemgroups .ig-title a{color:#292B2C;text-decoration:none}
+.itemgroups .ig-title a:hover{color:#9B245F}
+.itemgroups p + p{color:#59575C;font-size:15px;margin-top:8px}
+.reasons{grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.reasons li{background:#FFFFFF;border-radius:var(--radius);padding:28px 24px}
+.reasons h3{font-size:19px}
+.reasons p{color:#59575C;font-size:15px;margin-top:10px}
+.reasons a{color:#9B245F;font-weight:600;white-space:nowrap}
+@media (max-width: 1100px){.itemgroups,.reasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width: 640px){.itemgroups,.reasons{grid-template-columns:minmax(0,1fr);gap:20px}.reasons li{padding:22px 20px}}

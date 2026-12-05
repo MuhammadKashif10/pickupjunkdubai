@@ -37,7 +37,7 @@ export function localBusinessSchema(): Schema {
     logo: absoluteUrl('/images/logo.webp'),
     image: absoluteUrl(DEFAULT_OG_IMAGE.url),
     areaServed: SERVICE_AREAS,
-    knowsAbout: ['Junk removal', 'Furniture removal', 'Appliance removal', 'Office clearance', 'House clearance'],
+    knowsAbout: ['Junk removal', 'Furniture removal', 'Appliance removal', 'Office clearance', 'House clearance', 'Renovation waste removal', 'Garden waste removal'],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Junk removal services in Dubai',

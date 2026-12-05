@@ -47,6 +47,8 @@ export type Service = {
  * Facts confirmed by the business owner (29 Nov 2026). FAQ answers and page copy reuse
  * these exact statements, so nothing goes beyond what was confirmed.
  * Not confirmed yet (keep hidden): pricing, timing, whether the customer must be present.
+ * Renovation debris and green waste: confirmed by the owner on 4 Dec 2026 (chat answers).
+ * Not confirmed: soil, tree trimming, bags for debris, hazardous materials, permits or licences.
  */
 export const confirmed = {
   insideCollection:
@@ -56,6 +58,9 @@ export const confirmed = {
   disposal: 'We take everything we collect to authorised waste disposal or recycling facilities.',
   electronics:
     'Yes. We collect electronics from homes and offices, including TVs, computers, monitors and printers, and take them to authorised waste disposal or recycling facilities.',
+  renovationDebris:
+    'Yes. We collect renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms.',
+  greenWaste: 'Yes. We collect garden green waste, including cuttings, branches, palm fronds and grass.',
 };
 
 const serviceFaq = (thing: string): Faq[] => [
@@ -134,6 +139,7 @@ export const services: Service[] = [
     faq: serviceFaq('household items'),
     related: [
       { before: 'Fridges, washing machines and other large appliances: see ', href: '/services/appliance-removal', anchor: 'appliance removal', after: '.' },
+      { before: 'Not sure what to keep? Our ', href: '/blog/moving-out-room-by-room-guide', anchor: 'room-by-room decluttering guide', after: ' works for any clear-out, not only a move.' },
     ],
   },
   {
@@ -180,6 +186,35 @@ export const services: Service[] = [
     ],
   },
   {
+    slug: 'renovation-waste-removal',
+    name: 'Renovation waste removal',
+    short: 'Rubble, tiles, plaster, broken fixtures and old kitchens and bathrooms.',
+    typical: 'rubble, tiles, plaster, old fixtures',
+    image: '09',
+    headline: 'Renovation waste removal in Dubai',
+    seoTitle: 'Renovation Waste Removal in Dubai',
+    description: 'Renovation waste removal in Dubai: rubble, tiles, plaster, concrete pieces, broken fixtures and old kitchens and bathrooms collected. Tell us what needs to go.',
+    focus: 'Renovation waste removal',
+    itemsHeading: 'Renovation waste we collect',
+    lede: 'Finished a kitchen, bathroom or flooring job? Tell us what’s left behind and where it is, and we’ll arrange the collection with you.',
+    items: ['Rubble', 'Broken tiles', 'Plaster', 'Concrete pieces', 'Broken fixtures', 'Old kitchen units', 'Old bathroom fittings'],
+    faq: [
+      { q: 'What renovation waste do you collect?', a: confirmed.renovationDebris },
+      { q: 'Do you collect from inside my flat, villa or office?', a: confirmed.insideCollection },
+      { q: 'Do you supply bags for the debris?', a: null },
+      { q: 'How much does a collection cost?', a: null },
+      { q: 'What happens to the debris after collection?', a: confirmed.disposal },
+    ],
+    spotlight: {
+      heading: 'Old kitchens and bathrooms',
+      text: 'Replacing a kitchen or bathroom? We collect the old units, fittings and broken fixtures along with the rubble and tiles, from any room and any floor.',
+    },
+    related: [
+      { before: 'Clearing furniture and boxes before the work starts? See ', href: '/services/household-junk', anchor: 'household junk removal', after: '.' },
+      { before: 'Replacing the fridge or cooker too? See ', href: '/services/appliance-removal', anchor: 'appliance removal', after: '.' },
+    ],
+  },
+  {
     slug: 'balcony-and-garden-junk',
     name: 'Balcony and garden junk',
     short: 'Old outdoor chairs, plant pots and other balcony or garden items.',
@@ -193,6 +228,37 @@ export const services: Service[] = [
     lede: 'Faded outdoor chairs, empty pots, a broken parasol? Tell us what needs to go and we’ll arrange the collection with you.',
     items: ['Outdoor chairs and tables', 'Plant pots', 'Parasols', 'Old barbecues', 'Garden tools', 'Balcony storage'],
     faq: serviceFaq('balcony and garden items'),
+    related: [
+      { before: 'Cuttings, branches, palm fronds or grass? See ', href: '/services/garden-waste-removal', anchor: 'garden waste removal', after: '.' },
+    ],
+  },
+  {
+    slug: 'garden-waste-removal',
+    name: 'Garden waste removal',
+    short: 'Garden cuttings, branches, palm fronds and grass.',
+    typical: 'cuttings, branches, palm fronds, grass',
+    image: '02', // TODO: replace with a real photo of garden green waste
+    headline: 'Garden waste removal in Dubai',
+    seoTitle: 'Garden Waste Removal in Dubai',
+    description: 'Garden waste removal in Dubai: cuttings, branches, palm fronds and grass collected from villas and homes. Tell us what needs to go and we’ll arrange it.',
+    focus: 'Garden waste removal',
+    itemsHeading: 'Garden waste we collect',
+    lede: 'Cut back the hedges, trimmed a palm or cleared an overgrown corner? Tell us what green waste needs to go and where it is, and we’ll arrange the collection with you.',
+    items: ['Garden cuttings', 'Branches', 'Palm fronds', 'Grass'],
+    faq: [
+      { q: 'What garden waste do you collect?', a: confirmed.greenWaste },
+      { q: 'Do you collect soil or sand?', a: null },
+      { q: 'Do you also trim trees or cut grass?', a: null },
+      { q: 'How much does a collection cost?', a: null },
+      { q: 'What happens to the garden waste after collection?', a: confirmed.disposal },
+    ],
+    spotlight: {
+      heading: 'Palm fronds and branches',
+      text: 'Palm fronds and cut branches are bulky and awkward to get rid of. Tell us roughly how much there is and where it is — garden, driveway or roof — and we’ll arrange the collection.',
+    },
+    related: [
+      { before: 'Old outdoor chairs, plant pots or a broken parasol? See ', href: '/services/balcony-and-garden-junk', anchor: 'balcony and garden junk removal', after: '.' },
+    ],
   },
 ];
 
@@ -222,6 +288,8 @@ export type Area = {
   nearby: string[];
   /** One or two factual sentences about the area. Required for `indexable`. */
   intro?: string;
+  /** Area-specific detail for indexable pages: public geography only (no building rules, no customer stories). */
+  local?: { text: string; tip: [string, string] };
   indexable?: boolean;
 };
 
@@ -229,7 +297,8 @@ type AreaInput = Omit<Area, 'slug'>;
 
 const areaData: AreaInput[] = [
   { name: 'Al Barsha', kinds: ['apartments', 'villas', 'offices'], nearby: ['Al Quoz', 'Dubai Hills Estate', 'The Greens', 'Jumeirah Village Circle', 'Jumeirah'], indexable: true,
-    intro: 'Al Barsha, around Mall of the Emirates, has a mix of apartment buildings, villas and offices.' },
+    intro: 'Al Barsha, around Mall of the Emirates, has a mix of apartment buildings, villas and offices.',
+    local: { text: 'Al Barsha is divided into Al Barsha 1, 2 and 3, with Al Barsha South beyond them. Apartment buildings, villas and offices are spread across all of them, so one collection can look very different from the next.', tip: ['Which part of Al Barsha', '— e.g. Al Barsha 1 — and the building or villa number'] }, },
   { name: 'Al Furjan', kinds: ['villas', 'apartments'], nearby: ['Discovery Gardens', 'Jumeirah Lake Towers'] },
   { name: 'Al Nahda', kinds: ['apartments'], nearby: ['Al Qusais', 'Mirdif', 'Deira'] },
   { name: 'Al Quoz', kinds: ['offices', 'apartments'], nearby: ['Al Barsha', 'Business Bay', 'Dubai Hills Estate', 'Jumeirah'] },
@@ -237,7 +306,8 @@ const areaData: AreaInput[] = [
   { name: 'Arabian Ranches', kinds: ['villas'], nearby: ['Motor City', 'Sports City', 'Dubai Hills Estate'] },
   { name: 'Bur Dubai', kinds: ['apartments', 'offices'], nearby: ['Karama', 'Deira', 'Jumeirah'] },
   { name: 'Business Bay', kinds: ['apartments', 'offices'], nearby: ['Downtown Dubai', 'Al Quoz', 'Jumeirah'], indexable: true,
-    intro: 'Business Bay is a district of office and apartment towers along the Dubai Water Canal.' },
+    intro: 'Business Bay is a district of office and apartment towers along the Dubai Water Canal.',
+    local: { text: 'Most of Business Bay is high-rise: residential towers, office towers and buildings that mix both, many of them along the Dubai Water Canal. Office clear-outs and apartment move-outs are both common reasons to clear space here.', tip: ['Home or office', '— and the tower name and floor'] }, },
   { name: 'Deira', kinds: ['apartments', 'offices'], nearby: ['Bur Dubai', 'Karama', 'Al Qusais', 'Al Nahda'], indexable: false, // hidden from Google: too similar to Business Bay; set true once it has its own local detail
     intro: 'Deira is one of Dubai’s oldest districts, with dense apartment buildings, shops and offices around Dubai Creek.' },
   { name: 'Discovery Gardens', kinds: ['apartments'], nearby: ['Al Furjan', 'Jumeirah Lake Towers'] },
@@ -245,18 +315,22 @@ const areaData: AreaInput[] = [
     intro: 'Downtown Dubai is a district of high-rise apartments and offices around Burj Khalifa and Dubai Mall.' },
   { name: 'Dubai Hills Estate', kinds: ['villas', 'apartments'], nearby: ['Al Barsha', 'Al Quoz', 'Arabian Ranches'] },
   { name: 'Dubai Marina', kinds: ['apartments'], nearby: ['Jumeirah Beach Residence', 'Jumeirah Lake Towers', 'Palm Jumeirah', 'The Greens'], indexable: true,
-    intro: 'Dubai Marina is a waterfront district made up mostly of high-rise apartment towers.' },
+    intro: 'Dubai Marina is a waterfront district made up mostly of high-rise apartment towers.',
+    local: { text: 'Dubai Marina is built around a long man-made marina lined mostly with residential towers, so almost every collection here starts on an upper floor.', tip: ['How much there is', 'roughly, so we know what to expect for the lift'] }, },
   { name: 'Dubai Silicon Oasis', kinds: ['apartments', 'villas', 'offices'], nearby: ['International City', 'Mirdif'] },
   { name: 'International City', kinds: ['apartments'], nearby: ['Dubai Silicon Oasis', 'Mirdif'] },
   { name: 'Jumeirah', kinds: ['villas'], nearby: ['Downtown Dubai', 'Business Bay', 'Bur Dubai', 'Al Barsha'] },
   { name: 'Jumeirah Beach Residence', kinds: ['apartments'], nearby: ['Dubai Marina', 'Jumeirah Lake Towers', 'Palm Jumeirah'] },
   { name: 'Jumeirah Lake Towers', kinds: ['apartments', 'offices'], nearby: ['Dubai Marina', 'Jumeirah Beach Residence', 'The Greens', 'Discovery Gardens'], indexable: true,
-    intro: 'Jumeirah Lake Towers (JLT) is a cluster of residential and office towers set around man-made lakes.' },
+    intro: 'Jumeirah Lake Towers (JLT) is a cluster of residential and office towers set around man-made lakes.',
+    local: { text: 'JLT’s towers are grouped into lettered clusters set around man-made lakes, with apartments and offices often in the same cluster.', tip: ['Your cluster letter', '— e.g. Cluster D — and the tower name'] }, },
   { name: 'Jumeirah Village Circle', kinds: ['apartments', 'villas'], nearby: ['Sports City', 'Motor City', 'Al Barsha'], indexable: true,
-    intro: 'Jumeirah Village Circle (JVC) has a mix of apartment buildings, villas and townhouses.' },
+    intro: 'Jumeirah Village Circle (JVC) has a mix of apartment buildings, villas and townhouses.',
+    local: { text: 'JVC is laid out in numbered districts, with apartment buildings, villas and townhouses side by side, so it helps to know which kind of home we’re collecting from.', tip: ['Your district number', 'and the building, villa or townhouse'] }, },
   { name: 'Karama', kinds: ['apartments'], nearby: ['Bur Dubai', 'Deira'] },
   { name: 'Mirdif', kinds: ['villas', 'apartments'], nearby: ['Al Qusais', 'Al Nahda', 'International City', 'Dubai Silicon Oasis'], indexable: true,
-    intro: 'Mirdif is a mainly residential area of villas and townhouses, with some apartment buildings.' },
+    intro: 'Mirdif is a mainly residential area of villas and townhouses, with some apartment buildings.',
+    local: { text: 'Mirdif is mainly villas and townhouses on residential streets, with some apartment buildings. In a villa, things to clear are often in the garage, on the roof or in the garden as well as inside.', tip: ['Street and villa number', 'and whether items are inside, in the garage or garden'] }, },
   { name: 'Motor City', kinds: ['apartments', 'villas'], nearby: ['Sports City', 'Arabian Ranches', 'Jumeirah Village Circle'] },
   { name: 'Palm Jumeirah', kinds: ['apartments', 'villas'], nearby: ['Dubai Marina', 'Jumeirah Beach Residence'] },
   { name: 'Sports City', kinds: ['apartments'], nearby: ['Motor City', 'Jumeirah Village Circle', 'Arabian Ranches'] },
@@ -279,8 +353,8 @@ export const priorityAreas = areas.filter((a) => a.indexable);
 
 /* Services most relevant to each property type, best first. */
 const KIND_SERVICES: Record<PropertyKind, string[]> = {
-  apartments: ['furniture-removal', 'moving-clear-outs', 'appliance-removal', 'household-junk'],
-  villas: ['furniture-removal', 'balcony-and-garden-junk', 'household-junk', 'appliance-removal'],
+  apartments: ['furniture-removal', 'moving-clear-outs', 'appliance-removal', 'household-junk', 'renovation-waste-removal'],
+  villas: ['furniture-removal', 'garden-waste-removal', 'balcony-and-garden-junk', 'household-junk', 'appliance-removal', 'renovation-waste-removal'],
   offices: ['office-clear-outs', 'furniture-removal', 'moving-clear-outs'],
 };
 
@@ -335,7 +409,7 @@ const bookingAnswer = site.phone
   : null;
 
 export const homeFaq: Faq[] = [
-  { q: 'What kinds of junk do you collect?', a: 'All kinds of junk: old furniture, appliances and electronics, household clutter, office furniture and equipment, the things left behind when you move out, and balcony and garden junk. If you’re not sure about a particular item, contact us and ask.' },
+  { q: 'What kinds of junk do you collect?', a: 'All kinds of junk: old furniture, appliances and electronics, household clutter, office furniture and equipment, the things left behind when you move out, renovation debris, garden green waste, and balcony and garden junk. If you’re not sure about a particular item, contact us and ask.' },
   { q: 'Which areas do you cover?', a: 'We collect across Dubai, from apartments, villas and offices.' },
   { q: 'How do I book a junk collection?', a: bookingAnswer },
   { q: 'How much does a collection cost?', a: null },
@@ -343,6 +417,8 @@ export const homeFaq: Faq[] = [
   { q: 'Do I need to be there during the collection?', a: null },
   { q: 'Do I need to bring items outside first?', a: confirmed.noNeedToBringOut },
   { q: 'What happens to my junk after collection?', a: confirmed.disposal },
+  { q: 'Do you collect renovation debris?', a: confirmed.renovationDebris },
+  { q: 'Do you collect garden waste?', a: confirmed.greenWaste },
 ];
 
 export const contactFaq: Faq[] = [
@@ -376,7 +452,7 @@ export function areaFaq(a: Area): Faq[] {
   if (a.kinds.includes('villas')) {
     faq.push({
       q: `Do you collect garden and outdoor items from villas in ${a.name}?`,
-      a: 'Yes. Along with furniture and household junk, we collect balcony and garden items such as outdoor chairs and tables, plant pots, parasols, old barbecues and garden tools.',
+      a: 'Yes. We collect garden green waste such as cuttings, branches, palm fronds and grass, and outdoor items such as chairs and tables, plant pots, parasols, old barbecues and garden tools.',
     });
   }
   if (a.kinds.includes('offices')) {

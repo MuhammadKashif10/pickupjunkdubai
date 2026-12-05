@@ -8,7 +8,7 @@ import { pageMeta } from '@/lib/seo';
 export const metadata: Metadata = pageMeta({
   title: 'Junk Removal Services in Dubai',
   description:
-    'Furniture, appliance, household, office, moving-out and garden junk removal in Dubai. See what we collect, or tell us what you have.',
+    'Furniture, appliance, household, office, moving-out, renovation waste and garden waste removal in Dubai. See what we collect, or tell us what you have.',
   path: '/services',
 });
 
