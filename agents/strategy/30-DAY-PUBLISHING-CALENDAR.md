@@ -111,7 +111,7 @@
 
 #### 2A · E2 — Construction Waste Disposal in Dubai: The Rules Explained
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/construction-waste-disposal-dubai-rules`
 - **Primary keyword:** construction waste disposal dubai [SERP]
 - **Secondary keywords:** how to get rid of construction waste [SERP] · construction waste management dubai [S]
@@ -138,7 +138,7 @@
 
 #### 2B · A2 — How to Dispose of a Mattress in Dubai
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 7 Dec 2026 (pushing to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/how-to-dispose-of-a-mattress-in-dubai`
 - **Primary keyword:** how to dispose mattress in dubai [SERP]
 - **Secondary keywords:** how to dispose old mattress in dubai [SERP] · how to get rid of old mattress in dubai [SERP] · where to throw away mattress [SERP]
@@ -170,7 +170,7 @@
 
 #### 3A · B2 — Dubai Municipality Bulky Waste Collection: How It Works
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 7 Dec 2026 (pushing to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/dubai-municipality-bulky-waste-collection-guide`
 - **Primary keyword:** dubai municipality bulky waste collection [SERP]
 - **Secondary keywords:** dubai municipality bulky waste collection number [SERP] · dubai municipality junk removal [SERP] · free junk removal dubai municipality [SERP]
@@ -224,7 +224,7 @@
 
 #### 4A · E3 — How to Dispose of Rubble, Bricks and Concrete
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/how-to-dispose-of-rubble-dubai`
 - **Primary keyword:** how to dispose of rubble [SERP]
 - **Secondary keywords:** how to get rid of bricks and rubble [SERP] · how to reuse concrete rubble [SERP]
@@ -335,7 +335,7 @@
 
 #### 6A · E1 — What Is Construction Debris? Types and How They're Handled
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/what-is-construction-debris`
 - **Primary keyword:** what is construction debris [SERP]
 - **Secondary keywords:** what is demolition waste [SERP] · construction waste examples [SERP] · what is considered rubble [SERP]
@@ -389,7 +389,7 @@
 
 #### 7A · E4 — How to Dispose of Old Tiles
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/how-to-dispose-of-old-tiles`
 - **Primary keyword:** how to dispose old tiles [SERP]
 - **Secondary keywords:** where to dispose old tiles [SERP] · how to recycle old tiles [SERP]
@@ -496,7 +496,7 @@
 
 #### 9A · E6 — Skip Hire or Junk Collection for Renovation Waste?
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/skip-hire-or-junk-collection-dubai`
 - **Primary keyword:** skip hire vs junk removal [S]
 - **Secondary keywords:** skip hire dubai [SERP] · skip bin dubai [SERP]
@@ -712,7 +712,7 @@
 
 #### 13A · E8 — Office and Shop Strip-Out Waste in Dubai
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/office-and-shop-strip-out-waste-dubai`
 - **Primary keyword:** fit out strip out dubai [S]
 - **Secondary keywords:** strip out waste removal [S]
@@ -816,7 +816,7 @@
 
 #### 15A · E7 — Illegal Dumping in Dubai: Why It's Risky and What to Do Instead
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/illegal-dumping-fines-dubai`
 - **Primary keyword:** illegal dumping fine dubai [S]
 - **Secondary keywords:** dumping waste fine dubai [S]
@@ -924,7 +924,7 @@
 
 #### 17A · E9 — Site Clean-Up Before Handover: A Contractor's Checklist
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/site-clean-up-before-handover-dubai`
 - **Primary keyword:** construction site clean up before handover dubai [S]
 - **Secondary keywords:** construction handover checklist dubai [S]
@@ -1031,7 +1031,7 @@
 
 #### 19A · E5 — Gypsum Board and False Ceiling Waste: How to Dispose of It
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/gypsum-board-waste-disposal-dubai`
 - **Primary keyword:** gypsum board disposal [S]
 - **Secondary keywords:** false ceiling removal waste [S]
@@ -1190,7 +1190,7 @@
 
 #### 22A · E10 — Construction Waste Recycling in Dubai
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/construction-waste-recycling-dubai`
 - **Primary keyword:** construction waste recycling dubai [S]
 - **Secondary keywords:** recycled aggregate dubai [S]
@@ -1349,7 +1349,7 @@
 
 #### 25A · E11 — Broken Glass and Old Windows: Safe Disposal in Dubai
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/broken-glass-disposal-dubai`
 - **Primary keyword:** broken glass disposal dubai [S]
 - **Secondary keywords:** shower screen disposal [S] · old window disposal [S]
@@ -1506,7 +1506,7 @@
 
 #### 28A · E12 — Landscaping Debris: Removing Old Paving, Stones and Hardscape
 
-- **Status:** Planned · **Cluster:** Debris Removal
+- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/landscaping-debris-removal-dubai-villa`
 - **Primary keyword:** landscaping debris removal [S]
 - **Secondary keywords:** old paving stones disposal [S] · garden hardscape removal [S]

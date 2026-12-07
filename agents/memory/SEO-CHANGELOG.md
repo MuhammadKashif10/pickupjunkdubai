@@ -15,7 +15,18 @@
 
 ---
 
-### 2026-12-05 — Day 1 articles: D1 renovation waste, C1 garden waste  (this commit, pushed: no)
+### 2026-12-07 — Day 2B & Day 3A articles: A2 mattress disposal, B2 DM bulky waste guide (E2 skipped: blocked)  (this commit, pushed: pending)
+
+- **Skipped (blocked):** **2A · E2** (`/blog/construction-waste-disposal-dubai-rules`) skipped per [CONTENT-ARTICLE-STRUCTURE.md](../standards/CONTENT-ARTICLE-STRUCTURE.md) because its target service page (`/services/debris-removal`) is still proposed/blocked and the owner has not yet confirmed DM C&D waste transport registration/licence status.
+- **Published:** `/blog/how-to-dispose-of-a-mattress-in-dubai` (A2, Day 2B) and `/blog/dubai-municipality-bulky-waste-collection-guide` (B2, Day 3A), with `date: 2026-12-07`.
+- **Sources re-opened 7 Dec 2026 [AC, official]:** `dm.gov.ae` 2020 and 2022 free bulky waste announcements (both 200; covers used household furniture, electrical appliances and electronics; excludes real estate development zones and free zones); `dm.gov.ae/contact/service-centers/` (200; helpline `800900` by phone and WhatsApp); `hub.dm.gov.ae/link/service` (200); Dubai Law No. 18 of 2024 Regulating Waste Management on `dlp.dubai.gov.ae` (200). `Technical-Guideline-No.10-Disposal-of-Unwanted-Materials2.pdf` still redirects to the DM home page and was not cited. Unverified news claims (e.g. pickup turnaround days) were omitted.
+- **Business facts used:** `confirmed.insideCollection` (any room, any floor, service lift), `confirmed.disposal` (authorised waste disposal or recycling facilities). No prices, speed, licence or donation claims.
+- **Links:** Out to `/services/furniture-removal`, `/services/appliance-removal`, `/blog/furniture-you-no-longer-need`, `/blog/how-to-dispose-of-renovation-waste-dubai`, `/blog/how-to-get-rid-of-garden-waste-dubai`, `/contact`, and cross-links between A2 and B2. Inbound links added from `/services/furniture-removal` (`related` in `lib/content.ts`) and `/blog/furniture-you-no-longer-need` (`lib/posts.tsx`), plus home `latestGuides` and `/blog`. Links to planned articles (`A3`, `B3`) wait until those go live.
+- **Titles & meta:** A2 `seoTitle` "How to Dispose of a Mattress in Dubai" (57 chars with suffix, avoids "mattress disposal dubai" owned by `/services/furniture-removal`); B2 `seoTitle` "Dubai Municipality Bulky Waste Guide" (56 chars with suffix). Meta descriptions 152 and 143 chars.
+- **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (56 pages); local server (`localhost:3456`) 200 across all changed routes, 28 internal links / 0 broken, `sitemap.xml` 27 URLs, `/llms.txt` updated, `BlogPosting` + `BreadcrumbList` JSON-LD parse; Claude SEO plugin `page_checks.py` 0 findings (45 checks each) and `content_quality.py` `filler_score: 0`, `ai_pattern_score: 0` on both built HTML files.
+- **Images:** A2 reuses `10` (`10-service-furniture.webp`), B2 reuses `01` (`01-home-about.webp`).
+
+### 2026-12-05 — Day 1 articles: D1 renovation waste, C1 garden waste  (`7d399e7`, pushed: yes in `92ad981`)
 
 - **Published (locally):** `/blog/how-to-dispose-of-renovation-waste-dubai` (D1) and `/blog/how-to-get-rid-of-garden-waste-dubai` (C1), with `date: 2026-12-05`, after the owner approved the plan.
 - **Sources re-opened 5 Dec 2026 [AC, official]:** DM C&D waste collection and transportation guidelines v1.0 (22 Aug 2024); Dubai Law No. 18 of 2024 (issued 4 Sep 2024; Art. 6 dumping and open burning, Art. 20 fines up to AED 500,000 set by resolution); Executive Council Resolution No. 14 of 2015 (SN 7 C&D debris AED 5,000, SN 14 garden waste AED 1,000 — cited as "the 2015 schedule", readers told to check current amounts); DM free bulky waste release (12 Jul 2022; garden waste not mentioned).

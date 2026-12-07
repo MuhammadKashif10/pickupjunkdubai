@@ -99,6 +99,8 @@ export const services: Service[] = [
     related: [
       { before: 'Clearing out a whole home when you move? See ', href: '/services/moving-clear-outs', anchor: 'moving-out clearance', after: '.' },
       { before: 'Weighing up your options? Read ', href: '/blog/furniture-you-no-longer-need', anchor: 'how to dispose of old furniture in Dubai', after: '.' },
+      { before: 'Getting rid of a bed or mattress? See ', href: '/blog/how-to-dispose-of-a-mattress-in-dubai', anchor: 'how to dispose of a mattress in Dubai', after: '.' },
+      { before: 'Checking the public service first? Read ', href: '/blog/dubai-municipality-bulky-waste-collection-guide', anchor: 'how Dubai Municipality bulky waste collection works', after: '.' },
     ],
   },
   {

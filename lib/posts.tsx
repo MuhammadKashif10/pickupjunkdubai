@@ -127,7 +127,7 @@ export const posts: Post[] = [
         <p>Friends, neighbours and community groups are often glad of usable furniture. If you want to donate to a charity, check first that it accepts furniture, what condition it needs to be in, and whether it collects or you have to deliver it.</p>
         <h2 id="f3">Use Dubai Municipality’s bulky waste service</h2>
         <p>Dubai Municipality has described its bulky waste disposal service as one of its free services, covering used household furniture, electrical appliances and electronics. According to the municipality, the service is not available in real estate development zones or free zones, and requests are made through the municipality’s own channels. It also says recycling companies screen and recycle most of the bulky waste it collects.</p>
-        <p>These details come from Dubai Municipality announcements published in <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a> and <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022</a>, so check the current details and whether your community is covered with Dubai Municipality before you rely on it.</p>
+        <p>These details come from Dubai Municipality announcements published in <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a> and <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022</a>, so check the current details and whether your community is covered with Dubai Municipality before you rely on it. For how to submit a request, see our guide to <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection</Link>.</p>
         <h2 id="f4">Have it collected</h2>
         <p>A private collection makes sense when there’s a lot to clear, when items are large or heavy, or when you’d rather not move anything yourself. We collect furniture from inside your home — any room and any floor, using the building’s service lift — and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/furniture-removal">old furniture removal</Link> for what we collect.</p>
         <blockquote>Whichever route you choose, don’t leave furniture next to the bins or on the pavement. Arrange for it to be sold, given away or collected.</blockquote>
@@ -277,6 +277,143 @@ export const posts: Post[] = [
         <h3>Can I put branches in the bin?</h3>
         <p>Small, cut-down branches may be fine if your community allows garden waste in household bins. Large branches and palm fronds can block bins, so arrange a collection for those.</p>
         <p>Have a garden clear-up coming? <Link href="/contact">Tell us what needs to go</Link> and we’ll arrange the collection with you.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-dispose-of-a-mattress-in-dubai',
+    title: 'How to dispose of a mattress in Dubai',
+    seoTitle: 'How to Dispose of a Mattress in Dubai',
+    excerpt: 'Retailer take-back, donation, Dubai Municipality bulky waste or a collection: how to dispose of an old mattress in Dubai without leaving it by the bins.',
+    topic: 'home',
+    image: '10',
+    date: '2026-12-07',
+    toc: [
+      { id: 'm1', label: 'Short answer' },
+      { id: 'm2', label: 'Your options' },
+      { id: 'm3', label: 'Preparing a mattress for collection' },
+      { id: 'm4', label: 'What happens to old mattresses' },
+      { id: 'm5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of a mattress in Dubai, ask your bed retailer about take-back, donate a clean mattress if a local group accepts it, request Dubai Municipality’s bulky waste service where covered, or book a collection from inside your home. Never leave an old mattress beside building bins or on the pavement: Dubai’s waste law bans dumping waste in undesignated places.</p>
+        <p>An old mattress is too large for household chutes or wheelie bins and awkward to carry down stairs or fit into a car. Here is how to get rid of an old mattress in Dubai properly.</p>
+
+        <h2 id="m1">Short answer</h2>
+        <ul>
+          <li><strong>Buying a new bed:</strong> ask the retailer whether it takes away the old mattress on delivery.</li>
+          <li><strong>Clean and usable:</strong> check whether a charity or community group accepts used mattresses.</li>
+          <li><strong>Eligible residential areas:</strong> check Dubai Municipality’s free bulky waste service.</li>
+          <li><strong>Worn out, bulky or outside municipal coverage:</strong> book a private collection from your room.</li>
+        </ul>
+
+        <h2 id="m2">Your options</h2>
+        <h3>Retailer take-back when buying new</h3>
+        <p>Some mattress and furniture retailers offer to take away an old mattress when delivering a replacement. Policies, conditions and any fees vary by store, so ask before you place your order and confirm whether they carry the old mattress out of the bedroom.</p>
+
+        <h3>Donating a clean mattress</h3>
+        <p>If the mattress is clean, dry and in good condition, friends, neighbours or local community groups may be glad of it. Many charities have strict hygiene rules for bedding and mattresses, so check directly that a charity accepts used mattresses and whether it collects or requires drop-off.</p>
+
+        <h3>Dubai Municipality bulky waste collection</h3>
+        <p>Dubai Municipality describes its bulky waste disposal service as a free public service covering used household furniture, electrical appliances and electronics, except in real estate development zones and free zones, according to its <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022 announcement</a> (also noted in <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a>). Check directly with Dubai Municipality whether your address is covered and whether mattresses can be included in your request — see our guide to <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection</Link> for the official channels.</p>
+
+        <h3>A private collection from inside your home</h3>
+        <p>When a mattress is stained, damaged, too heavy to move downstairs, or in a community outside municipal coverage, a private collection is the simplest route. Pickup Junk Dubai collects mattresses, bed frames and other bedroom items from inside your flat or villa — any room and any floor, using the building’s service lift — so you don’t need to carry anything outside. See <Link href="/services/furniture-removal">old furniture removal</Link> for what we collect, or read <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> if you’re clearing other pieces too.</p>
+
+        <h2 id="m3">Preparing a mattress for collection</h2>
+        <p>A few simple steps make collection straightforward, whether you live in a villa or a tower:</p>
+        <ul>
+          <li><strong>Strip the bed first:</strong> remove sheets, pillows, toppers and mattress protectors before the crew arrives.</li>
+          <li><strong>Measure tight turns:</strong> check tight corridors, doorways and lift dimensions if you have a king or super-king mattress.</li>
+          <li><strong>Check with building management:</strong> in apartment buildings, ask whether you need to book the service lift or notify security before large items are carried out.</li>
+          <li><strong>Mention the bed frame:</strong> if the base or headboard is going as well, include it when you arrange the pickup so everything goes in one trip.</li>
+        </ul>
+
+        <h2 id="m4">What happens to old mattresses</h2>
+        <p>Clean mattresses passed on privately or through accepting groups stay in use. For items collected through Dubai Municipality’s bulky waste service, the municipality states in its 2022 announcement that recycling companies screen and recycle most of the collected waste for reuse. Everything Pickup Junk Dubai collects is taken to authorised waste disposal or recycling facilities.</p>
+        <p>Whichever route you use, don’t leave a mattress next to communal bins or on the street. Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> (issued 4 September 2024) prohibits dumping or leaving waste in public places or anywhere not designated for it.</p>
+
+        <h2 id="m5">Common questions</h2>
+        <h3>Can I leave a mattress next to the building bin?</h3>
+        <p>No. Leaving bulky items beside communal bins or on the pavement counts as improper disposal, and buildings generally prohibit blocking bin rooms and shared corridors. Arrange retailer take-back, donation or a scheduled collection instead.</p>
+
+        <h3>Does Dubai Municipality collect mattresses?</h3>
+        <p>Dubai Municipality’s free bulky waste service covers used household furniture, electrical appliances and electronics in eligible areas, excluding real estate development zones and free zones (2022 announcement). Contact Dubai Municipality on 800900 or its digital services portal to confirm current item and address eligibility.</p>
+
+        <h3>Can I donate a used mattress in Dubai?</h3>
+        <p>Only if it is clean and accepted by the recipient. Many charities decline used mattresses for hygiene reasons, so confirm before taking one to a drop-off point or booking a charity pickup.</p>
+
+        <h3>Where can I throw away an old mattress in Dubai?</h3>
+        <p>You can’t throw a mattress in regular household bins or dump it outdoors. Your options are retailer take-back when buying new, donating a clean mattress, using Dubai Municipality’s bulky waste service if your area is covered, or booking a private pickup.</p>
+
+        <p>Need an old mattress or bed frame taken away? <Link href="/contact">Book a pickup</Link> and tell us the mattress size and which floor you’re on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'dubai-municipality-bulky-waste-collection-guide',
+    title: 'Dubai Municipality bulky waste collection: how it works',
+    seoTitle: 'Dubai Municipality Bulky Waste Guide',
+    excerpt: 'What Dubai Municipality’s free bulky waste service covers, who is excluded, how to request a collection, and when a private pickup fits better.',
+    topic: 'home',
+    image: '01',
+    date: '2026-12-07',
+    toc: [
+      { id: 'b1', label: 'Short answer' },
+      { id: 'b2', label: 'What it covers' },
+      { id: 'b3', label: 'Who it does not cover' },
+      { id: 'b4', label: 'How to request it' },
+      { id: 'b5', label: 'When a private collection makes sense' },
+      { id: 'b6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Dubai Municipality offers a free bulky waste disposal service for residents in eligible areas to get rid of used household furniture, electrical appliances and electronics. Requests go through Dubai Municipality’s official digital services hub or its 800900 helpline, and the service excludes real estate development zones and free zones, according to the municipality’s 2022 announcement.</p>
+        <p>This guide explains what the municipal service covers, who is excluded, and how to submit a request through official channels.</p>
+
+        <h2 id="b1">Short answer</h2>
+        <ul>
+          <li><strong>Cost:</strong> Dubai Municipality describes bulky waste disposal as one of its free public services (<a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">DM announcement, 2022</a>).</li>
+          <li><strong>Items covered:</strong> used household furniture, electrical appliances and electronics.</li>
+          <li><strong>Areas excluded:</strong> real estate development zones and free zones.</li>
+          <li><strong>Official channels:</strong> Dubai Municipality’s online services hub or contact centre on 800900 (phone and WhatsApp).</li>
+        </ul>
+
+        <h2 id="b2">What it covers</h2>
+        <p>According to Dubai Municipality announcements published in <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a> and <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022</a>, the bulky waste service is designed for large household items that do not belong in ordinary domestic bins — specifically used household furniture, electrical appliances and electronics. The 2022 announcement also notes that recycling companies screen and recycle most of the collected bulky waste for reuse.</p>
+        <p>It is a residential bulky-item service, not a general contractor clean-up. The 2022 announcement does not list renovation rubble or garden waste under this service — for those, see our guides on <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> and <Link href="/blog/how-to-get-rid-of-garden-waste-dubai">how to get rid of garden waste in Dubai</Link>.</p>
+
+        <h2 id="b3">Who it does not cover</h2>
+        <p>Dubai Municipality’s 2022 announcement states that residents across Dubai can apply for the service except those in real estate development zones and free zones. Many master-planned freehold communities and towers are managed separately from standard municipal residential zones.</p>
+        <p>Because zone boundaries and service arrangements can change, confirm with Dubai Municipality or your community management whether your building or villa is eligible before putting items out.</p>
+
+        <h2 id="b4">How to request it</h2>
+        <p>On Dubai Municipality’s <a href="https://www.dm.gov.ae/contact/service-centers/" rel="noopener noreferrer" target="_blank">official contact and service centres page</a> and services directory (checked 7 December 2026), residents are directed to:</p>
+        <ol>
+          <li><strong>Apply online through the unified services hub:</strong> sign in and submit a waste service request via <a href="https://hub.dm.gov.ae/link/service" rel="noopener noreferrer" target="_blank">Dubai Municipality’s services portal</a>.</li>
+          <li><strong>Contact the 800900 helpline:</strong> call 800900 or message Dubai Municipality’s official WhatsApp helpline listed on its service centres page if you need assistance or want to check whether your address is covered.</li>
+          <li><strong>Follow the placement instructions given:</strong> confirm the scheduled collection window and where items should be left so they are not left unattended in undesignated areas.</li>
+        </ol>
+        <p>Always check the current application steps, required address details and any item limits directly on Dubai Municipality’s portal or via 800900, as digital forms and schedules can change.</p>
+
+        <h2 id="b5">When a private collection makes sense</h2>
+        <p>If your home is in a development zone or free zone outside municipal coverage, if you need items carried out from inside an upper-floor flat or villa rather than moved outside yourself, or if you have a mix of furniture, appliances and renovation leftovers to clear together, a private collection is often more practical. Pickup Junk Dubai collects from inside any room and any floor using the building’s service lift and takes everything to authorised waste disposal or recycling facilities — see <Link href="/services/furniture-removal">old furniture removal</Link>, <Link href="/services/appliance-removal">appliance removal</Link> or our full comparison of options in <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> (or <Link href="/blog/how-to-dispose-of-a-mattress-in-dubai">how to dispose of a mattress in Dubai</Link> for beds and mattresses).</p>
+
+        <h2 id="b6">Common questions</h2>
+        <h3>Is Dubai Municipality bulky waste collection free?</h3>
+        <p>Yes. Dubai Municipality describes bulky waste disposal as one of its free services for eligible residential areas in its 2022 announcement.</p>
+
+        <h3>What is the Dubai Municipality bulky waste collection number?</h3>
+        <p>Dubai Municipality’s official contact centre helpline is 800900, available by phone and through the WhatsApp link on its service centres page, alongside its online services portal.</p>
+
+        <h3>What items does Dubai Municipality collect?</h3>
+        <p>Dubai Municipality’s 2022 announcement lists used household furniture, electrical appliances and electronics. Check with 800900 if you are unsure about a specific item such as a mattress or mixed clutter.</p>
+
+        <h3>Is my community covered?</h3>
+        <p>The service covers Dubai residents outside real estate development zones and free zones, per Dubai Municipality’s 2022 announcement. Confirm eligibility for your exact address via 800900 or your community management before booking.</p>
+
+        <p>Outside municipal coverage or prefer a pickup from inside your home? <Link href="/contact">Arrange collection</Link> with Pickup Junk Dubai and tell us what needs to go.</p>
       </>
     ),
   },
