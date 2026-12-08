@@ -138,7 +138,7 @@
 
 #### 2B · A2 — How to Dispose of a Mattress in Dubai
 
-- **Status:** Written 7 Dec 2026 (pushing to `main`) · **Cluster:** Junk Removal Dubai
+- **Status:** Written 7 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/how-to-dispose-of-a-mattress-in-dubai`
 - **Primary keyword:** how to dispose mattress in dubai [SERP]
 - **Secondary keywords:** how to dispose old mattress in dubai [SERP] · how to get rid of old mattress in dubai [SERP] · where to throw away mattress [SERP]
@@ -170,7 +170,7 @@
 
 #### 3A · B2 — Dubai Municipality Bulky Waste Collection: How It Works
 
-- **Status:** Written 7 Dec 2026 (pushing to `main`) · **Cluster:** Dubai Junk Collection
+- **Status:** Written 7 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/dubai-municipality-bulky-waste-collection-guide`
 - **Primary keyword:** dubai municipality bulky waste collection [SERP]
 - **Secondary keywords:** dubai municipality bulky waste collection number [SERP] · dubai municipality junk removal [SERP] · free junk removal dubai municipality [SERP]
@@ -196,7 +196,7 @@
 
 #### 3B · C5 — How to Dispose of Electronic Waste in Dubai
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Written 8 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/how-to-dispose-of-electronic-waste-dubai`
 - **Primary keyword:** how to dispose electronic waste in dubai [SERP]
 - **Secondary keywords:** where to dispose electronic waste in dubai [SERP] · e waste recycling in dubai [SERP] · e waste dubai municipality [SERP]
@@ -250,7 +250,7 @@
 
 #### 4B · A1 — How to Choose a Junk Removal Company in Dubai
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 8 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/how-to-choose-a-junk-removal-company-dubai`
 - **Primary keyword:** how to choose a junk removal company in dubai [S]
 - **Secondary keywords:** junk removal dubai reviews [SERP] · junk removal companies dubai [S]
@@ -1689,7 +1689,8 @@ Official (dm.gov.ae, dlp.dubai.gov.ae) sources can support facts. News, portal a
 - **E247:** Emirates 24|7: garden waste dumping fine (2015; context only) — https://www.emirates247.com/news/emirates/dump-dubai-garden-waste-dh75-000-fine-2015-09-07-1.602565
 - **BAYUTREC:** Bayut: recycling centres by area (context; verify each location) — https://www.bayut.com/mybayut/recycling-centres-dubai
 - **GNREC:** Gulf News: Dubai free recycling centres (context) — https://gulfnews.com/living-in-uae/ask-us/reduce-waste-save-money-how-to-use-dubais-free-recycling-centres-for-residents-1.1722951934455
-- **BAYUTEW:** Bayut: recycling e-waste in Dubai (context) — https://www.bayut.com/mybayut/how-recycle-electronic-waste-dubai/
+- **BAYUTEW:** Bayut: recycling e-waste in Dubai (context) — https://www.bayut.com/mybayut/how-recycle-electronic-waste-dubai/ — **dead (HTTP 410) on 8 Dec 2026; don't cite**
+- **DMSVC:** DM services page (bulky waste incl. electronics, "doesn't include investment zones"; checked 8 Dec 2026) — https://www.dm.gov.ae/dubai-municipality-services/
 - **MEYDAN:** Meydan FZ: construction waste disposal guide (commercial; context) — https://www.meydanfz.ae/blog/construction-waste-disposal-dubai
 - **NAT:** The National: getting rid of unwanted items; copycat services (context) — https://www.thenationalnews.com/business/money/the-most-cost-effective-way-to-get-rid-of-your-unwanted-items-1.996080
 - **PF:** Property Finder: junk removal services guide (portal) — https://www.propertyfinder.ae/blog/junk-removal-services/

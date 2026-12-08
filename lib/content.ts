@@ -123,6 +123,7 @@ export const services: Service[] = [
     },
     related: [
       { before: 'Small kitchen appliances and everyday clutter: see ', href: '/services/household-junk', anchor: 'household junk removal', after: '.' },
+      { before: 'Clearing old TVs, computers or phones? Read ', href: '/blog/how-to-dispose-of-electronic-waste-dubai', anchor: 'how to dispose of electronic waste in Dubai', after: '.' },
     ],
   },
   {
@@ -162,6 +163,9 @@ export const services: Service[] = [
       heading: 'Computers, printers and other electronics',
       text: 'Office electronics can go in the same collection as your furniture, and we take them to authorised waste disposal or recycling facilities. Remove or wipe any data storage before the collection.',
     },
+    related: [
+      { before: 'Getting rid of computers and printers? Read our guide to ', href: '/blog/how-to-dispose-of-electronic-waste-dubai', anchor: 'disposing of electronic waste in Dubai', after: '.' },
+    ],
   },
   {
     slug: 'moving-clear-outs',

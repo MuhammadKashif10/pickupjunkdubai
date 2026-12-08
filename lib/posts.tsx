@@ -382,6 +382,7 @@ export const posts: Post[] = [
 
         <h2 id="b2">What it covers</h2>
         <p>According to Dubai Municipality announcements published in <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a> and <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022</a>, the bulky waste service is designed for large household items that do not belong in ordinary domestic bins — specifically used household furniture, electrical appliances and electronics. The 2022 announcement also notes that recycling companies screen and recycle most of the collected bulky waste for reuse.</p>
+        <p>For old TVs, computers and other devices, see also <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
         <p>It is a residential bulky-item service, not a general contractor clean-up. The 2022 announcement does not list renovation rubble or garden waste under this service — for those, see our guides on <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> and <Link href="/blog/how-to-get-rid-of-garden-waste-dubai">how to get rid of garden waste in Dubai</Link>.</p>
 
         <h2 id="b3">Who it does not cover</h2>
@@ -399,6 +400,7 @@ export const posts: Post[] = [
 
         <h2 id="b5">When a private collection makes sense</h2>
         <p>If your home is in a development zone or free zone outside municipal coverage, if you need items carried out from inside an upper-floor flat or villa rather than moved outside yourself, or if you have a mix of furniture, appliances and renovation leftovers to clear together, a private collection is often more practical. Pickup Junk Dubai collects from inside any room and any floor using the building’s service lift and takes everything to authorised waste disposal or recycling facilities — see <Link href="/services/furniture-removal">old furniture removal</Link>, <Link href="/services/appliance-removal">appliance removal</Link> or our full comparison of options in <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> (or <Link href="/blog/how-to-dispose-of-a-mattress-in-dubai">how to dispose of a mattress in Dubai</Link> for beds and mattresses).</p>
+        <p>Comparing private collectors? See <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link>.</p>
 
         <h2 id="b6">Common questions</h2>
         <h3>Is Dubai Municipality bulky waste collection free?</h3>
@@ -414,6 +416,179 @@ export const posts: Post[] = [
         <p>The service covers Dubai residents outside real estate development zones and free zones, per Dubai Municipality’s 2022 announcement. Confirm eligibility for your exact address via 800900 or your community management before booking.</p>
 
         <p>Outside municipal coverage or prefer a pickup from inside your home? <Link href="/contact">Arrange collection</Link> with Pickup Junk Dubai and tell us what needs to go.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-dispose-of-electronic-waste-dubai',
+    title: 'How to dispose of electronic waste in Dubai',
+    seoTitle: 'Disposing of Electronic Waste in Dubai',
+    excerpt: 'What counts as e-waste, why it stays out of household bins, and how to get rid of old electronics in Dubai: reuse, take-back, the municipality or a collection.',
+    topic: 'home',
+    image: '11',
+    date: '2026-12-08',
+    toc: [
+      { id: 'e1', label: 'Short answer' },
+      { id: 'e2', label: 'What counts as e-waste' },
+      { id: 'e3', label: 'Drop-off, reuse and recycling options' },
+      { id: 'e4', label: 'Larger items: collection' },
+      { id: 'e5', label: 'Deal with your data first' },
+      { id: 'e6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of electronic waste in Dubai, keep it out of household bins: wipe your data, then sell or give away anything that still works, ask the retailer about take-back when you buy a replacement, use Dubai Municipality’s free bulky waste service for larger electronics if your area is covered, or book a collection that takes the items to authorised waste disposal or recycling facilities.</p>
+        <p>Old TVs, laptops, printers and phones pile up quickly in Dubai homes and offices, especially when you upgrade or move. Here is how to get rid of them safely and legally.</p>
+
+        <h2 id="e1">Short answer</h2>
+        <ul>
+          <li><strong>Still working:</strong> sell it, give it to someone who can use it, or donate it to a group that accepts electronics.</li>
+          <li><strong>Buying a replacement:</strong> ask the store whether it takes back the old device or offers a trade-in.</li>
+          <li><strong>Large or bulky electronics at home:</strong> request Dubai Municipality’s free bulky waste service if your area is covered.</li>
+          <li><strong>Several items, an office, or no time to move them:</strong> book a collection from inside your home or office.</li>
+          <li><strong>Always:</strong> back up and erase personal data, and take out batteries, SIM cards and memory cards where you can.</li>
+        </ul>
+
+        <h2 id="e2">What counts as e-waste</h2>
+        <p>Electronic waste (e-waste) is any unwanted equipment that runs on mains power or batteries. Common household and office examples include:</p>
+        <ul>
+          <li><strong>Screens and computers:</strong> TVs, monitors, laptops, desktop computers, tablets and keyboards.</li>
+          <li><strong>Office equipment:</strong> printers, scanners, routers, phones and shredders.</li>
+          <li><strong>Small appliances:</strong> microwaves, kettles, irons, vacuum cleaners and fans.</li>
+          <li><strong>Large appliances:</strong> fridges, washing machines and cookers are electrical equipment too.</li>
+          <li><strong>Accessories:</strong> cables, chargers, adapters and remote controls.</li>
+        </ul>
+        <p>E-waste is kept separate from ordinary rubbish for a reason. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Recycling of Waste Electrical and Electronic Equipment</a> (version 1.0, 22 August 2024) require recyclers to handle hazardous substances found in e-waste, such as lead and mercury, safely, and to store batteries with their fire risk in mind. Loose batteries are best taken out of devices and kept apart.</p>
+
+        <h2 id="e3">Drop-off, reuse and recycling options</h2>
+        <h3>Reuse: sell, give away or donate</h3>
+        <p>A working laptop, TV or printer is worth more to someone else than to a recycler. Sell it online, offer it to friends, colleagues or neighbours, or check whether a charity or community group accepts electronics and whether it collects or needs a drop-off. Wipe the device first (see below).</p>
+
+        <h3>Retailer take-back or trade-in</h3>
+        <p>When you buy a new phone, laptop or appliance, ask the store whether it takes back the old one or runs a trade-in scheme. Policies differ by store and brand, so check what they accept and whether they collect the old item on delivery.</p>
+
+        <h3>Dubai Municipality’s bulky waste service</h3>
+        <p>Dubai Municipality includes electronics in its free bulky waste service. Its <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">services page</a> (checked 8 December 2026) says residents can dispose of bulky waste like furniture and electronics for free, and that the service does not include investment zones. Its <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022 announcement</a> lists used household furniture, electrical appliances and electronics, excludes real estate development zones and free zones, and says recycling companies screen and recycle most of the items collected. Our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">guide to Dubai Municipality bulky waste collection</Link> explains how to request it.</p>
+
+        <h3>Businesses: accredited recyclers</h3>
+        <p>For businesses, the same 2024 WEEE guideline describes requesting a waste disposal permit through Dubai Municipality’s online Waste Disposal Service (WDS), via <a href="https://hub.dm.gov.ae/link/service" rel="noopener noreferrer" target="_blank">hub.dm.gov.ae</a>, to send waste to a DM-accredited recycler or a facility operated by the municipality. If your office generates a large volume of e-waste, check the current requirements with Dubai Municipality on 800900.</p>
+
+        <h2 id="e4">Larger items: collection</h2>
+        <p>A collection is the practical choice when items are heavy, when there are many of them, or when you are clearing a whole flat or office. Pickup Junk Dubai collects electronics from homes and offices, including TVs, computers, monitors and printers, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities.</p>
+        <p>For fridges, washing machines and other large appliances, see <Link href="/services/appliance-removal">appliance removal</Link>. For desks, computers and printers in one go, see <Link href="/services/office-clear-outs">office clearance</Link>.</p>
+
+        <h2 id="e5">Deal with your data first</h2>
+        <p>Whatever route you choose, your data is your responsibility until the device leaves your hands. Before you sell, donate or hand over any device:</p>
+        <ol>
+          <li><strong>Back up</strong> the photos, files and contacts you want to keep.</li>
+          <li><strong>Sign out</strong> of accounts and turn off device-tracking or activation locks, so the next user can set it up.</li>
+          <li><strong>Factory reset</strong> phones, tablets and laptops using the maker’s instructions.</li>
+          <li><strong>Remove</strong> SIM cards, memory cards and any external drives.</li>
+          <li><strong>Old hard drives:</strong> if a computer won’t start, consider taking the drive out and keeping it, or having it securely wiped or destroyed by a specialist.</li>
+        </ol>
+        <p>Printers, routers and office phones can also store names, numbers and network details, so reset them too.</p>
+
+        <h2 id="e6">Common questions</h2>
+        <h3>How do I dispose of e-waste in Dubai?</h3>
+        <p>Wipe your data, then reuse working items, ask the retailer about take-back, use Dubai Municipality’s free bulky waste service if your area is covered, or book a collection that takes the items to authorised waste disposal or recycling facilities.</p>
+
+        <h3>Does Dubai Municipality collect e-waste?</h3>
+        <p>Yes, through its free bulky waste service, which covers electronics and electrical appliances for eligible residents. Dubai Municipality says the service excludes real estate development zones and free zones (2022) and investment zones (services page, checked 8 December 2026). Check your address on 800900.</p>
+
+        <h3>Can I put old electronics in the household bin?</h3>
+        <p>No. E-waste can contain hazardous substances such as lead and mercury, and batteries can be a fire risk, so keep electronics and loose batteries out of household bins and chutes.</p>
+
+        <h3>Where can I recycle electronics in Dubai?</h3>
+        <p>Ask retailers about take-back schemes, request Dubai Municipality’s bulky waste service, or use a collection service that takes items to authorised recycling or disposal facilities. Businesses with large volumes can apply through Dubai Municipality’s Waste Disposal Service to use an accredited recycler.</p>
+
+        <p>Have old TVs, computers or appliances to clear? <Link href="/contact">Arrange a collection</Link> and tell us what needs to go and which floor you’re on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-choose-a-junk-removal-company-dubai',
+    title: 'How to choose a junk removal company in Dubai',
+    seoTitle: 'Choosing a Junk Removal Company in Dubai',
+    excerpt: 'Five things to check before you book a junk removal company in Dubai, the questions to ask, the red flags to avoid, and what to send for a quote.',
+    topic: 'home',
+    image: '12',
+    date: '2026-12-08',
+    toc: [
+      { id: 'c1', label: 'Quick answer: five things to check' },
+      { id: 'c2', label: 'What to ask before you book' },
+      { id: 'c3', label: 'Red flags' },
+      { id: 'c4', label: 'Free, municipal or paid: which fits' },
+      { id: 'c5', label: 'What to send when you ask for a quote' },
+      { id: 'c6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To choose a junk removal company in Dubai, check five things before you book: exactly what they will take, how the job is quoted, where your junk will go, whether they carry items from inside your home, and whether you can reach them on a fixed name and number with the booking confirmed in writing. A clear answer to each is a better sign than a low headline price or a “free” promise.</p>
+        <p>This guide is for anyone in Dubai comparing collectors for a flat, villa or office clear-out.</p>
+
+        <h2 id="c1">Quick answer: five things to check</h2>
+        <ol>
+          <li><strong>What they take:</strong> your exact items, and anything they don’t collect.</li>
+          <li><strong>How they quote:</strong> what the quote is based on and whether it can change on the day.</li>
+          <li><strong>Where it goes:</strong> authorised waste disposal or recycling facilities, not an empty plot.</li>
+          <li><strong>Who carries it:</strong> collection from the room, or only from the kerb or lobby.</li>
+          <li><strong>Who they are:</strong> one business name and contact number, used consistently, and a written confirmation of the date and items.</li>
+        </ol>
+
+        <h2 id="c2">What to ask before you book</h2>
+        <h3>What exactly will you take?</h3>
+        <p>Send your list and ask the company to confirm every item, including the awkward ones: mattresses, large appliances, electronics, renovation debris or garden waste. Ask whether there is anything they don’t collect, such as paint, chemicals or gas cylinders, so nothing is left behind on the day.</p>
+
+        <h3>How is the job quoted?</h3>
+        <p>Ask what the quote is based on (your item list, photos or a visit), what it includes (carrying, dismantling, loading) and whether the amount can change when the crew arrives. A company that quotes from clear information is easier to hold to its word than one that will only say “we’ll see on the day”.</p>
+
+        <h3>Where does the junk go?</h3>
+        <p>Ask directly. Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> prohibits dumping or leaving waste in public places or anywhere not designated for it, so a collector should be able to say where your items end up. At Pickup Junk Dubai, everything we collect goes to authorised waste disposal or recycling facilities.</p>
+
+        <h3>Do you carry items from inside the home?</h3>
+        <p>Some collectors expect items to be brought down to the lobby or the roadside. If you live in a tower or don’t want to move heavy furniture yourself, ask whether they collect from the room and use the service lift, and check with your building management whether the lift needs to be booked. We collect from any room and any floor, using the building’s service lift.</p>
+
+        <h2 id="c3">Red flags</h2>
+        <ul>
+          <li><strong>Copycat names:</strong> The National <a href="https://www.thenationalnews.com/business/money/the-most-cost-effective-way-to-get-rid-of-your-unwanted-items-1.996080" rel="noopener noreferrer" target="_blank">reported in March 2020</a> that several copycat junk removal services had appeared, many with the same or similar names. Check that the name on the advert, the website and the WhatsApp chat match.</li>
+          <li><strong>“Free” that isn’t:</strong> the same report described a company advertising a free service that charged depending on the item. Ask before the day whether you will pay anything.</li>
+          <li><strong>No fixed contact:</strong> only a changing mobile number, no website or no business name.</li>
+          <li><strong>Vague disposal answers:</strong> no clear answer to “where will my items go?”</li>
+          <li><strong>Nothing in writing:</strong> no confirmation of the date, the items and the agreed amount.</li>
+        </ul>
+
+        <h2 id="c4">Free, municipal or paid: which fits</h2>
+        <ul>
+          <li><strong>Usable items and you have time:</strong> sell or give them away first. Our guide to <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> covers the options.</li>
+          <li><strong>A few bulky items in an eligible area:</strong> Dubai Municipality offers a free bulky waste service for furniture, appliances and electronics outside development zones and free zones. See <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">how Dubai Municipality bulky waste collection works</Link>.</li>
+          <li><strong>Old electronics:</strong> see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
+          <li><strong>A lot to clear, items to carry from inside, or mixed junk:</strong> a paid private collection is usually the practical choice. Our <Link href="/services">junk removal services</Link> list what we collect.</li>
+        </ul>
+
+        <h2 id="c5">What to send when you ask for a quote</h2>
+        <p>The more a company knows, the more accurate its answer. When you get in touch, send:</p>
+        <ul>
+          <li>A list of the items, with rough sizes for large pieces.</li>
+          <li>Photos of the items where they are now.</li>
+          <li>Your area, building type and floor, and whether there is a service lift.</li>
+          <li>Any access details, such as parking, loading bays or permitted times set by your building.</li>
+          <li>The dates that suit you.</li>
+        </ul>
+
+        <h2 id="c6">Common questions</h2>
+        <h3>How do I know a junk removal company in Dubai is genuine?</h3>
+        <p>Look for one business name and contact number used consistently across its website, adverts and messages, clear answers about what it takes and where items go, and a written confirmation of the booking.</p>
+
+        <h3>What should a junk removal quote include?</h3>
+        <p>The items covered, what the work includes (carrying, dismantling, loading), the date, the amount, and whether that amount can change on the day.</p>
+
+        <h3>Should I ask where my junk is taken?</h3>
+        <p>Yes. Dumping waste in undesignated places is prohibited under Dubai Law No. 18 of 2024, so ask the company where your items will go. Pickup Junk Dubai takes everything it collects to authorised waste disposal or recycling facilities.</p>
+
+        <h3>When is a free or municipal service enough?</h3>
+        <p>When you have a few bulky items, live in an area Dubai Municipality covers, and can follow its collection arrangements. For larger clear-outs, collection from inside the home, or addresses outside coverage, a private collection is usually simpler.</p>
+
+        <p>Ready to clear things out? Read about <Link href="/">junk removal and collection in Dubai</Link> with Pickup Junk Dubai, or <Link href="/contact">book a pickup</Link> and send us your list.</p>
       </>
     ),
   },
