@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-08 — Day 3B & Day 4B articles: C5 electronic waste, A1 choosing a junk removal company (E3 still blocked)  (this commit, pushed: yes, owner go-ahead in chat)
+### 2026-12-08 — Day 3B & Day 4B articles: C5 electronic waste, A1 choosing a junk removal company (E3 still blocked)  (`17858be`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** next ready briefs in day order were **3B · C5** and **4B · A1**. **4A · E3** stays skipped (blocked since 7 Dec 2026: `/services/debris-removal` not live, DM C&D transport status unconfirmed).
 - **Published:** `/blog/how-to-dispose-of-electronic-waste-dubai` (C5) and `/blog/how-to-choose-a-junk-removal-company-dubai` (A1), with `date: 2026-12-08`.
@@ -26,6 +26,7 @@
 - **Links:** C5 → appliance-removal, office-clear-outs, B2 guide, /contact, DM sources. A1 → `/`, `/services`, furniture guide, B2 guide, C5, /contact, Law 18, The National. Inbound: appliance-removal and office-clear-outs `related` → C5 (office gets its first `related` list); B2 guide → C5 and A1; home "Helpful guides" and /blog automatically. Links to planned B5, C6, D10, A11 wait until those are live.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (58 pages); local server (`localhost:3456`): both pages 200, one H1, canonical correct, no robots restriction, JSON-LD parses (LocalBusiness+WebSite, BlogPosting, BreadcrumbList); 32 internal links / 0 broken; sitemap 29 URLs incl. both; `/llms.txt` lists both; no banned terms in visible text; Playwright at 390 and 1366 px: 0 horizontal overflow, 0 console errors. The Claude SEO plugin (`page_checks.py`, `content_quality.py`) is not installed in this cloud session, so it was **not run**.
 - **Images:** C5 reuses `11` (fridge and washing machine), A1 reuses `12` (household boxes).
+- **Live check (8 Dec 2026, about 1–2 minutes after push of `17858be`):** both URLs 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap 29 URLs.
 
 ### 2026-12-07 — Day 2B & Day 3A articles: A2 mattress disposal, B2 DM bulky waste guide (E2 skipped: blocked)  (`04d7585`, pushed: yes)
 
