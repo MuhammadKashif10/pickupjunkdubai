@@ -233,6 +233,9 @@ img{max-width:100%;display:block}
 .prose ul{padding-left:22px}
 .prose ul li + li{margin-top:8px}
 .prose ul li::marker{color:#9B245F}
+.prose table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.prose th,.prose td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid #E4DFE2}
+.prose th{font-family:var(--heading);font-weight:600;background:#F5F3F4}
 .prose blockquote{margin:36px 0;padding:24px 28px;background:#F5F3F4;border-radius:8px;font-family:var(--heading);font-weight:600;font-size:21px;line-height:1.45}
 .aside-card{position:sticky;top:108px;background:#F5F3F4;border-radius:8px;padding:28px}
 .aside-card .h3{font-size:21px}

@@ -201,7 +201,7 @@ export const posts: Post[] = [
         <p>For a large villa project, a contractor or waste company may arrange a container. Check with your community management whether one can be placed outside your home, and for how long.</p>
         <h3>A collection</h3>
         <p>For a flat or a smaller job, a collection is often easier. We collect renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We collect from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> for what we collect.</p>
-        <p>If you’re replacing appliances as well, the old fridge or cooker can go in the same collection; see <Link href="/services/appliance-removal">appliance removal</Link>. For furniture you cleared out before the work, the options are in <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link>.</p>
+        <p>If you’re replacing appliances as well, the old fridge or cooker can go in the same collection; see <Link href="/services/appliance-removal">appliance removal</Link>. Replacing the kitchen itself? Read <Link href="/blog/old-kitchen-removal-what-to-do-dubai">what to do with an old kitchen</Link>. For furniture you cleared out before the work, the options are in <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link>.</p>
 
         <h2 id="r6">Why you can’t just dump it</h2>
         <p>Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>, issued on 4 September 2024, bans dumping or leaving waste in public places or anywhere not designated for it, and bans disposing of waste by open burning. It allows fines of up to AED 500,000, with the specific violations and amounts set by a separate resolution.</p>
@@ -249,6 +249,7 @@ export const posts: Post[] = [
           <li><strong>A big clear-up</strong>: book a collection.</li>
           <li><strong>Leaves and soft cuttings</strong>: compost them at home.</li>
         </ul>
+        <p>Not sure what counts? See <Link href="/blog/what-is-green-waste">what is green waste</Link> for examples of what is and isn’t.</p>
 
         <h2 id="g2">Small amounts: your bin</h2>
         <p>Light clippings and a few leaves can often go in your household bin. Check your community’s rules first: some don’t want garden waste in general bins, and large branches can block a bin or stop it being emptied. Bag loose leaves and grass, and cut small branches to short lengths.</p>
@@ -543,7 +544,7 @@ export const posts: Post[] = [
         <p>Ask what the quote is based on (your item list, photos or a visit), what it includes (carrying, dismantling, loading) and whether the amount can change when the crew arrives. A company that quotes from clear information is easier to hold to its word than one that will only say “we’ll see on the day”.</p>
 
         <h3>Where does the junk go?</h3>
-        <p>Ask directly. Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> prohibits dumping or leaving waste in public places or anywhere not designated for it, so a collector should be able to say where your items end up. At Pickup Junk Dubai, everything we collect goes to authorised waste disposal or recycling facilities.</p>
+        <p>Ask directly. Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> prohibits dumping or leaving waste in public places or anywhere not designated for it, so a collector should be able to say where your items end up. At Pickup Junk Dubai, everything we collect goes to authorised waste disposal or recycling facilities. For what happens next, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected</Link>.</p>
 
         <h3>Do you carry items from inside the home?</h3>
         <p>Some collectors expect items to be brought down to the lobby or the roadside. If you live in a tower or don’t want to move heavy furniture yourself, ask whether they collect from the room and use the service lift, and check with your building management whether the lift needs to be booked. We collect from any room and any floor, using the building’s service lift.</p>
@@ -589,6 +590,239 @@ export const posts: Post[] = [
         <p>When you have a few bulky items, live in an area Dubai Municipality covers, and can follow its collection arrangements. For larger clear-outs, collection from inside the home, or addresses outside coverage, a private collection is usually simpler.</p>
 
         <p>Ready to clear things out? Read about <Link href="/">junk removal and collection in Dubai</Link> with Pickup Junk Dubai, or <Link href="/contact">book a pickup</Link> and send us your list.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'old-kitchen-removal-what-to-do-dubai',
+    title: 'Replacing your kitchen? What to do with the old one',
+    seoTitle: 'Old Kitchen Cabinets Disposal in Dubai',
+    excerpt: 'Old cabinets, heavy worktops and appliances: the order of work, what can be reused or sold, and how to get an old kitchen collected in Dubai.',
+    topic: 'home',
+    image: '03',
+    date: '2026-12-14',
+    toc: [
+      { id: 'k1', label: 'Short answer' },
+      { id: 'k2', label: 'Order of work' },
+      { id: 'k3', label: 'What can be reused or sold' },
+      { id: 'k4', label: 'Heavy worktops' },
+      { id: 'k5', label: 'Old appliances' },
+      { id: 'k6', label: 'Booking removal' },
+      { id: 'k7', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of old kitchen cabinets in Dubai, have a qualified technician disconnect the gas, water and electrics first, sell or give away anything still in good condition, and book a collection for the rest: the units, worktops, broken fixtures and old appliances. Don’t leave them in the corridor, by the bins or on the roadside, because <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Dubai’s waste law</a> bans leaving waste anywhere that isn’t designated for it.</p>
+        <p>A new kitchen leaves a surprising amount behind. This guide is for homeowners and landlords replacing a kitchen in a Dubai flat or villa.</p>
+
+        <h2 id="k1">Short answer</h2>
+        <ul>
+          <li><strong>Disconnections first:</strong> gas, water and electrics are for a qualified technician or your kitchen fitter, never DIY.</li>
+          <li><strong>Reuse what you can:</strong> appliances that still work, sinks, taps and units in good condition can be sold or given away.</li>
+          <li><strong>Plan for heavy worktops:</strong> stone and quartz are heavy and can crack, so agree with your fitter how they come out.</li>
+          <li><strong>One collection for the rest:</strong> units, worktops, broken fixtures and old appliances can go together.</li>
+        </ul>
+
+        <h2 id="k2">Order of work</h2>
+        <p>Replacing a kitchen goes more smoothly in a set order:</p>
+        <ol>
+          <li><strong>Check your building’s rules.</strong> Ask building or community management whether the work needs approval, when the service lift can be used and where waste can be kept while the work goes on. Our guide to <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">disposing of renovation waste in Dubai</Link> lists the questions to ask.</li>
+          <li><strong>Empty the cupboards.</strong> Clear food, crockery and anything stored in the units.</li>
+          <li><strong>Have services disconnected.</strong> A qualified technician or your fitter should disconnect and cap the gas, water and electrical supplies, including the cooker, hob, dishwasher, washing machine and any built-in fridge.</li>
+          <li><strong>Remove appliances,</strong> then the worktops, wall units and base units.</li>
+          <li><strong>Arrange the collection</strong> for when the old kitchen is out and before the new one arrives, so there’s room to work.</li>
+        </ol>
+        <p>Ask your fitter early whether taking out the old kitchen, and taking it away, are included in the quote. Some fitters take the old units away; others leave that to you.</p>
+
+        <h2 id="k3">What can be reused or sold</h2>
+        <p>Not everything in an old kitchen is junk. Before the fitter starts, look at:</p>
+        <ul>
+          <li><strong>Appliances that work:</strong> fridges, cookers, dishwashers and microwaves can be sold or given away.</li>
+          <li><strong>Solid units in good condition:</strong> wall cupboards and base units that come out intact can be useful in a garage, storeroom or laundry room.</li>
+          <li><strong>Sinks, taps and handles:</strong> stainless steel sinks and good taps are easy to pass on.</li>
+          <li><strong>Worktops:</strong> an undamaged worktop can sometimes be cut down for a smaller space.</li>
+        </ul>
+        <p>Units made from chipboard often break when they’re taken off the wall, so don’t count on reselling them. Wipe any appliance that stores settings or connects to Wi-Fi, and see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link> for small electricals.</p>
+
+        <h2 id="k4">Heavy worktops</h2>
+        <p>Granite, marble and quartz worktops are much heavier than they look and can crack when lifted. Plan for them:</p>
+        <ul>
+          <li>Ask your fitter whether they will cut long worktops into shorter pieces as they remove them.</li>
+          <li>Stack pieces flat or lean them carefully against a wall, away from walkways.</li>
+          <li>Measure the service lift and doorways if a piece is long, and check with building management before carrying it through shared areas.</li>
+        </ul>
+        <p>Laminate and wooden worktops are lighter but often long, so the same planning helps.</p>
+
+        <h2 id="k5">Old appliances</h2>
+        <p>The old fridge, cooker, hood, dishwasher or washing machine can go in the same collection as the units once a qualified technician has disconnected them. See <Link href="/services/appliance-removal">appliance removal</Link> for the appliances we collect.</p>
+        <p>Never disconnect a gas cooker or hob yourself. If you’re unsure whether an appliance is still connected, ask your fitter or a qualified technician before anyone moves it.</p>
+
+        <h2 id="k6">Booking removal</h2>
+        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We collect from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> for what we collect.</p>
+        <p>When you get in touch, send photos of the old kitchen as it is now (still fitted or already taken out), the floor and whether there’s a service lift, the worktop material, and any appliances going too.</p>
+
+        <h2 id="k7">Common questions</h2>
+        <h3>How do I get rid of old kitchen cabinets?</h3>
+        <p>Sell or give away any units in good condition, then book a collection for the rest along with the worktops, broken fixtures and old appliances. Don’t leave them in shared corridors or by the bins.</p>
+
+        <h3>Who disconnects gas and water before removal?</h3>
+        <p>A qualified technician or your kitchen fitter. Gas, water and electrical disconnections should never be done as DIY.</p>
+
+        <h3>Can old kitchen cabinets be reused?</h3>
+        <p>Yes, if they come out intact. Solid units are often reused in garages, storerooms or laundry rooms, but chipboard units frequently break during removal.</p>
+
+        <p>Replacing a kitchen soon? <Link href="/contact">Book a pickup</Link> and tell us what’s going and which floor you’re on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'what-is-green-waste',
+    title: 'What is green waste? Examples and what isn’t',
+    seoTitle: 'What Is Green Waste? Examples Explained',
+    excerpt: 'What counts as green waste, a table of examples (and things that aren’t), why it’s kept separate, and how to get garden green waste collected in Dubai.',
+    topic: 'home',
+    image: '15',
+    date: '2026-12-14',
+    toc: [
+      { id: 'w1', label: 'Definition' },
+      { id: 'w2', label: 'Examples: green waste or not?' },
+      { id: 'w3', label: 'Why it is collected separately' },
+      { id: 'w4', label: 'Getting it collected' },
+      { id: 'w5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Green waste is plant material from gardens and landscaping: grass clippings, leaves, hedge and shrub cuttings, branches, palm fronds, weeds and dead plants. It is also called garden waste or yard waste. Soil, stones, plant pots, artificial grass and garden furniture are not green waste, even though they come from the garden.</p>
+        <p>Knowing the difference matters when you sort a garden clear-up, decide what can be composted, or book a collection.</p>
+
+        <h2 id="w1">Definition</h2>
+        <p>Green waste is organic, plant-based waste that is biodegradable. In a Dubai villa garden it usually comes from mowing, hedge trimming, pruning trees and palms, weeding and replanting.</p>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf" rel="noopener noreferrer" target="_blank">technical guidelines</a> (version 1.0, 22 August 2024) list “organic waste like yard trimmings and agricultural residues” among non-hazardous waste types: waste that does not pose a substantial threat to health or the environment, but can still be harmful if left untreated.</p>
+
+        <h2 id="w2">Examples: green waste or not?</h2>
+        <table>
+          <thead>
+            <tr><th scope="col">Item</th><th scope="col">Green waste?</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Grass clippings</td><td>Yes</td></tr>
+            <tr><td>Leaves and flowers</td><td>Yes</td></tr>
+            <tr><td>Hedge and shrub cuttings</td><td>Yes</td></tr>
+            <tr><td>Branches and small logs</td><td>Yes</td></tr>
+            <tr><td>Palm fronds</td><td>Yes</td></tr>
+            <tr><td>Weeds and dead plants</td><td>Yes (bag weeds that have gone to seed)</td></tr>
+            <tr><td>Soil and sand</td><td>No</td></tr>
+            <tr><td>Stones, gravel and pebbles</td><td>No</td></tr>
+            <tr><td>Plant pots (plastic, clay or ceramic)</td><td>No</td></tr>
+            <tr><td>Artificial grass</td><td>No</td></tr>
+            <tr><td>Treated timber, fencing and decking</td><td>No</td></tr>
+            <tr><td>Garden furniture and parasols</td><td>No</td></tr>
+            <tr><td>Kitchen food scraps</td><td>No (food waste, though some can be composted)</td></tr>
+          </tbody>
+        </table>
+        <p>Remove plastic bags, plant ties, wire and pots from green waste before it goes, so it stays clean.</p>
+
+        <h2 id="w3">Why it is collected separately</h2>
+        <ul>
+          <li><strong>It can be composted or processed:</strong> clean plant material breaks down naturally, which only works when it isn’t mixed with soil, stones or plastic.</li>
+          <li><strong>It is bulky:</strong> branches and palm fronds take up space quickly and can block bins and chutes.</li>
+          <li><strong>Dumping and burning are banned:</strong> Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> bans leaving waste anywhere not designated for it and disposing of waste by open burning.</li>
+        </ul>
+
+        <h2 id="w4">Getting it collected</h2>
+        <p>Small amounts can often go in your bin or a compost heap if your community allows it. For the options from bin to compost to collection, read <Link href="/blog/how-to-get-rid-of-garden-waste-dubai">how to get rid of garden waste in Dubai</Link>.</p>
+        <p>For larger loads, Pickup Junk Dubai collects garden green waste, including cuttings, branches, palm fronds and grass, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/garden-waste-removal">garden waste removal</Link>. Old plant pots, outdoor furniture and parasols are covered by <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link>. If you also have soil or stones, keep them separate and mention them when you get in touch.</p>
+
+        <h2 id="w5">Common questions</h2>
+        <h3>What is green waste?</h3>
+        <p>Plant material from gardens and landscaping, such as grass clippings, leaves, cuttings, branches, palm fronds and weeds.</p>
+
+        <h3>Is soil green waste?</h3>
+        <p>No. Soil and sand are not plant material, and mixing them in makes green waste harder to compost or process. Keep soil separate.</p>
+
+        <h3>Are palm fronds green waste?</h3>
+        <p>Yes. Palm fronds are plant material, but they are tough, bulky and slow to break down, so they are usually collected rather than composted at home.</p>
+
+        <h3>Is food waste green waste?</h3>
+        <p>Not usually. Kitchen scraps are counted as food waste, even though fruit and vegetable peelings can go in a home compost bin.</p>
+
+        <p>Have a pile of cuttings or palm fronds to clear? <Link href="/contact">Arrange a collection</Link> and tell us roughly how much there is and where it is.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'what-happens-to-your-junk-after-collection-dubai',
+    title: 'What happens to your junk after it’s collected in Dubai',
+    seoTitle: 'What Happens to Junk After Collection?',
+    excerpt: 'Reuse, recycling, the Warsan waste-to-energy centre and landfill: where junk goes after collection in Dubai, and what you can do before it’s collected.',
+    topic: 'home',
+    image: '14',
+    date: '2026-12-14',
+    toc: [
+      { id: 'j1', label: 'Short answer' },
+      { id: 'j2', label: 'Reuse and donation' },
+      { id: 'j3', label: 'Recycling by material' },
+      { id: 'j4', label: 'Waste-to-energy at Warsan' },
+      { id: 'j5', label: 'Landfills and Dubai’s targets' },
+      { id: 'j6', label: 'What you can do before collection' },
+      { id: 'j7', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>After junk is collected in Dubai, it should go to an authorised facility: items that can be reused or recycled are separated, much of the remaining waste is turned into electricity at the Warsan Waste-to-Energy Centre, and the rest goes to landfill, which Dubai plans to phase out. Pickup Junk Dubai takes everything it collects to authorised waste disposal or recycling facilities.</p>
+        <p>Here is what each of those routes means, and how you can keep more of your things out of the waste stream before they are collected.</p>
+
+        <h2 id="j1">Short answer</h2>
+        <ul>
+          <li><strong>Reuse:</strong> usable items are best sold, given away or donated before collection.</li>
+          <li><strong>Recycling:</strong> materials such as metal and electronics can be recovered at recycling facilities.</li>
+          <li><strong>Energy:</strong> Dubai’s Warsan centre treats around 2 million tonnes of solid waste a year to generate electricity.</li>
+          <li><strong>Landfill:</strong> what can’t be recovered is landfilled; Dubai has closed several landfill sites and aims to eliminate landfill use.</li>
+          <li><strong>Never dumped:</strong> leaving waste anywhere not designated for it is banned under Dubai Law No. 18 of 2024.</li>
+        </ul>
+
+        <h2 id="j2">Reuse and donation</h2>
+        <p>The best outcome for a usable item is another owner. A sofa, desk or working appliance in good condition can be sold online, offered to friends and neighbours, or given to a charity that accepts it. Our guide to <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> covers the options.</p>
+        <p>Reuse also happens after collection. For items picked up through its free bulky waste service, Dubai Municipality says in its <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022 announcement</a> that recycling companies screen and recycle most of the items collected for reuse.</p>
+
+        <h2 id="j3">Recycling by material</h2>
+        <h3>Metal</h3>
+        <p>Bed frames, shelving, appliance casings and garden furniture often contain steel or aluminium, which is widely recovered as scrap metal.</p>
+        <h3>Wood</h3>
+        <p>Solid wood from furniture and pallets can be recovered when it is clean. Furniture made from chipboard, with glue, laminate and fittings, is harder to recycle.</p>
+        <h3>Electronics</h3>
+        <p>E-waste is handled by specialist recyclers. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf" rel="noopener noreferrer" target="_blank">guidelines for recycling electrical and electronic equipment</a> (version 1.0, 22 August 2024) tell recyclers to give priority to reusing equipment and its components, and to handle hazardous substances such as lead and mercury safely. See <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
+        <h3>Mixed items</h3>
+        <p>Mattresses, sofas and other items made of several materials are the hardest to recycle, because the materials have to be separated first.</p>
+
+        <h2 id="j4">Waste-to-energy at Warsan</h2>
+        <p>The Warsan Waste-to-Energy Centre turns waste that isn’t recycled into electricity. According to <a href="https://www.dm.gov.ae/dubai_more/shaping-a-more-sustainable-future-for-dubai/" rel="noopener noreferrer" target="_blank">Dubai Municipality</a> (January 2024), it can treat around 2 million tonnes of solid waste a year and generate power for more than 135,000 homes. The <a href="https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/types-of-energy-sources/waste-to-energy-" rel="noopener noreferrer" target="_blank">UAE government portal</a> describes it as the largest waste-to-energy facility in the Middle East, processing up to 6,000 tonnes of municipal solid waste a day.</p>
+        <p>In February 2026, the <a href="https://mediaoffice.ae/en/news/2026/february/15-02/ahmed-bin-saeed-chairs-meeting-dubai-sce" rel="noopener noreferrer" target="_blank">Dubai Supreme Council of Energy</a> reported that the centre had processed more than 4.5 million tonnes of waste, with 62% diverted from landfill, and that a second phase to expand its capacity would launch later in 2026.</p>
+
+        <h2 id="j5">Landfills and Dubai’s targets</h2>
+        <p>Landfill is the last resort. The UAE government portal says Dubai has already closed its landfill sites in Warsan, Jebel Ali and Hatta, with the Al Qusais and Al Bayadiyah sites due to close by 2027, as part of a strategy to eliminate landfill use by 2041. In April 2025, <a href="https://mediaoffice.ae/en/news/2025/april/30-04/dubai-municipality-meet-the-ceo" rel="noopener noreferrer" target="_blank">Dubai Municipality</a> spoke of plans to close all landfills by 2027.</p>
+        <p>Targets and timelines can change, so check Dubai Municipality’s latest announcements for current details.</p>
+
+        <h2 id="j6">What you can do before collection</h2>
+        <ul>
+          <li><strong>Sell or give away</strong> anything that still works or is in good condition.</li>
+          <li><strong>Separate</strong> electronics, metal items and garden green waste from general junk where you can.</li>
+          <li><strong>Remove</strong> batteries from devices, and wipe personal data from phones and computers.</li>
+          <li><strong>Keep hazardous items apart,</strong> such as paint, chemicals and gas cylinders, and ask how they should be handled.</li>
+          <li><strong>Ask your collector</strong> where your items will go. A reliable collector can tell you; see <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link>.</li>
+        </ul>
+
+        <h2 id="j7">Common questions</h2>
+        <h3>Does Dubai recycle?</h3>
+        <p>Yes. Recyclable materials are recovered at recycling facilities, Dubai Municipality says most bulky waste from its free service is screened and recycled for reuse, and waste that isn’t recycled can be turned into electricity at the Warsan Waste-to-Energy Centre.</p>
+
+        <h3>Where does junk go in Dubai?</h3>
+        <p>To authorised facilities: recycling and reuse first, then waste-to-energy treatment or landfill. Pickup Junk Dubai takes everything it collects to authorised waste disposal or recycling facilities. Dumping waste in places not designated for it is banned.</p>
+
+        <h3>What is the Warsan waste-to-energy centre?</h3>
+        <p>A Dubai Municipality facility in Al Warsan that treats around 2 million tonnes of solid waste a year to generate electricity for more than 135,000 homes.</p>
+
+        <p>Want to know more about us? Read <Link href="/about">about Pickup Junk Dubai</Link>, or <Link href="/contact">arrange a collection</Link> and tell us what needs to go.</p>
       </>
     ),
   },

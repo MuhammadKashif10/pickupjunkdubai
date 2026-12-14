@@ -15,6 +15,21 @@
 
 ---
 
+### 2026-12-14 — Day 5A, 5B & 6B articles: D3 old kitchen, C2 green waste, A5 what happens to junk (E1 still blocked)  (this commit, pushed: yes, owner go-ahead in chat)
+
+- **Order:** next ready briefs in day order were **5A · D3**, **5B · C2** and **6B · A5**. **6A · E1** stays skipped (blocked: `/services/debris-removal` not live, DM C&D transport status unconfirmed).
+- **Published:** `/blog/old-kitchen-removal-what-to-do-dubai` (D3), `/blog/what-is-green-waste` (C2), `/blog/what-happens-to-your-junk-after-collection-dubai` (A5), with `date: 2026-12-14`.
+- **Network:** owner-approved addition of `mediaoffice.ae`, `www.mediaoffice.ae` and `u.ae` to the `pickupjunkdubai` environment, to verify official Warsan and landfill facts.
+- **Sources re-opened 14 Dec 2026 [AC, official]:** DM "Shaping a more sustainable future" (200, 12 Jan 2024: Warsan treats ~2 million tonnes a year, power for 135,000+ homes); u.ae waste-to-energy page (200: largest WtE facility in the Middle East, up to 6,000 t/day; Warsan, Jebel Ali and Hatta landfills closed, Al Qusais and Al Bayadiyah due to close by 2027; landfill elimination by 2041); Dubai Media Office 30 Apr 2025 (200: DM plans to close all landfills by 2027); Dubai Media Office 15 Feb 2026 (200: 4.5 million+ tonnes processed, 62% diverted from landfill, phase 2 later in 2026); DM WEEE guideline v1.0 (200: reuse priority, lead and mercury; "organic waste like yard trimmings" listed as non-hazardous); DM 2022 bulky waste release (200). The article states both the 2027 and 2041 framings with dates, and tells readers to check the latest. **Dropped:** DMREC PDF (redirects to the DM home page); GNLAND and ZAWYA not used (context only; replaced by official sources). `dlp.dubai.gov.ae` (Law No. 18 of 2024) reset the connection today; it was 200 on 8 Dec 2026 and is kept.
+- **D3 and the brief's "OWN" source:** written only from `confirmed.renovationDebris` (old kitchens and bathrooms collected) and general safety advice. No dismantling, tear-out, gas/electrical or bag claims; disconnections are left to a qualified technician (brief blocker: no DIY gas/electrical instructions).
+- **C2:** no soil claim (still on the "To confirm" list): readers are told to keep soil separate and mention it. Pots and outdoor furniture are pointed to the balcony page (live service).
+- **A5:** only the confirmed disposal wording about our service; no "we recycle/donate" claims.
+- **Titles & meta:** D3 "Old Kitchen Cabinets Disposal in Dubai" (58 chars with suffix; "kitchen removal dubai" stays with the renovation page); C2 "What Is Green Waste? Examples Explained" (59); A5 "What Happens to Junk After Collection?" (58). Descriptions 141, 151, 151 chars.
+- **Code:** `.prose table` styles added to `app/globals.css` (no table style existed; C2's brief asks for an examples table).
+- **Links:** Out: D3 → renovation page, appliance page, D1, C5, /contact, Law 18; C2 → C1, garden-waste and balcony pages, /contact, DM guideline, Law 18; A5 → furniture guide, C5, A1, /about, /contact, official sources. In: renovation-waste-removal and garden-waste-removal `related`; D1 → D3; C1 → C2; A1 → A5; home "Helpful guides" and /blog automatically. Links to planned C3, C9, C11, D9, D10 wait until those are live.
+- **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (61 pages); local server: all three 200, one H1, canonical, no robots restriction, JSON-LD parses (LocalBusiness+WebSite, BlogPosting, BreadcrumbList); 35 internal links / 0 broken; sitemap 32 URLs incl. all three; `/llms.txt` lists all three; banned-terms scan clean ("free" only describes the DM service); Playwright 390 and 1366 px: 0 overflow, 0 console errors (table included). Claude SEO plugin not installed in this cloud session (not run).
+- **Images:** D3 reuses `03`, C2 reuses `15`, A5 reuses `14`.
+
 ### 2026-12-08 — Day 3B & Day 4B articles: C5 electronic waste, A1 choosing a junk removal company (E3 still blocked)  (`17858be`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** next ready briefs in day order were **3B · C5** and **4B · A1**. **4A · E3** stays skipped (blocked since 7 Dec 2026: `/services/debris-removal` not live, DM C&D transport status unconfirmed).

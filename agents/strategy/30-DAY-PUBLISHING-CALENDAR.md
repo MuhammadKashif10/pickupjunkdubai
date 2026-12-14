@@ -282,7 +282,7 @@
 
 #### 5A · D3 — Replacing Your Kitchen? What to Do With the Old One
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Written 14 Dec 2026 (pushed to `main`) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/old-kitchen-removal-what-to-do-dubai`
 - **Primary keyword:** old kitchen cabinets disposal [S]
 - **Secondary keywords:** kitchen removal dubai [SERP] (renovation page secondary) · old worktop disposal [S]
@@ -308,7 +308,7 @@
 
 #### 5B · C2 — What Is Green Waste? Examples and What Isn't
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Written 14 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/what-is-green-waste`
 - **Primary keyword:** what is green waste [SERP]
 - **Secondary keywords:** green waste examples [SERP] · green waste rules [SERP]
@@ -360,7 +360,7 @@
 
 #### 6B · A5 — What Happens to Your Junk After It's Collected in Dubai
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 14 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/what-happens-to-your-junk-after-collection-dubai`
 - **Primary keyword:** what happens to junk after collection [S]
 - **Secondary keywords:** does dubai recycle [SERP] · dubai waste to energy [SERP]
@@ -1690,6 +1690,7 @@ Official (dm.gov.ae, dlp.dubai.gov.ae) sources can support facts. News, portal a
 - **BAYUTREC:** Bayut: recycling centres by area (context; verify each location) — https://www.bayut.com/mybayut/recycling-centres-dubai
 - **GNREC:** Gulf News: Dubai free recycling centres (context) — https://gulfnews.com/living-in-uae/ask-us/reduce-waste-save-money-how-to-use-dubais-free-recycling-centres-for-residents-1.1722951934455
 - **BAYUTEW:** Bayut: recycling e-waste in Dubai (context) — https://www.bayut.com/mybayut/how-recycle-electronic-waste-dubai/ — **dead (HTTP 410) on 8 Dec 2026; don't cite**
+- **DMSUS / Warsan (re-checked 14 Dec 2026):** DMSUS page 200 (dated 12 Jan 2024). DMREC PDF now redirects to the DM home page — don't cite. GNLAND and ZAWYA not opened (context only); replaced by official sources: u.ae waste-to-energy page — https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/types-of-energy-sources/waste-to-energy- ; Dubai Media Office, 30 Apr 2025 — https://mediaoffice.ae/en/news/2025/april/30-04/dubai-municipality-meet-the-ceo ; Dubai Media Office, 15 Feb 2026 — https://mediaoffice.ae/en/news/2026/february/15-02/ahmed-bin-saeed-chairs-meeting-dubai-sce
 - **DMSVC:** DM services page (bulky waste incl. electronics, "doesn't include investment zones"; checked 8 Dec 2026) — https://www.dm.gov.ae/dubai-municipality-services/
 - **MEYDAN:** Meydan FZ: construction waste disposal guide (commercial; context) — https://www.meydanfz.ae/blog/construction-waste-disposal-dubai
 - **NAT:** The National: getting rid of unwanted items; copycat services (context) — https://www.thenationalnews.com/business/money/the-most-cost-effective-way-to-get-rid-of-your-unwanted-items-1.996080
