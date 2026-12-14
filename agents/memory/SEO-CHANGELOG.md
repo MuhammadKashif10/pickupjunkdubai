@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-14 — Day 5A, 5B & 6B articles: D3 old kitchen, C2 green waste, A5 what happens to junk (E1 still blocked)  (this commit, pushed: yes, owner go-ahead in chat)
+### 2026-12-14 — Day 5A, 5B & 6B articles: D3 old kitchen, C2 green waste, A5 what happens to junk (E1 still blocked)  (`7198716`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** next ready briefs in day order were **5A · D3**, **5B · C2** and **6B · A5**. **6A · E1** stays skipped (blocked: `/services/debris-removal` not live, DM C&D transport status unconfirmed).
 - **Published:** `/blog/old-kitchen-removal-what-to-do-dubai` (D3), `/blog/what-is-green-waste` (C2), `/blog/what-happens-to-your-junk-after-collection-dubai` (A5), with `date: 2026-12-14`.
@@ -29,6 +29,7 @@
 - **Links:** Out: D3 → renovation page, appliance page, D1, C5, /contact, Law 18; C2 → C1, garden-waste and balcony pages, /contact, DM guideline, Law 18; A5 → furniture guide, C5, A1, /about, /contact, official sources. In: renovation-waste-removal and garden-waste-removal `related`; D1 → D3; C1 → C2; A1 → A5; home "Helpful guides" and /blog automatically. Links to planned C3, C9, C11, D9, D10 wait until those are live.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (61 pages); local server: all three 200, one H1, canonical, no robots restriction, JSON-LD parses (LocalBusiness+WebSite, BlogPosting, BreadcrumbList); 35 internal links / 0 broken; sitemap 32 URLs incl. all three; `/llms.txt` lists all three; banned-terms scan clean ("free" only describes the DM service); Playwright 390 and 1366 px: 0 overflow, 0 console errors (table included). Claude SEO plugin not installed in this cloud session (not run).
 - **Images:** D3 reuses `03`, C2 reuses `15`, A5 reuses `14`.
+- **Live check (14 Dec 2026, a few minutes after push of `7198716`):** all three URLs 200 on pickupjunkdubai.com with the expected titles and canonicals; C2 table rendered; live sitemap 32 URLs.
 
 ### 2026-12-08 — Day 3B & Day 4B articles: C5 electronic waste, A1 choosing a junk removal company (E3 still blocked)  (`17858be`, pushed: yes, owner go-ahead in chat)
 
