@@ -220,6 +220,7 @@ export const services: Service[] = [
       { before: 'Replacing the fridge or cooker too? See ', href: '/services/appliance-removal', anchor: 'appliance removal', after: '.' },
       { before: 'Not sure who should remove the debris? Read ', href: '/blog/how-to-dispose-of-renovation-waste-dubai', anchor: 'how to dispose of renovation waste in Dubai', after: '.' },
       { before: 'Replacing a kitchen? Read ', href: '/blog/old-kitchen-removal-what-to-do-dubai', anchor: 'what to do with your old kitchen', after: '.' },
+      { before: 'Hiring a contractor? Check ', href: '/blog/does-your-renovation-contractor-remove-debris', anchor: 'whether your contractor removes the debris', after: '.' },
     ],
   },
   {

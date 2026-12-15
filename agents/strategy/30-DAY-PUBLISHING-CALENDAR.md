@@ -415,7 +415,7 @@
 
 #### 7B · B1 — How Junk Collection Works in Dubai, Step by Step
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 15 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/how-junk-collection-works-dubai`
 - **Primary keyword:** how does junk collection work [S]
 - **Secondary keywords:** junk collection process [S]
@@ -443,7 +443,7 @@
 
 #### 8A · D8 — Does Your Renovation Contractor Remove the Debris?
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Written 15 Dec 2026 (pushed to `main`) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/does-your-renovation-contractor-remove-debris`
 - **Primary keyword:** renovation contractor debris removal [S]
 - **Secondary keywords:** renovation contractors in dubai [SERP] (context)
@@ -468,7 +468,7 @@
 
 #### 8B · C6 — Where to Dispose of Batteries in Dubai
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Skipped 15 Dec 2026 (blocked: owner has not confirmed that we don't collect loose batteries — see the brief's blocker and the "Excluded items" row in SEO-PROJECT-CONTEXT) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/where-to-dispose-batteries-dubai`
 - **Primary keyword:** where to dispose batteries in dubai [SERP]
 - **Secondary keywords:** how to dispose batteries in dubai [SERP] · where to recycle batteries in dubai [SERP]
@@ -522,7 +522,7 @@
 
 #### 9B · A12 — Junk Removal in High-Rise Buildings: Service Lifts and Building Rules
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 15 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/junk-removal-in-high-rise-buildings-dubai`
 - **Primary keyword:** service lift booking dubai [S]
 - **Secondary keywords:** move out permit dubai [SERP] · junk removal apartment dubai [S]
@@ -1691,6 +1691,7 @@ Official (dm.gov.ae, dlp.dubai.gov.ae) sources can support facts. News, portal a
 - **GNREC:** Gulf News: Dubai free recycling centres (context) — https://gulfnews.com/living-in-uae/ask-us/reduce-waste-save-money-how-to-use-dubais-free-recycling-centres-for-residents-1.1722951934455
 - **BAYUTEW:** Bayut: recycling e-waste in Dubai (context) — https://www.bayut.com/mybayut/how-recycle-electronic-waste-dubai/ — **dead (HTTP 410) on 8 Dec 2026; don't cite**
 - **DMSUS / Warsan (re-checked 14 Dec 2026):** DMSUS page 200 (dated 12 Jan 2024). DMREC PDF now redirects to the DM home page — don't cite. GNLAND and ZAWYA not opened (context only); replaced by official sources: u.ae waste-to-energy page — https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/types-of-energy-sources/waste-to-energy- ; Dubai Media Office, 30 Apr 2025 — https://mediaoffice.ae/en/news/2025/april/30-04/dubai-municipality-meet-the-ceo ; Dubai Media Office, 15 Feb 2026 — https://mediaoffice.ae/en/news/2026/february/15-02/ahmed-bin-saeed-chairs-meeting-dubai-sce
+- **DMDOC (re-checked 15 Dec 2026):** still redirects to the DM home page — don't cite; D8 uses DMCD (200, v1.0 22 Aug 2024) for the duty of care.
 - **DMSVC:** DM services page (bulky waste incl. electronics, "doesn't include investment zones"; checked 8 Dec 2026) — https://www.dm.gov.ae/dubai-municipality-services/
 - **MEYDAN:** Meydan FZ: construction waste disposal guide (commercial; context) — https://www.meydanfz.ae/blog/construction-waste-disposal-dubai
 - **NAT:** The National: getting rid of unwanted items; copycat services (context) — https://www.thenationalnews.com/business/money/the-most-cost-effective-way-to-get-rid-of-your-unwanted-items-1.996080

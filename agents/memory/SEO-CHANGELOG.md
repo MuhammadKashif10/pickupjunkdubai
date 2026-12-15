@@ -15,6 +15,19 @@
 
 ---
 
+### 2026-12-15 — Day 7B, 8A & 9B articles: B1 how collection works, D8 contractor debris, A12 high-rise buildings (C6 blocked)  (this commit, pushed: yes, owner go-ahead in chat)
+
+- **Order:** 7A · E4 and 9A · E6 stay skipped (recorded 7 Dec 2026 as blocked with the debris cluster). **8B · C6 skipped:** its brief requires the owner to confirm that we don't collect loose batteries; still unanswered ("Excluded items" in SEO-PROJECT-CONTEXT). Published the next ready briefs: **7B · B1**, **8A · D8**, **9B · A12**.
+- **Published:** `/blog/how-junk-collection-works-dubai` (B1), `/blog/does-your-renovation-contractor-remove-debris` (D8), `/blog/junk-removal-in-high-rise-buildings-dubai` (A12), with `date: 2026-12-15`.
+- **B1 (brief source "OWN"):** written only from live, confirmed copy: the home page "How it works" steps, `bookingAnswer` (phone rendered from `site.phone`, not retyped), `insideCollection`, `noNeedToBringOut`, `disposal`. The brief's "What we don't collect" section became "Items to ask about first", because excluded items are unconfirmed. No timing, price, presence, photo or lift-booking claims.
+- **D8:** DM C&D waste collection and transportation guidelines v1.0, 22 Aug 2024, re-opened 15 Dec 2026 (200): duty of care, waste recorded and transported by licensed waste management companies to an approved facility, client/waste generator prepares containers and gives access. DMDOC (Technical Guideline No. 4) still redirects to the DM home page, so it isn't cited. "Licensed" appears only in attributed guideline text, never about us. The D2 link waits (D2 not published).
+- **A12:** building rules, permits, fees and lift bookings are all framed as "ask your building management"; only the confirmed any-floor/service-lift fact is stated about us.
+- **Correction to D3 (live):** removed "send photos" from the booking paragraph, because whether customers can send photos is still on the "To confirm" list.
+- **Titles & meta:** B1 "How Junk Collection Works, Step by Step" (59; "junk collection dubai" kept for the home page); D8 "Does Your Contractor Remove the Debris?" (59); A12 "Service Lift Booking in Dubai Towers" (56). Descriptions 129, 154, 158.
+- **Links:** In: A1 → B1; D1 and renovation `related` → D8; handover and mattress guides → A12; home "Helpful guides" and /blog automatically. Out: B1 → /, /contact, A5, A1, furniture guide; D8 → D1, D3, renovation and household-junk pages, /contact, DMCD, Law 18; A12 → handover guide, moving-clear-outs, furniture-removal, B1, /contact. Links to planned A11, D2, D6, B9, B11 wait until those are live.
+- **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (64 pages); local server: all three 200, one H1, canonical, no robots restriction, JSON-LD parses; 38 internal links / 0 broken; sitemap 35 URLs incl. all three; `/llms.txt` lists all three; banned-terms scan clean; Playwright 390 and 1366 px: 0 overflow, 0 console errors. `dlp.dubai.gov.ae` still resets connections from this container (200 on 8 Dec 2026; kept). Claude SEO plugin not installed in this cloud session (not run).
+- **Images:** B1 reuses `02`, D8 reuses `09`, A12 reuses `13`.
+
 ### 2026-12-14 — Day 5A, 5B & 6B articles: D3 old kitchen, C2 green waste, A5 what happens to junk (E1 still blocked)  (`7198716`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** next ready briefs in day order were **5A · D3**, **5B · C2** and **6B · A5**. **6A · E1** stays skipped (blocked: `/services/debris-removal` not live, DM C&D transport status unconfirmed).

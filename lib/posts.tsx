@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import type { ImageKey } from './content';
+import { site } from './site';
 
 /**
  * Blog posts. Posts with a body are published.
@@ -97,7 +98,7 @@ export const posts: Post[] = [
           <li><strong>Your parking space</strong> — anything kept next to the car.</li>
         </ul>
         <h2 id="k4">Ask your building about lifts and access</h2>
-        <p>Buildings handle moves differently. Ask your building management whether you need to book the service lift or arrange a move-out permit, and which times are allowed. Knowing this early makes the collection easier to plan.</p>
+        <p>Buildings handle moves differently. Ask your building management whether you need to book the service lift or arrange a move-out permit, and which times are allowed. Knowing this early makes the collection easier to plan. Our guide to <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules in high-rise buildings</Link> covers what to ask.</p>
         <h2 id="k5">Book the collection before the final inspection</h2>
         <p>Arrange the collection for a day or two before your handover, so the flat is empty when it’s inspected. We collect from any room and any floor, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect, or <Link href="/contact">request a collection</Link>.</p>
       </>
@@ -182,7 +183,7 @@ export const posts: Post[] = [
         <p>Leftover paint, solvents, adhesives, some sealants and, in older buildings, materials that may contain asbestos. Keep these out of the general debris and ask your contractor or Dubai Municipality how they should be handled.</p>
 
         <h2 id="r3">Who is responsible: you or your contractor?</h2>
-        <p>It depends on your agreement. Many contractors include debris removal; others leave it to you. Ask before the work starts, get the answer in writing, and ask where the debris will be taken.</p>
+        <p>It depends on your agreement. Many contractors include debris removal; others leave it to you. Ask before the work starts, get the answer in writing, and ask where the debris will be taken. Our checklist on <Link href="/blog/does-your-renovation-contractor-remove-debris">whether your renovation contractor removes the debris</Link> lists the questions to ask.</p>
         <p>Dubai Municipality’s technical guidelines on construction and demolition waste (version 1.0, dated 22 August 2024) say this waste should be transported by licensed waste management companies and delivered to an approved facility or proper disposal site. The same guidelines make the client or waste generator responsible for having containers ready at the collection point and giving the collector access. <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" rel="noopener noreferrer" target="_blank">Read the guidelines (PDF)</a>.</p>
 
         <h2 id="r4">Check your building’s rules</h2>
@@ -327,7 +328,7 @@ export const posts: Post[] = [
         <ul>
           <li><strong>Strip the bed first:</strong> remove sheets, pillows, toppers and mattress protectors before the crew arrives.</li>
           <li><strong>Measure tight turns:</strong> check tight corridors, doorways and lift dimensions if you have a king or super-king mattress.</li>
-          <li><strong>Check with building management:</strong> in apartment buildings, ask whether you need to book the service lift or notify security before large items are carried out.</li>
+          <li><strong>Check with building management:</strong> in apartment buildings, ask whether you need to book the service lift or notify security before large items are carried out (see <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">junk removal in high-rise buildings</Link>).</li>
           <li><strong>Mention the bed frame:</strong> if the base or headboard is going as well, include it when you arrange the pickup so everything goes in one trip.</li>
         </ul>
 
@@ -575,6 +576,7 @@ export const posts: Post[] = [
           <li>Any access details, such as parking, loading bays or permitted times set by your building.</li>
           <li>The dates that suit you.</li>
         </ul>
+        <p>To see what happens after that with us, read <Link href="/blog/how-junk-collection-works-dubai">how junk collection works, step by step</Link>.</p>
 
         <h2 id="c6">Common questions</h2>
         <h3>How do I know a junk removal company in Dubai is genuine?</h3>
@@ -659,7 +661,7 @@ export const posts: Post[] = [
 
         <h2 id="k6">Booking removal</h2>
         <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We collect from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> for what we collect.</p>
-        <p>When you get in touch, send photos of the old kitchen as it is now (still fitted or already taken out), the floor and whether there’s a service lift, the worktop material, and any appliances going too.</p>
+        <p>When you get in touch, tell us whether the old kitchen is still fitted or already taken out, which floor it’s on and whether there’s a service lift, the worktop material, and any appliances going too.</p>
 
         <h2 id="k7">Common questions</h2>
         <h3>How do I get rid of old kitchen cabinets?</h3>
@@ -823,6 +825,215 @@ export const posts: Post[] = [
         <p>A Dubai Municipality facility in Al Warsan that treats around 2 million tonnes of solid waste a year to generate electricity for more than 135,000 homes.</p>
 
         <p>Want to know more about us? Read <Link href="/about">about Pickup Junk Dubai</Link>, or <Link href="/contact">arrange a collection</Link> and tell us what needs to go.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-junk-collection-works-dubai',
+    title: 'How junk collection works in Dubai, step by step',
+    seoTitle: 'How Junk Collection Works, Step by Step',
+    excerpt: 'How a junk collection with Pickup Junk Dubai works: what to tell us, what happens on the day, and where your items go afterwards.',
+    topic: 'home',
+    image: '02',
+    date: '2026-12-15',
+    toc: [
+      { id: 's1', label: 'Three steps: tell us, we agree it, we collect' },
+      { id: 's2', label: 'What we need to know' },
+      { id: 's3', label: 'On collection day' },
+      { id: 's4', label: 'Where the items go' },
+      { id: 's5', label: 'Items to ask about first' },
+      { id: 's6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>A junk collection with Pickup Junk Dubai works in three steps: you tell us what needs to go and where you are in Dubai, we go through the details with you and agree the collection together, and then we collect the items from inside your home or office and take them to authorised waste disposal or recycling facilities.</p>
+        <p>If you’ve never booked a junk collection before, here is what happens from your first message to the moment your things are gone.</p>
+
+        <h2 id="s1">Three steps: tell us, we agree it, we collect</h2>
+        <ol>
+          <li><strong>Tell us what needs to go.</strong> {site.phone ? <>Call or WhatsApp us on {site.phone}, or </> : null}<Link href="/contact">send a collection request</Link>, with what you’d like collected and where you are in Dubai.</li>
+          <li><strong>We agree the details with you.</strong> We go through the items, the access and the timing, and arrange the collection together.</li>
+          <li><strong>We take it away.</strong> We collect from inside your flat, villa or office, from any room and any floor, and take everything to authorised waste disposal or recycling facilities.</li>
+        </ol>
+
+        <h2 id="s2">What we need to know</h2>
+        <p>The clearer the picture, the smoother the collection. When you get in touch, tell us:</p>
+        <ul>
+          <li><strong>The items:</strong> what they are, roughly how many, and the size of large pieces such as sofas, wardrobes or king-size beds.</li>
+          <li><strong>Where they are:</strong> your area in Dubai, the type of property, the floor, and which rooms the items are in.</li>
+          <li><strong>Access:</strong> whether there is a service lift, and anything your building or community management has told you about lift bookings, loading areas or permitted times.</li>
+          <li><strong>Timing:</strong> the days that suit you, and any deadline such as a move-out or handover date.</li>
+        </ul>
+        <p>Not sure whether to sell, donate or clear something? Our guide to <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> can help you decide first.</p>
+
+        <h2 id="s3">On collection day</h2>
+        <p>You don’t need to bring anything outside. We carry items out from wherever they are, any room and any floor, including high-rise apartments, using the building’s service lift.</p>
+        <p>Buildings have their own rules for lifts and removals, so check with your building management before the day whether the service lift needs to be booked and which times are allowed, and let us know what they say. Keep the route to the door clear and set aside anything that is staying, so nothing goes by mistake.</p>
+
+        <h2 id="s4">Where the items go</h2>
+        <p>Everything we collect goes to authorised waste disposal or recycling facilities. For what that means in Dubai, from recycling to the Warsan waste-to-energy centre, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected</Link>.</p>
+
+        <h2 id="s5">Items to ask about first</h2>
+        <p>We collect all kinds of junk, from furniture and appliances to renovation debris and garden green waste. If you’re not sure about a particular item, ask us before the day. Keep anything potentially hazardous, such as paint, chemicals, gas cylinders or loose batteries, separate and mention it when you get in touch.</p>
+
+        <h2 id="s6">Common questions</h2>
+        <h3>How does junk collection work?</h3>
+        <p>You tell us what needs to go and where you are, we agree the details with you, and we collect the items from inside your property and take them to authorised waste disposal or recycling facilities.</p>
+
+        <h3>Do I need to bring items outside first?</h3>
+        <p>No. We collect from inside your home or office, from any room and any floor.</p>
+
+        <h3>What happens to my items after collection?</h3>
+        <p>We take everything we collect to authorised waste disposal or recycling facilities.</p>
+
+        <h3>How do I choose a collector?</h3>
+        <p>Check what they take, how they quote, where items go and whether they collect from inside. Our guide on <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link> has a full checklist.</p>
+
+        <p>Ready to clear things out? Read more about <Link href="/">junk removal and collection in Dubai</Link>, or <Link href="/contact">book a pickup</Link> and tell us what needs to go.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'does-your-renovation-contractor-remove-debris',
+    title: 'Does your renovation contractor remove the debris?',
+    seoTitle: 'Does Your Contractor Remove the Debris?',
+    excerpt: 'Renovation contractor debris removal: what to check in the contract, the questions to ask before signing, and when to book a separate collection in Dubai.',
+    topic: 'home',
+    image: '09',
+    date: '2026-12-15',
+    toc: [
+      { id: 'd1', label: 'Short answer: check the contract' },
+      { id: 'd2', label: 'Questions to ask before signing' },
+      { id: 'd3', label: 'What “debris removal” should include' },
+      { id: 'd4', label: 'What Dubai Municipality’s guidelines say' },
+      { id: 'd5', label: 'When to book a separate collection' },
+      { id: 'd6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Whether your renovation contractor removes the debris depends on your agreement: some quotes include debris removal and disposal, others leave it to you. Ask before you sign, get the answer in writing, and check that it covers all the waste, not just the rubble, and where it will be taken.</p>
+        <p>Leftover rubble, tiles and old units are one of the most common surprises at the end of a renovation. This guide is for homeowners and landlords in Dubai hiring a contractor for a flat or villa.</p>
+
+        <h2 id="d1">Short answer: check the contract</h2>
+        <ul>
+          <li><strong>Is it included?</strong> Look for debris removal and disposal as a named item in the quote or contract.</li>
+          <li><strong>What does it cover?</strong> Rubble, tiles, plaster, old kitchen and bathroom units, packaging and offcuts.</li>
+          <li><strong>When?</strong> During the work, at the end, or both.</li>
+          <li><strong>Where does it go?</strong> An approved disposal or recycling facility.</li>
+          <li><strong>If it isn’t included,</strong> plan a separate collection before the work starts.</li>
+        </ul>
+
+        <h2 id="d2">Questions to ask before signing</h2>
+        <ol>
+          <li>Is removing and disposing of the debris included in the price, and is it written in the quote?</li>
+          <li>Which waste does that cover: rubble, tiles, plaster, old fixtures, the old kitchen or bathroom, packaging?</li>
+          <li>How often will debris be taken away, and where will it be kept in the meantime?</li>
+          <li>Who bags or contains it, and who carries it out of the property?</li>
+          <li>Who will transport it, and to which facility?</li>
+          <li>Will shared areas such as corridors, lifts and loading areas be cleaned after the debris is moved?</li>
+          <li>Who arranges any approvals the building or community requires for the work and for moving waste?</li>
+        </ol>
+        <p>Your building or community management sets its own rules for renovations, lift use and where waste may be stored, so check those first. Our guide to <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">disposing of renovation waste in Dubai</Link> lists the questions to ask them.</p>
+
+        <h2 id="d3">What “debris removal” should include</h2>
+        <p>“Debris removal” on a quote can mean very different things. A clear agreement says:</p>
+        <ul>
+          <li><strong>All the waste types,</strong> not only rubble: tiles, plaster, concrete pieces, broken fixtures, old units, packaging and offcuts.</li>
+          <li><strong>Out of the property,</strong> not just out of the room or into the corridor.</li>
+          <li><strong>Timing,</strong> so debris doesn’t pile up in the flat or block shared areas during the work.</li>
+          <li><strong>Final clear-out,</strong> including whatever is left once the last trade has finished.</li>
+          <li><strong>Disposal at an approved facility,</strong> not dumped.</li>
+        </ul>
+
+        <h2 id="d4">What Dubai Municipality’s guidelines say</h2>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" rel="noopener noreferrer" target="_blank">technical guidelines on construction and demolition waste collection and transportation</a> (version 1.0, 22 August 2024) describe a duty of care: waste transfers are recorded, and the waste should be transported by licensed waste management companies and delivered to an approved facility or proper disposal site. The same guidelines make the client or waste generator responsible for having containers ready at the collection point and for giving the collector access.</p>
+        <p>Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> also bans dumping or leaving waste in public places or anywhere not designated for it. Whoever removes your debris, ask where it will be taken.</p>
+
+        <h2 id="d5">When to book a separate collection</h2>
+        <ul>
+          <li><strong>Removal isn’t in the contract,</strong> or only covers rubble.</li>
+          <li><strong>Debris is left after the contractor has gone,</strong> or after a small job such as new tiles or a bathroom refit.</li>
+          <li><strong>The old kitchen or bathroom is out</strong> and needs to go before the new one arrives; see <Link href="/blog/old-kitchen-removal-what-to-do-dubai">what to do with an old kitchen</Link>.</li>
+          <li><strong>You’re clearing furniture and boxes</strong> before the work starts; see <Link href="/services/household-junk">household junk removal</Link>.</li>
+        </ul>
+        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>.</p>
+
+        <h2 id="d6">Common questions</h2>
+        <h3>Is debris removal included in a renovation quote?</h3>
+        <p>Not always. Some contractors include removal and disposal, others leave it to the client. Check that it is written in the quote and what it covers.</p>
+
+        <h3>What should I ask my contractor about waste?</h3>
+        <p>Whether removal is included, which waste it covers, how often it will be taken away, who carries it out, who transports it and to which facility, and who cleans shared areas afterwards.</p>
+
+        <h3>Who is responsible for renovation waste?</h3>
+        <p>That depends on your agreement with the contractor. Dubai Municipality’s 2024 guidelines describe the client or waste generator’s role as preparing containers and giving the collector access, with licensed companies transporting the waste to an approved facility.</p>
+
+        <p>Contractor not taking the debris? <Link href="/contact">Contact us</Link> and tell us what’s left and where it is.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'junk-removal-in-high-rise-buildings-dubai',
+    title: 'Junk removal in high-rise buildings: service lifts and building rules',
+    seoTitle: 'Service Lift Booking in Dubai Towers',
+    excerpt: 'Service lift bookings, move-out permits, loading bays and parking: how to plan junk removal from a high-rise apartment in Dubai with your building management.',
+    topic: 'home',
+    image: '13',
+    date: '2026-12-15',
+    toc: [
+      { id: 'h1', label: 'Why buildings control removals' },
+      { id: 'h2', label: 'Service lift bookings' },
+      { id: 'h3', label: 'Move-out permits vs a junk collection' },
+      { id: 'h4', label: 'Loading bays and parking' },
+      { id: 'h5', label: 'Collection from any floor' },
+      { id: 'h6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To get junk out of a Dubai tower smoothly, ask your building management how service lift bookings work, whether any approval or permit is needed to take large items out, and where a collection vehicle can load. Rules differ from building to building, so the answer always comes from your management, not a general rule.</p>
+        <p>Sofas, mattresses and wardrobes don’t fit in a passenger lift, and most towers manage who uses the service lift and when. This guide is for apartment residents planning a clear-out, a move or a renovation.</p>
+
+        <h2 id="h1">Why buildings control removals</h2>
+        <p>Buildings and communities manage removals to protect lifts, corridors and finishes from damage, keep shared areas and fire routes clear, avoid clashes between residents moving in and out, and know who is entering the building. That is why large items usually go through the service lift at agreed times.</p>
+
+        <h2 id="h2">Service lift bookings</h2>
+        <p>Ask your building management, owners’ association or community office:</p>
+        <ul>
+          <li>whether the service lift needs to be booked for a junk collection, and how (form, email, app or reception);</li>
+          <li>how far in advance to book, and which days and times are allowed;</li>
+          <li>whether the lift needs protective padding, and who arranges it;</li>
+          <li>whether there are any conditions or charges for using it;</li>
+          <li>what details they need about the collector, such as names or vehicle numbers.</li>
+        </ul>
+        <p>Pass the confirmed slot on to your collector, so the collection is planned around it.</p>
+
+        <h2 id="h3">Move-out permits vs a junk collection</h2>
+        <p>Some buildings and communities ask residents to arrange an approval, often called a move-out permit, before large items leave the building. Requirements differ, and a full move may be treated differently from a one-off collection of a few items. Ask your management whether you need any approval for a junk collection, what documents they want, and how long it takes.</p>
+        <p>If you’re moving out, see our guide to <Link href="/blog/clearing-out-before-handing-back-keys">clearing out a flat before you hand back the keys</Link>, and <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for the leftovers that aren’t coming with you.</p>
+
+        <h2 id="h4">Loading bays and parking</h2>
+        <p>The collection vehicle needs somewhere to stop. Ask your management:</p>
+        <ul>
+          <li>where vehicles can load: a loading bay, the basement, or a lay-by at the entrance;</li>
+          <li>whether there is a height limit for the basement or car park;</li>
+          <li>whether security needs advance notice or a gate pass;</li>
+          <li>how long a vehicle can stay while loading.</li>
+        </ul>
+
+        <h2 id="h5">Collection from any floor</h2>
+        <p>Pickup Junk Dubai collects from any floor, using the building’s service lift. We carry items out from wherever they are, from any room, so you don’t need to bring anything down to the lobby. See <Link href="/services/furniture-removal">old furniture removal</Link> for sofas, beds and wardrobes, or read <Link href="/blog/how-junk-collection-works-dubai">how a collection works, step by step</Link>.</p>
+
+        <h2 id="h6">Common questions</h2>
+        <h3>Do I need a permit to remove furniture from my building?</h3>
+        <p>It depends on your building or community. Some ask for an approval or move-out permit before large items leave; ask your building management what applies to a junk collection.</p>
+
+        <h3>How do I book a service lift in Dubai?</h3>
+        <p>Through your building management, owners’ association or community office. Ask how to book, how far ahead, and which times are allowed.</p>
+
+        <h3>Can junk be collected from a high floor?</h3>
+        <p>Yes. We collect from any floor, including high-rise apartments, using the building’s service lift.</p>
+
+        <p>Living in a tower and need things gone? <Link href="/contact">Arrange a collection</Link> and tell us your floor and what your building has said about the service lift.</p>
       </>
     ),
   },
