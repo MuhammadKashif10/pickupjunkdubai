@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-16 — Day 10A, 10B & 11B articles: D4 bathroom waste, C9 landfill closures, B4 office clear-out (C3 blocked)  (this commit, pushed: yes, owner go-ahead in chat)
+### 2026-12-16 — Day 10A, 10B & 11B articles: D4 bathroom waste, C9 landfill closures, B4 office clear-out (C3 blocked)  (`4bae894`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** next briefs in day order were 10A · D4, 10B · C9, 11A · C3, 11B · B4. **C3 skipped:** its brief needs an official or academic source on what happens to palm waste ("FIND"). Searches of dm.gov.ae, mediaoffice.ae, u.ae, moccae.gov.ae and wam.ae found only a 2014 federal article on farm waste, which isn't enough. Published **D4**, **C9**, **B4**.
 - **Published:** `/blog/bathroom-renovation-waste-dubai` (D4), `/blog/dubai-landfill-closure-2027` (C9), `/blog/office-clear-out-without-stopping-work` (B4; body added to the existing slug, as the brief says), all with `date: 2026-12-16`.
@@ -26,6 +26,7 @@
 - **Links:** In: renovation `related` and D3 → D4; A5 → C9; office-clear-outs `related` and C5 → B4; home "Helpful guides" and /blog automatically. Out: D4 → D3, D8, D1, renovation page, /contact; C9 → A5, C5, B2, /about, /contact, official sources, Law 18; B4 → A12, C5, office page, /contact.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (67 pages); local server: all three 200, one H1, canonical, no robots restriction, JSON-LD parses; 41 internal links / 0 broken; sitemap 38 URLs incl. all three; `/llms.txt` lists all three; banned-terms scan clean; Playwright 390 and 1366 px: 0 overflow, 0 console errors. Claude SEO plugin not installed in this cloud session (not run).
 - **Images:** D4 reuses `09`, C9 reuses `01`, B4 keeps its planned `07` (office desks).
+- **Live check (16 Dec 2026, a few minutes after push of `4bae894`):** all three URLs 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap 38 URLs.
 
 ### 2026-12-15 — Day 7B, 8A & 9B articles: B1 how collection works, D8 contractor debris, A12 high-rise buildings (C6 blocked)  (`31f458b`, pushed: yes, owner go-ahead in chat)
 
