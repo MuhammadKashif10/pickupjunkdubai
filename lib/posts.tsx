@@ -473,7 +473,7 @@ export const posts: Post[] = [
         <p>Dubai Municipality includes electronics in its free bulky waste service. Its <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">services page</a> (checked 8 December 2026) says residents can dispose of bulky waste like furniture and electronics for free, and that the service does not include investment zones. Its <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022 announcement</a> lists used household furniture, electrical appliances and electronics, excludes real estate development zones and free zones, and says recycling companies screen and recycle most of the items collected. Our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">guide to Dubai Municipality bulky waste collection</Link> explains how to request it.</p>
 
         <h3>Businesses: accredited recyclers</h3>
-        <p>For businesses, the same 2024 WEEE guideline describes requesting a waste disposal permit through Dubai Municipality’s online Waste Disposal Service (WDS), via <a href="https://hub.dm.gov.ae/link/service" rel="noopener noreferrer" target="_blank">hub.dm.gov.ae</a>, to send waste to a DM-accredited recycler or a facility operated by the municipality. If your office generates a large volume of e-waste, check the current requirements with Dubai Municipality on 800900.</p>
+        <p>For businesses, the same 2024 WEEE guideline describes requesting a waste disposal permit through Dubai Municipality’s online Waste Disposal Service (WDS), via <a href="https://hub.dm.gov.ae/link/service" rel="noopener noreferrer" target="_blank">hub.dm.gov.ae</a>, to send waste to a DM-accredited recycler or a facility operated by the municipality. If your office generates a large volume of e-waste, check the current requirements with Dubai Municipality on 800900. Clearing a whole office? See <Link href="/blog/office-clear-out-without-stopping-work">planning an office clear-out without stopping work</Link>.</p>
 
         <h2 id="e4">Larger items: collection</h2>
         <p>A collection is the practical choice when items are heavy, when there are many of them, or when you are clearing a whole flat or office. Pickup Junk Dubai collects electronics from homes and offices, including TVs, computers, monitors and printers, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities.</p>
@@ -654,6 +654,7 @@ export const posts: Post[] = [
           <li>Measure the service lift and doorways if a piece is long, and check with building management before carrying it through shared areas.</li>
         </ul>
         <p>Laminate and wooden worktops are lighter but often long, so the same planning helps.</p>
+        <p>Refitting the bathroom at the same time? See <Link href="/blog/bathroom-renovation-waste-dubai">bathroom renovation waste</Link>.</p>
 
         <h2 id="k5">Old appliances</h2>
         <p>The old fridge, cooker, hood, dishwasher or washing machine can go in the same collection as the units once a qualified technician has disconnected them. See <Link href="/services/appliance-removal">appliance removal</Link> for the appliances we collect.</p>
@@ -803,7 +804,7 @@ export const posts: Post[] = [
 
         <h2 id="j5">Landfills and Dubai’s targets</h2>
         <p>Landfill is the last resort. The UAE government portal says Dubai has already closed its landfill sites in Warsan, Jebel Ali and Hatta, with the Al Qusais and Al Bayadiyah sites due to close by 2027, as part of a strategy to eliminate landfill use by 2041. In April 2025, <a href="https://mediaoffice.ae/en/news/2025/april/30-04/dubai-municipality-meet-the-ceo" rel="noopener noreferrer" target="_blank">Dubai Municipality</a> spoke of plans to close all landfills by 2027.</p>
-        <p>Targets and timelines can change, so check Dubai Municipality’s latest announcements for current details.</p>
+        <p>Targets and timelines can change, so check Dubai Municipality’s latest announcements for current details. For more on the closures, read <Link href="/blog/dubai-landfill-closure-2027">Dubai’s landfill closures by 2027</Link>.</p>
 
         <h2 id="j6">What you can do before collection</h2>
         <ul>
@@ -1038,12 +1039,225 @@ export const posts: Post[] = [
     ),
   },
   {
+    slug: 'bathroom-renovation-waste-dubai',
+    title: 'Bathroom renovation waste: tiles, sanitaryware and vanities',
+    seoTitle: 'Bathroom Renovation Waste in Dubai',
+    excerpt: 'What a bathroom strip-out leaves behind, how to handle old toilets, basins, tiles, vanities and glass screens, and how to get it all collected in Dubai.',
+    topic: 'home',
+    image: '09',
+    date: '2026-12-16',
+    toc: [
+      { id: 'b1', label: 'What a bathroom strip-out produces' },
+      { id: 'b2', label: 'Sanitaryware' },
+      { id: 'b3', label: 'Tiles' },
+      { id: 'b4', label: 'Vanities and cabinets' },
+      { id: 'b5', label: 'Glass screens' },
+      { id: 'b6', label: 'Bagging and collection' },
+      { id: 'b7', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Bathroom renovation waste is heavy and mixed: broken tiles, rubble and plaster, old sanitaryware such as toilets, basins and baths, vanity units, taps and pipes, and sometimes a glass shower screen. Have a plumber disconnect everything first, keep sharp and fragile pieces separate, and book a collection for the rest rather than leaving it in the corridor or by the bins.</p>
+        <p>This guide is for homeowners and landlords refitting a bathroom in a Dubai flat or villa.</p>
+
+        <h2 id="b1">What a bathroom strip-out produces</h2>
+        <ul>
+          <li><strong>Tiles and rubble:</strong> wall and floor tiles, tile adhesive, screed and cement.</li>
+          <li><strong>Plaster and boards:</strong> from walls, boxing-in and ceilings.</li>
+          <li><strong>Sanitaryware:</strong> toilet, cistern, basin, pedestal, bath or shower tray.</li>
+          <li><strong>Fittings:</strong> taps, shower sets, pipes, towel rails and accessories.</li>
+          <li><strong>Furniture:</strong> vanity unit, mirror cabinet and shelves.</li>
+          <li><strong>Glass:</strong> shower screens, mirrors and glass shelves.</li>
+          <li><strong>Packaging</strong> from the new fittings.</li>
+        </ul>
+        <p>Even a small bathroom fills a surprising number of heavy bags, so plan the removal before the work starts. If you’re also refitting the kitchen, see <Link href="/blog/old-kitchen-removal-what-to-do-dubai">what to do with an old kitchen</Link>.</p>
+
+        <h2 id="b2">Sanitaryware</h2>
+        <p>Toilets, basins and baths are heavy, and ceramic breaks into sharp pieces. A few points help:</p>
+        <ul>
+          <li><strong>Disconnection is a plumber’s job.</strong> Have the water supply isolated and the fittings disconnected and capped before anything is moved.</li>
+          <li><strong>Drain and clean</strong> toilets and cisterns before removal.</li>
+          <li><strong>Reuse if intact:</strong> an undamaged basin, bath or set of taps can be sold or given away.</li>
+          <li><strong>Steel and cast-iron baths</strong> are very heavy, so plan for two or more people to move them.</li>
+        </ul>
+
+        <h2 id="b3">Tiles</h2>
+        <p>Old tiles usually come off in broken pieces with adhesive attached, and the edges are sharp. Wear gloves, bag them in strong bags without overfilling, and keep the bags where they won’t block corridors or fire exits. Leftover unused tiles in good condition are worth keeping for repairs or passing on.</p>
+
+        <h2 id="b4">Vanities and cabinets</h2>
+        <p>Vanity units and mirror cabinets made from chipboard often swell after years of steam and splashes, so they rarely survive removal well. Solid units can be reused in a laundry room or storeroom. Take mirrors off carefully and keep them flat and wrapped.</p>
+
+        <h2 id="b5">Glass screens</h2>
+        <p>Shower screens are usually toughened glass, which can shatter into many small pieces if a corner is knocked. Ask your fitter to take the screen out in one piece where possible, keep it upright against a wall away from walkways, and tape across any cracked panel. Wrap broken glass well, and mention any glass when you arrange the collection.</p>
+
+        <h2 id="b6">Bagging and collection</h2>
+        <ul>
+          <li><strong>Use strong bags</strong> and don’t overfill them; tiles and rubble get heavy quickly.</li>
+          <li><strong>Keep sharp and fragile items separate</strong> from soft waste.</li>
+          <li><strong>Ask your building management</strong> where debris can be kept during the work and when the service lift can be used.</li>
+          <li><strong>Check your contract:</strong> some contractors take the debris away; see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link></li>
+        </ul>
+        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We collect from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>, and our guide to <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">disposing of renovation waste in Dubai</Link> for the wider picture.</p>
+
+        <h2 id="b7">Common questions</h2>
+        <h3>How do I dispose of an old toilet?</h3>
+        <p>Have a plumber disconnect it, drain and clean it, then sell or give it away if it’s intact, or include it in a collection with the rest of the bathroom waste. Don’t leave it in shared corridors or by the bins.</p>
+
+        <h3>What do I do with bathroom renovation waste?</h3>
+        <p>Separate reusable fittings, bag tiles and rubble in strong bags, keep glass and sharp pieces apart, and have it collected by your contractor or a collection service that takes it to authorised facilities.</p>
+
+        <h3>Who disconnects the toilet and basin?</h3>
+        <p>A plumber or your bathroom fitter. Water and drainage disconnections shouldn’t be done as DIY if you’re unsure.</p>
+
+        <p>Refitting a bathroom? <Link href="/contact">Book a pickup</Link> and tell us what’s coming out and which floor you’re on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'dubai-landfill-closure-2027',
+    title: 'Dubai’s landfill closures by 2027: what it means for residents',
+    seoTitle: 'Dubai Landfill Closure 2027 Explained',
+    excerpt: 'Which Dubai landfills have closed, which are due to close by 2027, how the Warsan waste-to-energy centre fits in, and what it means for households.',
+    topic: 'home',
+    image: '01',
+    date: '2026-12-16',
+    toc: [
+      { id: 'l1', label: 'Short answer' },
+      { id: 'l2', label: 'Which landfills have closed and which remain' },
+      { id: 'l3', label: 'The Warsan Waste-to-Energy Centre' },
+      { id: 'l4', label: 'What changes for households' },
+      { id: 'l5', label: 'Recycling and reuse' },
+      { id: 'l6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Dubai is closing its landfills. According to the UAE government portal, the Warsan, Jebel Ali and Hatta landfill sites have already closed, and the Al Qusais and Al Bayadiyah sites are due to close by 2027, as part of a strategy to eliminate landfill use by 2041. Much of the waste that isn’t recycled is treated at the Warsan Waste-to-Energy Centre, which turns it into electricity.</p>
+        <p>Official statements give slightly different framings of the timeline, so the dates below are attributed to their sources.</p>
+
+        <h2 id="l1">Short answer</h2>
+        <ul>
+          <li><strong>Closed:</strong> Warsan, Jebel Ali and Hatta landfill sites (<a href="https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/types-of-energy-sources/waste-to-energy-" rel="noopener noreferrer" target="_blank">UAE government portal</a>, checked 16 December 2026).</li>
+          <li><strong>Due to close by 2027:</strong> Al Qusais and Al Bayadiyah (same source).</li>
+          <li><strong>Long-term goal:</strong> eliminating landfill sites by 2041 (Dubai Supreme Council of Energy, February 2026).</li>
+          <li><strong>Main alternative:</strong> the Warsan Waste-to-Energy Centre, which treats around 2 million tonnes of waste a year.</li>
+        </ul>
+
+        <h2 id="l2">Which landfills have closed and which remain</h2>
+        <p>The UAE government portal’s waste-to-energy page says Dubai has already closed its landfill sites in Warsan, Jebel Ali and Hatta, with the Al Qusais and Al Bayadiyah sites due to close by 2027, supporting the emirate’s strategy to eliminate landfill use by 2041.</p>
+        <p>In April 2025, <a href="https://mediaoffice.ae/en/news/2025/april/30-04/dubai-municipality-meet-the-ceo" rel="noopener noreferrer" target="_blank">Dubai Municipality</a> spoke of plans to close all landfills by 2027. In February 2026, the <a href="https://mediaoffice.ae/en/news/2026/february/15-02/ahmed-bin-saeed-chairs-meeting-dubai-sce" rel="noopener noreferrer" target="_blank">Dubai Supreme Council of Energy</a> referred to Dubai’s goal of eliminating landfill sites by 2041. Read together, 2027 is the date given for closing the remaining sites, and 2041 is the date for ending landfill use altogether. Check Dubai Municipality’s latest announcements, as timelines can change.</p>
+
+        <h2 id="l3">The Warsan Waste-to-Energy Centre</h2>
+        <p>The Warsan Waste-to-Energy Centre in Al Warsan is central to the plan. <a href="https://www.dm.gov.ae/dubai_more/shaping-a-more-sustainable-future-for-dubai/" rel="noopener noreferrer" target="_blank">Dubai Municipality</a> (January 2024) says it can treat around 2 million tonnes of solid waste a year and generate power for more than 135,000 homes. The UAE government portal describes it as the largest waste-to-energy facility in the Middle East, processing up to 6,000 tonnes of municipal solid waste a day, roughly 45 per cent of Dubai’s total waste output, under a 35-year public-private partnership.</p>
+        <p>In February 2026, the Dubai Supreme Council of Energy reported that the centre had processed more than 4.5 million tonnes of waste, with 62% diverted from landfill, and that a second phase to expand its capacity would launch later in 2026.</p>
+
+        <h2 id="l4">What changes for households</h2>
+        <p>For most residents, the changes happen after the bin is emptied, not in the daily routine. What you can do helps the system work:</p>
+        <ul>
+          <li><strong>Keep using the bins and recycling options</strong> your building or community provides.</li>
+          <li><strong>Reuse first:</strong> sell, give away or donate usable furniture and appliances.</li>
+          <li><strong>Separate</strong> electronics, batteries and hazardous items such as paint and chemicals from general waste; see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
+          <li><strong>Never dump bulky items:</strong> Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024</a> bans leaving waste anywhere not designated for it. Use Dubai Municipality’s <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">bulky waste service</Link> where it covers you, or a collection.</li>
+        </ul>
+
+        <h2 id="l5">Recycling and reuse</h2>
+        <p>Landfill closures put more weight on recycling and reuse. The <a href="https://u.ae/en/information-and-services/environment-and-energy/waste-management" rel="noopener noreferrer" target="_blank">UAE government portal’s waste management page</a> notes that Dubai Municipality’s Waste Management Department implements the Dubai Integrated Waste Management Strategy 2021–2041. For a household-level view of where junk ends up, from reuse to recycling to energy, read <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected</Link>.</p>
+        <p>Pickup Junk Dubai takes everything it collects to authorised waste disposal or recycling facilities. <Link href="/about">Read more about us</Link>.</p>
+
+        <h2 id="l6">Common questions</h2>
+        <h3>Is Dubai closing its landfills?</h3>
+        <p>Yes. The UAE government portal says the Warsan, Jebel Ali and Hatta sites have closed, the Al Qusais and Al Bayadiyah sites are due to close by 2027, and Dubai aims to eliminate landfill use by 2041.</p>
+
+        <h3>What is the Warsan plant?</h3>
+        <p>The Warsan Waste-to-Energy Centre is a Dubai Municipality facility that treats around 2 million tonnes of solid waste a year to generate electricity for more than 135,000 homes.</p>
+
+        <h3>What happens to Al Qusais landfill?</h3>
+        <p>According to the UAE government portal, the Al Qusais landfill is due to close by 2027. Check Dubai Municipality for the latest timeline.</p>
+
+        <p>Clearing out bulky junk? <Link href="/contact">Arrange a collection</Link> and we’ll take it to authorised facilities.</p>
+      </>
+    ),
+  },
+  {
     slug: 'office-clear-out-without-stopping-work',
     title: 'Planning an office clear-out without stopping work',
-    excerpt: 'How to clear desks, storage and old equipment in stages.',
+    seoTitle: 'Office Clearance Checklist, Zone by Zone',
+    excerpt: 'An office clearance checklist for Dubai offices that keep working: plan by zone, schedule around your building, deal with IT and data, then clear furniture.',
     topic: 'office',
     image: '07',
-    date: null,
+    date: '2026-12-16',
+    toc: [
+      { id: 'o1', label: 'Plan by zone' },
+      { id: 'o2', label: 'Schedule around working hours' },
+      { id: 'o3', label: 'IT equipment and data' },
+      { id: 'o4', label: 'Furniture: reuse, sell, dispose' },
+      { id: 'o5', label: 'Checklist' },
+      { id: 'o6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To clear an office without stopping work, split it into zones, clear one zone at a time outside your busiest hours, deal with IT equipment and data before anything leaves, and decide what to reuse, sell or dispose of before booking the collection. Agree times, lift use and loading with your building management first.</p>
+        <p>This guide is for office and facilities managers in Dubai planning a downsize, refit, move or a long-overdue clear-out.</p>
+
+        <h2 id="o1">Plan by zone</h2>
+        <p>Walk the office and list what needs to go, area by area: storerooms, archive rooms, unused desks, meeting rooms, the kitchen and the server or comms cupboard. Then:</p>
+        <ul>
+          <li><strong>Start with the least-used spaces:</strong> storerooms and empty desks can be cleared with no disruption.</li>
+          <li><strong>Tag items:</strong> label what stays, what is moving and what goes, so nothing is collected by mistake.</li>
+          <li><strong>Give teams a deadline</strong> to claim or clear personal items from their desks and drawers.</li>
+          <li><strong>Group the collection:</strong> fewer, larger collections usually disrupt less than many small ones.</li>
+        </ul>
+
+        <h2 id="o2">Schedule around working hours</h2>
+        <p>Office buildings set their own rules for removals. Ask your building or facilities management:</p>
+        <ul>
+          <li>which days and times removals are allowed, including early mornings, evenings or weekends;</li>
+          <li>whether the service lift needs to be booked and protected;</li>
+          <li>where vehicles can load, and whether security needs names or vehicle numbers in advance.</li>
+        </ul>
+        <p>Our guide to <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules</Link> lists the questions to ask.</p>
+
+        <h2 id="o3">IT equipment and data</h2>
+        <p>Computers, laptops, printers, phones and storage devices can hold company and personal data. Before they leave the office:</p>
+        <ol>
+          <li><strong>Inventory</strong> the devices, with serial or asset numbers if you track them.</li>
+          <li><strong>Back up</strong> anything you need, and sign devices out of company accounts and management systems.</li>
+          <li><strong>Wipe or remove storage:</strong> follow your IT policy to erase drives securely, or remove hard drives and keep or destroy them through a specialist.</li>
+          <li><strong>Reset printers, copiers and phones,</strong> which can store contacts, scans and network settings.</li>
+        </ol>
+        <p>For the options for electronics, see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
+
+        <h2 id="o4">Furniture: reuse, sell, dispose</h2>
+        <ul>
+          <li><strong>Reuse:</strong> move good desks, chairs and storage to other floors, branches or a new office.</li>
+          <li><strong>Sell or donate:</strong> office furniture in good condition can be sold or offered to schools, charities or start-ups; check what they accept and whether they collect.</li>
+          <li><strong>Dispose:</strong> broken chairs, worn desks, partitions and old filing cabinets go in the collection.</li>
+        </ul>
+        <p>Pickup Junk Dubai collects desks, chairs, filing cabinets, shelving, partitions, computers, monitors and printers from inside your office, from any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/office-clear-outs">office clearance</Link>.</p>
+
+        <h2 id="o5">Checklist</h2>
+        <ol>
+          <li>List what goes, zone by zone, and tag items.</li>
+          <li>Set a deadline for staff to clear personal items.</li>
+          <li>Agree removal times, lift use and loading with building management.</li>
+          <li>Back up, wipe or remove data from IT equipment.</li>
+          <li>Reuse, sell or donate what still has value.</li>
+          <li>Book the collection for the remaining items, zone by zone or in one go.</li>
+          <li>Walk the space afterwards to check nothing that should stay has gone.</li>
+        </ol>
+
+        <h2 id="o6">Common questions</h2>
+        <h3>How do I clear an office without disrupting work?</h3>
+        <p>Clear one zone at a time, start with storerooms and empty desks, schedule collections outside your busiest hours, and agree lift and loading times with your building management.</p>
+
+        <h3>What do I do with old office IT?</h3>
+        <p>Inventory it, back up what you need, wipe or remove storage, then reuse, sell or donate what works and have the rest collected for authorised disposal or recycling.</p>
+
+        <h3>Can office electronics go in the same collection as furniture?</h3>
+        <p>Yes. We collect office electronics such as computers, monitors and printers along with furniture, and take them to authorised waste disposal or recycling facilities. Remove or wipe any data storage first.</p>
+
+        <p>Planning an office clear-out? <Link href="/contact">Contact us</Link> and tell us what needs to go, which floor you’re on and when your building allows removals.</p>
+      </>
+    ),
   },
   {
     slug: 'time-to-clear-your-storeroom',

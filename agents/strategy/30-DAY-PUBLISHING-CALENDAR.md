@@ -550,7 +550,7 @@
 
 #### 10A · D4 — Bathroom Renovation Waste: Tiles, Sanitaryware and Vanities
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Written 16 Dec 2026 (pushed to `main`) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/bathroom-renovation-waste-dubai`
 - **Primary keyword:** bathroom renovation waste [S]
 - **Secondary keywords:** old toilet disposal [S] · vanity unit disposal [S]
@@ -576,7 +576,7 @@
 
 #### 10B · C9 — Dubai's Landfill Closures by 2027: What It Means for Residents
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Written 16 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/dubai-landfill-closure-2027`
 - **Primary keyword:** dubai landfills closure 2027 [SERP]
 - **Secondary keywords:** dubai landfill free 2027 [SERP] · al qusais landfill [SERP] · dubai waste to energy plant [SERP]
@@ -604,7 +604,7 @@
 
 #### 11A · C3 — Palm Fronds and Palm Tree Waste: How to Dispose of It
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Skipped 16 Dec 2026 (blocked: research source "FIND" — no official or academic source found for what happens to palm waste in Dubai; searched dm.gov.ae, mediaoffice.ae, u.ae, moccae.gov.ae, wam.ae) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/palm-tree-frond-disposal-dubai`
 - **Primary keyword:** palm tree waste disposal [S]
 - **Secondary keywords:** palm frond removal dubai [S]
@@ -630,7 +630,7 @@
 
 #### 11B · B4 — Planning an Office Clear-Out Without Stopping Work
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 16 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/office-clear-out-without-stopping-work`
 - **Primary keyword:** office clearance checklist [S]
 - **Secondary keywords:** office move clear out [S]
