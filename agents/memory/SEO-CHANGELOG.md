@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-21 — Day 12A & 12B articles: D6 apartment renovation rules, A6 moving-out sale  (commit: see git log, pushed: no — awaiting owner go-ahead)
+### 2026-12-21 — Day 12A & 12B articles: D6 apartment renovation rules, A6 moving-out sale  (`b626b06`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 11B, the next briefs in day order are **12A · D6** and **12B · A6**. Both ready (D6's blocker = no permit/fee facts without an official source; handled as below).
 - **Written:** `/blog/apartment-renovation-rules-dubai-waste` (D6), `/blog/moving-out-sale-dubai-sell-donate-clear` (A6), `date: 2026-12-21`.
@@ -26,6 +26,7 @@
 - **Links:** Out: D6 → A12, D8, D1, renovation page, /contact, DM sources, Law 18; A6 → room-by-room guide, handover guide, B2, furniture guide, moving-clear-outs, /contact. In: A12 and D1 → D6; renovation `related` → D6; handover guide and moving-clear-outs `related` → A6; home "Helpful guides" and /blog automatically. D12 and B12 links wait (not live).
 - **Checks:** fresh `npm ci` (old local node_modules was a different project); `npm run lint`, `npx tsc --noEmit`, `npx next build` pass; local server (3456): both 200, one H1, canonical, no robots restriction, JSON-LD parses (LocalBusiness+WebSite, BlogPosting, BreadcrumbList); internal links 25 and 23 / 0 broken; sitemap 40 URLs incl. both; `/llms.txt` lists both; banned-terms scan clean. Claude SEO plugin v2.7.1 scripts run directly: `page_checks.py` 0 findings (45 checks each); `content_quality.py` overall 89 / 90, filler 0, AI-pattern 0. Mobile (390 px) visual check **not run** this session.
 - **Images:** D6 reuses `09`, A6 reuses `04`.
+- **Live check (21 Dec 2026, about 3 minutes after push of `b626b06`):** both URLs 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap 40 URLs.
 
 ### 2026-12-16 — Day 10A, 10B & 11B articles: D4 bathroom waste, C9 landfill closures, B4 office clear-out (C3 blocked)  (`4bae894`, pushed: yes, owner go-ahead in chat)
 
