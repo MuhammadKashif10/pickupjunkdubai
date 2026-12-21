@@ -190,6 +190,7 @@ export const services: Service[] = [
       { before: 'Only getting rid of a few pieces? See ', href: '/services/furniture-removal', anchor: 'old furniture removal', after: '.' },
       { before: 'Planning what to keep? Read our ', href: '/blog/moving-out-room-by-room-guide', anchor: 'room-by-room guide to what to keep', after: '.' },
       { before: 'Ending a tenancy? See ', href: '/blog/clearing-out-before-handing-back-keys', anchor: 'clearing out a flat before you hand back the keys', after: '.' },
+      { before: 'Selling furniture before you leave? Follow our ', href: '/blog/moving-out-sale-dubai-sell-donate-clear', anchor: 'moving-out sale timeline', after: '.' },
     ],
   },
   {
@@ -223,6 +224,7 @@ export const services: Service[] = [
       { before: 'Replacing a kitchen? Read ', href: '/blog/old-kitchen-removal-what-to-do-dubai', anchor: 'what to do with your old kitchen', after: '.' },
       { before: 'Hiring a contractor? Check ', href: '/blog/does-your-renovation-contractor-remove-debris', anchor: 'whether your contractor removes the debris', after: '.' },
       { before: 'Refitting a bathroom? Read ', href: '/blog/bathroom-renovation-waste-dubai', anchor: 'bathroom renovation waste', after: '.' },
+      { before: 'Renovating a flat? Check the ', href: '/blog/apartment-renovation-rules-dubai-waste', anchor: 'apartment renovation rules for waste', after: '.' },
     ],
   },
   {

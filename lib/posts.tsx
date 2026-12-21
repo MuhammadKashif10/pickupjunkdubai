@@ -87,7 +87,7 @@ export const posts: Post[] = [
       <>
         <p>Handing back the keys is easier when the flat is already empty. Leftover furniture, boxes in the storeroom and a balcony full of old chairs all have to go somewhere before you leave — and the last day of a tenancy is the worst time to deal with them.</p>
         <h2 id="k1">Give yourself time</h2>
-        <p>Start sorting as soon as you know your moving date. Decide early what is coming with you, what you can sell or give away, and what simply needs to go. Our <Link href="/blog/moving-out-room-by-room-guide">room-by-room guide</Link> is a simple way to work through it.</p>
+        <p>Start sorting as soon as you know your moving date. Decide early what is coming with you, what you can sell or give away, and what simply needs to go. Our <Link href="/blog/moving-out-room-by-room-guide">room-by-room guide</Link> is a simple way to work through it, and if you plan to sell first, follow our <Link href="/blog/moving-out-sale-dubai-sell-donate-clear">moving-out sale timeline</Link>.</p>
         <h2 id="k2">Check what your tenancy contract asks for</h2>
         <p>Read your tenancy contract and any move-out instructions from your landlord or agent. They set out the condition the property should be handed back in. If the flat came furnished, make a list of the items that belong to the landlord so they stay where they are.</p>
         <h2 id="k3">Clear the places people forget</h2>
@@ -194,6 +194,7 @@ export const posts: Post[] = [
           <li>where debris may be stored while the work is going on;</li>
           <li>which hours work and collections are allowed.</li>
         </ul>
+        <p>For apartments, our guide to <Link href="/blog/apartment-renovation-rules-dubai-waste">building rules for renovation waste</Link> covers permits, debris storage and lift use in more detail.</p>
 
         <h2 id="r5">Your options</h2>
         <h3>Your contractor removes it</h3>
@@ -992,7 +993,7 @@ export const posts: Post[] = [
     body: (
       <>
         <p>To get junk out of a Dubai tower smoothly, ask your building management how service lift bookings work, whether any approval or permit is needed to take large items out, and where a collection vehicle can load. Rules differ from building to building, so the answer always comes from your management, not a general rule.</p>
-        <p>Sofas, mattresses and wardrobes don’t fit in a passenger lift, and most towers manage who uses the service lift and when. This guide is for apartment residents planning a clear-out, a move or a renovation.</p>
+        <p>Sofas, mattresses and wardrobes don’t fit in a passenger lift, and most towers manage who uses the service lift and when. This guide is for apartment residents planning a clear-out, a move or a renovation. If you’re renovating, see also <Link href="/blog/apartment-renovation-rules-dubai-waste">apartment renovation rules for waste</Link>.</p>
 
         <h2 id="h1">Why buildings control removals</h2>
         <p>Buildings and communities manage removals to protect lifts, corridors and finishes from damage, keep shared areas and fire routes clear, avoid clashes between residents moving in and out, and know who is entering the building. That is why large items usually go through the service lift at agreed times.</p>
@@ -1256,6 +1257,164 @@ export const posts: Post[] = [
         <p>Yes. We collect office electronics such as computers, monitors and printers along with furniture, and take them to authorised waste disposal or recycling facilities. Remove or wipe any data storage first.</p>
 
         <p>Planning an office clear-out? <Link href="/contact">Contact us</Link> and tell us what needs to go, which floor you’re on and when your building allows removals.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'apartment-renovation-rules-dubai-waste',
+    title: 'Renovating an apartment in Dubai: building rules for waste',
+    seoTitle: 'Apartment Renovation Rules in Dubai',
+    excerpt: 'Permits, building management approval, storing debris and getting it out: what to check before renovating an apartment in Dubai, and who to ask.',
+    topic: 'home',
+    image: '09',
+    date: '2026-12-21',
+    toc: [
+      { id: 'ar1', label: 'Permits and approvals' },
+      { id: 'ar2', label: 'Building management requirements' },
+      { id: 'ar3', label: 'Storing debris during the work' },
+      { id: 'ar4', label: 'Working hours and noise' },
+      { id: 'ar5', label: 'Getting debris out' },
+      { id: 'ar6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Before renovating an apartment in Dubai, check two things: whether the work needs a permit from Dubai Municipality, and what your building management requires for approval, working hours, lift use and debris. Apartment renovation rules come from both, and the building’s rules differ from tower to tower, so ask early and get the answers in writing.</p>
+        <p>This guide is for apartment owners and tenants planning a kitchen, bathroom, flooring or wider refit. It focuses on the part that causes most friction with building management: the waste.</p>
+
+        <h2 id="ar1">Permits and approvals</h2>
+        <p>Whether you need a permit depends on the work. In August 2023, Dubai Municipality <a href="https://mediaoffice.ae/en/news/2023/august/13-08/dubai-municipality-launches-new-service" rel="noopener noreferrer" target="_blank">announced a Building Self-Maintenance Permit service</a> and said that basic maintenance and painting no longer need a permit, including non-structural work such as changing floors and painting inside and out. The same announcement described the new permit as covering minor structural repairs, available online to landowners and to contracting and consulting firms registered with Dubai BPS.</p>
+        <p>Work that goes further, such as changes to walls or structure, may need a different approval. Rules can change, and your community or developer may have its own approval process, so:</p>
+        <ul>
+          <li>ask your contractor which approvals your specific work needs, and who applies for them;</li>
+          <li>check current requirements with Dubai Municipality or the authority for your community;</li>
+          <li>if you rent, get your landlord’s written consent before any work starts.</li>
+        </ul>
+        <p>Don’t rely on a general answer, including this one, for a permit decision. The permit question belongs to the authority and your contractor.</p>
+
+        <h2 id="ar2">Building management requirements</h2>
+        <p>Most of the day-to-day apartment renovation rules come from your building management, owners’ association or community office. Ask them:</p>
+        <ul>
+          <li>whether you need their approval or a no-objection letter before work starts, and what documents they want;</li>
+          <li>whether your contractor must register, provide insurance details or pay a deposit;</li>
+          <li>when the service lift can be used for materials and debris, and whether it must be booked and protected;</li>
+          <li>where debris may be kept during the work, and for how long;</li>
+          <li>where vehicles can load, and what notice security needs.</li>
+        </ul>
+        <p>Our guide to <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules in high-rise buildings</Link> covers lift bookings and loading in more detail.</p>
+
+        <h2 id="ar3">Storing debris during the work</h2>
+        <p>Building management complaints often start with debris left in the wrong place. Unless your building tells you otherwise:</p>
+        <ul>
+          <li><strong>Keep debris inside your apartment</strong>, not in corridors, lift lobbies, stairwells or the bin room.</li>
+          <li><strong>Never block fire exits</strong> or escape routes, even for a few hours.</li>
+          <li><strong>Bag it as you go</strong> in strong bags, without overfilling: tiles and rubble get heavy fast.</li>
+          <li><strong>Keep sharp and hazardous items apart:</strong> glass, paint, solvents and adhesives shouldn’t go in with general debris.</li>
+          <li><strong>Clear it regularly</strong> rather than letting a whole renovation’s worth build up in one room.</li>
+        </ul>
+        <p>Dubai Municipality’s technical guidelines on construction and demolition waste (version 1.0, 22 August 2024) make the client or waste generator responsible for having containers ready at the collection point and giving the collector access. <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" rel="noopener noreferrer" target="_blank">Read the guidelines (PDF)</a>.</p>
+
+        <h2 id="ar4">Working hours and noise</h2>
+        <p>Your building will usually set the hours when noisy work, deliveries and debris removal are allowed, and these can be stricter than general rules. Ask your building management for the permitted hours before you agree a schedule with your contractor, and plan the debris collection inside those hours. If you share walls with neighbours, a short note before noisy days helps.</p>
+
+        <h2 id="ar5">Getting debris out</h2>
+        <p>Dubai Municipality’s guidelines say construction and demolition waste should be carried by licensed waste management companies to an approved facility or proper disposal site. Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>, issued on 4 September 2024, bans leaving waste anywhere that isn’t designated for it. In practice, you have two routes:</p>
+        <ul>
+          <li><strong>Your contractor removes it.</strong> Check whether removal is in the quote and where the debris goes; see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link></li>
+          <li><strong>You book a collection</strong> for whatever the contractor leaves, timed to the lift slot your building gives you.</li>
+        </ul>
+        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We carry it out from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>, and our guide to <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">disposing of renovation waste in Dubai</Link> for the full set of options.</p>
+
+        <h2 id="ar6">Common questions</h2>
+        <h3>Do I need a permit to renovate my apartment in Dubai?</h3>
+        <p>It depends on the work. Dubai Municipality said in 2023 that basic maintenance and painting don’t need a permit; structural changes may need approval. Check with your contractor and the authority, and get your building management’s approval as well.</p>
+
+        <h3>Where can renovation debris be stored?</h3>
+        <p>Inside your apartment, bagged, until it’s collected, unless your building management names another place. Don’t leave it in corridors, lobbies, stairwells or by the bins.</p>
+
+        <h3>Who removes the debris after a renovation?</h3>
+        <p>Your contractor, if removal is part of the agreement, or a collection service you book. Either way, it should go to an authorised facility.</p>
+
+        <p>Renovating and need the debris gone? <Link href="/contact">Contact us</Link> and tell us what’s coming out, which floor you’re on and when your building allows removals.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'moving-out-sale-dubai-sell-donate-clear',
+    title: 'Moving-out sale in Dubai: sell, donate, then clear the rest',
+    seoTitle: 'Moving Out Sale in Dubai: A Timeline',
+    excerpt: 'A six-week plan for a moving out sale in Dubai: where people sell, how to price to sell, what to do with what doesn’t sell, and clearing the leftovers.',
+    topic: 'moving',
+    image: '04',
+    date: '2026-12-21',
+    toc: [
+      { id: 'ms1', label: 'A six-week timeline' },
+      { id: 'ms2', label: 'Where people sell' },
+      { id: 'ms3', label: 'Pricing to sell fast' },
+      { id: 'ms4', label: 'What will not sell: donate or dispose' },
+      { id: 'ms5', label: 'Last-week leftovers: book a collection' },
+      { id: 'ms6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>A moving out sale in Dubai works best when it starts about six weeks before you leave: list the valuable items first, lower prices week by week, offer what doesn’t sell to friends or charities, and book a collection for the leftovers a few days before handover. Waiting until the last week usually means giving things away or leaving them behind.</p>
+        <p>This guide is for residents and expats leaving a flat or villa who want to sell what they can and deal with the rest without stress. For deciding what to keep in the first place, start with our <Link href="/blog/moving-out-room-by-room-guide">room-by-room guide</Link>.</p>
+
+        <h2 id="ms1">A six-week timeline</h2>
+        <ol>
+          <li><strong>Six weeks out:</strong> walk every room and list what you’re selling. Note what belongs to the landlord if the home came furnished, so it stays.</li>
+          <li><strong>Five weeks out:</strong> photograph and list the large, valuable items: sofas, beds, dining sets, wardrobes, appliances and electronics. These take longest to sell.</li>
+          <li><strong>Four weeks out:</strong> list the mid-value items, such as desks, shelving, lamps, rugs and outdoor furniture.</li>
+          <li><strong>Three weeks out:</strong> lower prices on anything without serious interest. Agree pick-up dates for sold items that you still need until the end.</li>
+          <li><strong>Two weeks out:</strong> offer what’s left to friends, colleagues and neighbours, and contact charities that accept furniture.</li>
+          <li><strong>Final week:</strong> book a collection for everything that hasn’t found a home, ideally a day or two before handover.</li>
+        </ol>
+        <p>If you’re ending a tenancy, check your notice period and handover date in your tenancy contract first, and work back from there. Our guide to <Link href="/blog/clearing-out-before-handing-back-keys">clearing out a flat before you hand back the keys</Link> covers the handover side.</p>
+
+        <h2 id="ms2">Where people sell</h2>
+        <p>Most moving-out sales in Dubai use a mix of channels:</p>
+        <ul>
+          <li><strong>Online classifieds and marketplace apps</strong> for furniture, appliances and electronics.</li>
+          <li><strong>Community and social media groups</strong> for your area, building or nationality, where buyers are often nearby.</li>
+          <li><strong>Your building’s noticeboard or residents’ group</strong>, if allowed: neighbours can collect without a vehicle.</li>
+          <li><strong>Friends and colleagues</strong>, especially for items you’d rather sell quickly to someone you trust.</li>
+          <li><strong>A one-day sale at home</strong>, for a full flat of smaller items, if your building permits visitors for it.</li>
+        </ul>
+        <p>Whichever you use, include measurements, condition and the collection date in the listing, and state that the buyer arranges the pick-up and carrying.</p>
+
+        <h2 id="ms3">Pricing to sell fast</h2>
+        <ul>
+          <li><strong>Check similar listings</strong> and price slightly below them; buyers compare.</li>
+          <li><strong>Be honest about condition:</strong> mention marks, missing parts or wear in the listing to avoid wasted viewings.</li>
+          <li><strong>Bundle small items</strong>, such as kitchenware or decor, rather than listing each one.</li>
+          <li><strong>Set a date to drop prices</strong> and stick to it. An item that sells for less is still better than one you have to dispose of.</li>
+          <li><strong>Agree pick-up times when you sell</strong>, so sold items don’t sit in your home until the last day.</li>
+        </ul>
+
+        <h2 id="ms4">What will not sell: donate or dispose</h2>
+        <p>Some things rarely sell: worn mattresses, damaged or particle-board furniture, old appliances and very large pieces that won’t fit a buyer’s home. For these:</p>
+        <ul>
+          <li><strong>Give away</strong> usable items to friends, neighbours or community groups.</li>
+          <li><strong>Donate</strong> to a charity, after checking what it accepts, the condition it needs and whether it collects.</li>
+          <li><strong>Use Dubai Municipality’s bulky waste service</strong> if your community is covered; see <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">how Dubai Municipality bulky waste collection works</Link>.</li>
+          <li><strong>Have it collected</strong> along with everything else that needs to go.</li>
+        </ul>
+        <p>For a fuller comparison of these routes, see <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link>.</p>
+
+        <h2 id="ms5">Last-week leftovers: book a collection</h2>
+        <p>Even a well-run sale leaves something behind: the sofa nobody wanted, the bed you slept on until the last night, boxes from the storeroom and the balcony chairs. Book a collection for a day or two before handover, so the home is empty when it’s inspected.</p>
+        <p>Pickup Junk Dubai collects from inside your home, from any room and any floor using the building’s service lift, so you don’t need to carry anything down. We take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect.</p>
+
+        <h2 id="ms6">Common questions</h2>
+        <h3>How early should I start a moving-out sale?</h3>
+        <p>About six weeks before you leave. Large, valuable items take longest to sell, so list them first and leave the final week for leftovers and the collection.</p>
+
+        <h3>What do I do with furniture that doesn’t sell?</h3>
+        <p>Lower the price, then offer it to friends, neighbours or a charity that accepts furniture. Anything left can go through Dubai Municipality’s bulky waste service where available, or be collected.</p>
+
+        <h3>Can leftovers be collected after the sale?</h3>
+        <p>Yes. We collect leftover furniture, appliances and boxes from inside your home, from any floor, and take them to authorised waste disposal or recycling facilities.</p>
+
+        <p>Sale nearly over? <Link href="/contact">Schedule a pickup</Link> for whatever is left and tell us your handover date.</p>
       </>
     ),
   },
