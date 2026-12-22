@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
 import { Cta, FaqSection, HowItWorks, Photo, ServiceCards, WhatsAppButton } from '@/components/ui';
-import { confirmed, homeFaq, img, priorityAreas, services } from '@/lib/content';
-import { publishedPosts, topicLabel } from '@/lib/posts';
+import { confirmed, homeFaq, priorityAreas, services } from '@/lib/content';
+import PostCard from '@/components/PostCard';
+import { toCard } from '@/lib/blog-cards';
+import { latestPosts } from '@/lib/posts';
 import { pageMeta } from '@/lib/seo';
 import { phoneHref, site } from '@/lib/site';
 
@@ -24,8 +25,8 @@ const reasons: { title: string; text: string }[] = [
   { title: 'One place to ask', text: 'From a single sofa to renovation debris or a full office clear-out, you only need to tell us what needs to go.' },
 ];
 
-/** Newest published articles first (unpublished topics never appear). Updates automatically when a post gets a body. */
-const latestGuides = [...publishedPosts].reverse().slice(0, 3);
+/** The three newest published articles (by publish date), shown before the closing CTA. Updates automatically. */
+const latestGuides = latestPosts.slice(0, 3).map(toCard);
 
 export default function HomePage() {
   const tel = phoneHref();
@@ -158,36 +159,28 @@ export default function HomePage() {
           </div>
         </section>
 
+        <FaqSection title="Common questions" items={homeFaq} soft />
+
         {latestGuides.length > 0 && (
           <section className="section line-top" aria-labelledby="guides-title">
             <div className="wrap">
               <div className="sec-head">
                 <div>
-                  <h2 id="guides-title" className="h2">Helpful guides</h2>
+                  <h2 id="guides-title" className="h2">Latest articles</h2>
                   <p className="lede">Practical advice on clearing out, moving and getting rid of things in Dubai.</p>
                 </div>
-                <Link className="more" href="/blog">All guides</Link>
+                <Link className="more" href="/blog">All articles</Link>
               </div>
               <ul className="posts">
-                {latestGuides.map((p) => {
-                  const i = img(p.image);
-                  return (
-                    <li key={p.slug}>
-                      <Link className="post-card" href={`/blog/${p.slug}`}>
-                        <Image className="row-img" src={i.src} width={i.width} height={i.height} alt="" sizes="(max-width: 640px) 100vw, 380px" />
-                        <p className="meta"><span className="cat">{topicLabel[p.topic]}</span></p>
-                        <h3>{p.title}</h3>
-                        <p>{p.excerpt}</p>
-                      </Link>
-                    </li>
-                  );
-                })}
+                {latestGuides.map((c) => (
+                  <li key={c.slug}>
+                    <PostCard card={c} />
+                  </li>
+                ))}
               </ul>
             </div>
           </section>
         )}
-
-        <FaqSection title="Common questions" items={homeFaq} soft />
       </main>
       <Cta />
     </>

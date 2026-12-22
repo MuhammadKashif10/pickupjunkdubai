@@ -3,17 +3,9 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
+import PostCard, { type BlogCard } from './PostCard';
 
-export type BlogCard = {
-  slug: string;
-  title: string;
-  excerpt: string;
-  topic: string;
-  topicLabel: string;
-  /** Formatted publish date, or null when not set (no date is shown). */
-  date: string | null;
-  image: { src: string; width: number; height: number };
-};
+export type { BlogCard };
 
 const FILTERS = [
   { id: 'all', label: 'All' },
@@ -72,15 +64,7 @@ export default function BlogList({ featured, posts }: { featured: BlogCard; post
               <ul className="posts">
                 {shown.map((p) => (
                   <li key={p.slug}>
-                    <Link className="post-card" href={`/blog/${p.slug}`}>
-                      <Image className="row-img" src={p.image.src} width={p.image.width} height={p.image.height} alt="" sizes="(max-width: 640px) 100vw, 380px" />
-                      <p className="meta">
-                        <span className="cat">{p.topicLabel}</span>
-                        {p.date && <span>{p.date}</span>}
-                      </p>
-                      <h3>{p.title}</h3>
-                      <p>{p.excerpt}</p>
-                    </Link>
+                    <PostCard card={p} />
                   </li>
                 ))}
               </ul>

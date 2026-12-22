@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import BlogList, { type BlogCard } from '@/components/BlogList';
+import BlogList from '@/components/BlogList';
 import { Crumbs, Cta } from '@/components/ui';
-import { img } from '@/lib/content';
-import { formatDate, publishedPosts, topicLabel, type Post } from '@/lib/posts';
+import { toCard } from '@/lib/blog-cards';
+import { latestPosts } from '@/lib/posts';
 import { pageMeta } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
@@ -11,22 +11,9 @@ export const metadata: Metadata = pageMeta({
   path: '/blog',
 });
 
-const toCard = (p: Post): BlogCard => {
-  const i = img(p.image);
-  return {
-    slug: p.slug,
-    title: p.title,
-    excerpt: p.excerpt,
-    topic: p.topic,
-    topicLabel: topicLabel[p.topic],
-    date: formatDate(p.date),
-    image: { src: i.src, width: i.width, height: i.height },
-  };
-};
-
 export default function BlogPage() {
-  // Only published posts (with a written article) are listed.
-  const [featured, ...rest] = publishedPosts;
+  // Only published posts (with a written article) are listed, newest first; the newest is featured.
+  const [featured, ...rest] = latestPosts;
   return (
     <>
       <main id="main">

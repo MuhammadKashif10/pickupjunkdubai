@@ -1579,6 +1579,20 @@ export const posts: Post[] = [
 /** A post is published once it has a written body. Unpublished posts get no page and appear nowhere. */
 export const isPublished = (p: Post) => Boolean(p.body);
 export const publishedPosts = posts.filter(isPublished);
+/**
+ * Published posts, newest first: by `date` (descending); posts published on the same day keep the
+ * order they were added (later in this file = newer, so shown first); posts without a date go last.
+ * Used for the blog listing and the home page's latest articles.
+ */
+export const latestPosts = publishedPosts
+  .map((p, i) => ({ p, i }))
+  .sort((a, b) => {
+    if (a.p.date && b.p.date && a.p.date !== b.p.date) return a.p.date < b.p.date ? 1 : -1;
+    if (a.p.date && !b.p.date) return -1;
+    if (!a.p.date && b.p.date) return 1;
+    return b.i - a.i;
+  })
+  .map(({ p }) => p);
 export const getPost = (slug: string) => publishedPosts.find((p) => p.slug === slug);
 
 /** Formatted date, or null when no date is set (nothing is shown). */
