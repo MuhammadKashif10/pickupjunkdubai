@@ -737,7 +737,7 @@
 
 #### 13B · C7 — Hazardous Household Waste in Dubai: What Not to Put Out
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Skipped 22 Dec 2026 (blocked: owner has not confirmed our exclusions list — brief blocker; "Excluded items" row in SEO-PROJECT-CONTEXT) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/hazardous-household-waste-dubai`
 - **Primary keyword:** hazardous household waste dubai [S]
 - **Secondary keywords:** how to dispose paint dubai [S] · gas cylinder disposal dubai [S]
@@ -764,7 +764,7 @@
 
 #### 14A · D2 — Before a Renovation: Clear the Space First
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Written 22 Dec 2026 (pushed to `main`) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/clear-the-space-before-a-renovation`
 - **Primary keyword:** clear room before renovation [S]
 - **Secondary keywords:** prepare room for renovation [S]
@@ -789,7 +789,7 @@
 
 #### 14B · B12 — Movers or Junk Removal: Who Takes the Leftovers?
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 22 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/movers-or-junk-removal-who-takes-leftovers-dubai`
 - **Primary keyword:** movers vs junk removal [S]
 - **Secondary keywords:** moving company dubai leftovers [S]

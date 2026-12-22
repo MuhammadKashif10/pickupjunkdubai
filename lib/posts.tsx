@@ -956,7 +956,7 @@ export const posts: Post[] = [
           <li><strong>Removal isn’t in the contract,</strong> or only covers rubble.</li>
           <li><strong>Debris is left after the contractor has gone,</strong> or after a small job such as new tiles or a bathroom refit.</li>
           <li><strong>The old kitchen or bathroom is out</strong> and needs to go before the new one arrives; see <Link href="/blog/old-kitchen-removal-what-to-do-dubai">what to do with an old kitchen</Link>.</li>
-          <li><strong>You’re clearing furniture and boxes</strong> before the work starts; see <Link href="/services/household-junk">household junk removal</Link>.</li>
+          <li><strong>You’re clearing furniture and boxes</strong> before the work starts; see <Link href="/blog/clear-the-space-before-a-renovation">clearing the space before a renovation</Link> and <Link href="/services/household-junk">household junk removal</Link>.</li>
         </ul>
         <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>.</p>
 
@@ -1402,7 +1402,7 @@ export const posts: Post[] = [
 
         <h2 id="ms5">Last-week leftovers: book a collection</h2>
         <p>Even a well-run sale leaves something behind: the sofa nobody wanted, the bed you slept on until the last night, boxes from the storeroom and the balcony chairs. Book a collection for a day or two before handover, so the home is empty when it’s inspected.</p>
-        <p>Pickup Junk Dubai collects from inside your home, from any room and any floor using the building’s service lift, so you don’t need to carry anything down. We take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect.</p>
+        <p>Pickup Junk Dubai collects from inside your home, from any room and any floor using the building’s service lift, so you don’t need to carry anything down. We take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect. Using a moving company too? See <Link href="/blog/movers-or-junk-removal-who-takes-leftovers-dubai">movers or junk removal: who takes the leftovers?</Link></p>
 
         <h2 id="ms6">Common questions</h2>
         <h3>How early should I start a moving-out sale?</h3>
@@ -1427,12 +1427,152 @@ export const posts: Post[] = [
     date: null,
   },
   {
+    slug: 'movers-or-junk-removal-who-takes-leftovers-dubai',
+    title: 'Movers or junk removal: who takes the leftovers?',
+    seoTitle: 'Movers vs Junk Removal: Who Takes What?',
+    excerpt: 'What a moving company and a junk collection each handle when you move home in Dubai, how to use both on moving day, and what to ask your mover.',
+    topic: 'moving',
+    image: '14',
+    date: '2026-12-22',
+    toc: [
+      { id: 'mv1', label: 'Short answer' },
+      { id: 'mv2', label: 'What movers usually do' },
+      { id: 'mv3', label: 'What a junk collection covers' },
+      { id: 'mv4', label: 'Side by side' },
+      { id: 'mv5', label: 'Using both on moving day' },
+      { id: 'mv6', label: 'Questions to ask your mover' },
+      { id: 'mv7', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Movers take what you’re keeping to your new home; a junk collection takes away what you’re not. Some moving companies will also remove unwanted items, but it varies, so ask before you book. If yours doesn’t, arrange a junk collection for the furniture, appliances and boxes that aren’t coming with you, timed around your moving day.</p>
+        <p>This guide is for anyone moving home in Dubai who wants to know who will deal with the leftovers.</p>
+
+        <h2 id="mv1">Short answer</h2>
+        <ul>
+          <li><strong>Moving company:</strong> packs, carries and transports the things you’re keeping.</li>
+          <li><strong>Junk collection:</strong> takes away the things you’re not keeping and disposes of them properly.</li>
+          <li><strong>Unwanted items and movers:</strong> some movers take them, some don’t, and some only take certain items. Ask, and get it in the quote.</li>
+          <li><strong>Using both:</strong> keep the two groups apart and agree the timing of each in advance.</li>
+        </ul>
+
+        <h2 id="mv2">What movers usually do</h2>
+        <p>A moving company’s core job is to move your belongings from one home to another: packing, wrapping, dismantling and reassembling furniture, loading, transport and unloading, depending on the service you book. Taking away furniture you don’t want, old appliances or rubbish is a separate task. Whether a mover offers it, and on what terms, differs from company to company.</p>
+
+        <h2 id="mv3">What a junk collection covers</h2>
+        <p>A junk collection is for everything that isn’t going to the new home. Pickup Junk Dubai collects furniture that won’t fit, old appliances, mattresses, packing boxes, things you never unpacked and storeroom leftovers. We collect from inside your home, from any room and any floor using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link>.</p>
+
+        <h2 id="mv4">Side by side</h2>
+        <table>
+          <thead>
+            <tr><th scope="col">Task</th><th scope="col">Moving company</th><th scope="col">Junk collection</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Moving what you keep to the new home</td><td>Yes, its core job</td><td>No</td></tr>
+            <tr><td>Taking away unwanted furniture</td><td>Varies: ask</td><td>Yes</td></tr>
+            <tr><td>Old appliances and mattresses</td><td>Varies: ask</td><td>Yes</td></tr>
+            <tr><td>Boxes and leftovers after the move</td><td>Varies: ask</td><td>Yes</td></tr>
+            <tr><td>Where items end up</td><td>Your new home</td><td>Authorised disposal or recycling facilities</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="mv5">Using both on moving day</h2>
+        <ol>
+          <li><strong>Decide early</strong> what is coming, what you’ll sell or give away, and what simply needs to go. Our <Link href="/blog/moving-out-room-by-room-guide">room-by-room guide</Link> helps.</li>
+          <li><strong>Sell first:</strong> follow a <Link href="/blog/moving-out-sale-dubai-sell-donate-clear">moving-out sale timeline</Link> so only the true leftovers remain.</li>
+          <li><strong>Separate the two groups</strong> in different rooms, or label them clearly, so the movers don’t pack junk and nothing you’re keeping is collected.</li>
+          <li><strong>Agree the order:</strong> collecting the junk a day or two before the movers frees space; clearing the leftovers after the movers have gone also works. Tell us your moving date and we’ll arrange the collection with you.</li>
+          <li><strong>Book the service lift</strong> for both if your building requires it; see <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules</Link>.</li>
+          <li><strong>Leave the home empty</strong> for the final inspection; see <Link href="/blog/clearing-out-before-handing-back-keys">clearing out a flat before you hand back the keys</Link>.</li>
+        </ol>
+
+        <h2 id="mv6">Questions to ask your mover</h2>
+        <ul>
+          <li>Do you take away unwanted furniture, appliances or rubbish?</li>
+          <li>Which items do you take, and which don’t you take?</li>
+          <li>Is it included in the quote, or charged separately?</li>
+          <li>Where do the unwanted items go?</li>
+          <li>Will you remove packing materials and boxes after unpacking?</li>
+        </ul>
+
+        <h2 id="mv7">Common questions</h2>
+        <h3>Do movers take unwanted furniture?</h3>
+        <p>It depends on the company. Some offer it, some don’t, and some only take certain items. Ask before you book and make sure it’s written in the quote.</p>
+
+        <h3>Can I book junk removal on moving day?</h3>
+        <p>You can arrange a collection around your move. Tell us your moving date and what’s staying behind, and we’ll arrange the collection with you, before or after the movers.</p>
+
+        <h3>Should junk be collected before or after the movers?</h3>
+        <p>Either works. Collecting junk first frees space for packing and loading; collecting afterwards suits leftovers you only find once the home is empty.</p>
+
+        <p>Moving soon? <Link href="/contact">Schedule a pickup</Link> and tell us your moving date and what isn’t coming with you.</p>
+      </>
+    ),
+  },
+  {
     slug: 'clear-the-space-before-a-renovation',
     title: 'Before a renovation: clear the space first',
-    excerpt: 'Why an empty room makes the work easier, and what to move out.',
+    seoTitle: 'How to Clear a Room Before a Renovation',
+    excerpt: 'Why you should clear a room before a renovation, what to keep, store or remove, how to protect what stays, and when to book a clear-out in Dubai.',
     topic: 'home',
     image: '09',
-    date: null,
+    date: '2026-12-22',
+    toc: [
+      { id: 'cs1', label: 'Why clear first' },
+      { id: 'cs2', label: 'What to keep, store or remove' },
+      { id: 'cs3', label: 'Protecting what stays' },
+      { id: 'cs4', label: 'Booking a clear-out before the contractor arrives' },
+      { id: 'cs5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Clear the room before a renovation starts: move out furniture and belongings you’re keeping, sell or give away what you no longer want, and have the rest collected a few days before the contractor arrives. An empty room is quicker and safer to work in, and nothing you care about gets covered in dust or damaged.</p>
+        <p>This guide is for homeowners and tenants in Dubai getting a flat or villa ready for renovation work.</p>
+
+        <h2 id="cs1">Why clear first</h2>
+        <ul>
+          <li><strong>Space to work:</strong> trades need room for tools, materials and ladders, and furniture in the way slows every job.</li>
+          <li><strong>Dust gets everywhere:</strong> cutting tiles, sanding and drilling create fine dust that settles on everything left in the room.</li>
+          <li><strong>Less risk of damage:</strong> furniture and belongings can be scratched, stained or broken while work goes on around them.</li>
+          <li><strong>A clear scope:</strong> it’s easier to agree the work, and check it afterwards, in an empty room.</li>
+        </ul>
+
+        <h2 id="cs2">What to keep, store or remove</h2>
+        <p>A renovation is a good moment to decide what really comes back into the room. Sort everything into four groups:</p>
+        <ul>
+          <li><strong>Keep nearby:</strong> things you use daily, moved to another room you aren’t renovating.</li>
+          <li><strong>Store:</strong> furniture and belongings that will return but aren’t needed during the work.</li>
+          <li><strong>Sell or give away:</strong> items in good condition that won’t suit the new space; see <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link>.</li>
+          <li><strong>Remove:</strong> broken furniture, old mattresses, boxes of clutter and anything you’ve been meaning to get rid of.</li>
+        </ul>
+        <p>Remember the hidden places: built-in wardrobes, kitchen and bathroom cupboards, under the bed and the top of the storeroom. Contractors usually need these empty too.</p>
+
+        <h2 id="cs3">Protecting what stays</h2>
+        <ul>
+          <li>Cover anything that can’t be moved with dust sheets or plastic, and tape the edges.</li>
+          <li>Take down curtains, blinds, pictures and mirrors.</li>
+          <li>Seal doorways to other rooms with plastic sheeting to limit dust.</li>
+          <li>Move fragile and valuable items out of the work area completely.</li>
+          <li>Agree with your contractor which areas, routes and floors they will protect.</li>
+        </ul>
+
+        <h2 id="cs4">Booking a clear-out before the contractor arrives</h2>
+        <p>Book the collection for a few days before the work starts, once you’ve sorted what’s going. Pickup Junk Dubai collects old furniture, household clutter, appliances and storeroom leftovers from inside your home, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/household-junk">household junk removal</Link> and <Link href="/services/furniture-removal">old furniture removal</Link>.</p>
+        <p>The renovation itself will produce rubble, tiles and old fittings. Check whether your contractor removes them (see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link>), and read <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> for the options. We also collect renovation debris; see <Link href="/services/renovation-waste-removal">renovation waste removal</Link>.</p>
+
+        <h2 id="cs5">Common questions</h2>
+        <h3>Should I remove furniture before renovating?</h3>
+        <p>Yes, wherever you can. An empty room is quicker and safer to work in, and furniture left in place risks dust and damage. Cover anything that can’t be moved.</p>
+
+        <h3>What should I clear before a renovation?</h3>
+        <p>Furniture, belongings, curtains and pictures from the work area, plus the contents of built-in wardrobes and cupboards that are being replaced or worked on.</p>
+
+        <h3>Can the same collection take renovation debris later?</h3>
+        <p>We collect both: household junk before the work, and renovation debris such as rubble, tiles, plaster and old fittings afterwards. Arrange each when it’s ready to go.</p>
+
+        <p>Getting ready to renovate? <Link href="/contact">Schedule a pickup</Link> and tell us what needs to go before the work starts.</p>
+      </>
+    ),
   },
 ];
 

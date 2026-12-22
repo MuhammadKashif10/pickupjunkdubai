@@ -143,6 +143,7 @@ export const services: Service[] = [
     related: [
       { before: 'Fridges, washing machines and other large appliances: see ', href: '/services/appliance-removal', anchor: 'appliance removal', after: '.' },
       { before: 'Not sure what to keep? Our ', href: '/blog/moving-out-room-by-room-guide', anchor: 'room-by-room decluttering guide', after: ' works for any clear-out, not only a move.' },
+      { before: 'Renovating soon? Read ', href: '/blog/clear-the-space-before-a-renovation', anchor: 'how to clear a room before a renovation', after: '.' },
     ],
   },
   {
@@ -191,6 +192,7 @@ export const services: Service[] = [
       { before: 'Planning what to keep? Read our ', href: '/blog/moving-out-room-by-room-guide', anchor: 'room-by-room guide to what to keep', after: '.' },
       { before: 'Ending a tenancy? See ', href: '/blog/clearing-out-before-handing-back-keys', anchor: 'clearing out a flat before you hand back the keys', after: '.' },
       { before: 'Selling furniture before you leave? Follow our ', href: '/blog/moving-out-sale-dubai-sell-donate-clear', anchor: 'moving-out sale timeline', after: '.' },
+      { before: 'Booked movers already? See ', href: '/blog/movers-or-junk-removal-who-takes-leftovers-dubai', anchor: 'who takes the leftovers: movers or junk removal', after: '.' },
     ],
   },
   {
