@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-22 — Day 14A & 14B articles: D2 clear the space before a renovation, B12 movers or junk removal (E8, C7 blocked)  (this commit, pushed: yes, owner go-ahead in chat)
+### 2026-12-22 — Day 14A & 14B articles: D2 clear the space before a renovation, B12 movers or junk removal (E8, C7 blocked)  (`9fc284f`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 12A/12B (published 21 Dec 2026 in `b626b06`), the next briefs are 13A · E8, 13B · C7, 14A · D2, 14B · B12. **E8** stays skipped (debris cluster, recorded 7 Dec 2026). **C7 skipped:** its brief says "Owner to confirm our exclusions list before publishing"; still unanswered. Published **D2** and **B12**.
 - **Published:** `/blog/clear-the-space-before-a-renovation` (D2; body added to the existing slug, as the brief says) and `/blog/movers-or-junk-removal-who-takes-leftovers-dubai` (B12), with `date: 2026-12-22`.
@@ -26,6 +26,7 @@
 - **Links:** In: D8 and household-junk `related` → D2; A6 and moving-clear-outs `related` → B12; home "Helpful guides" and /blog automatically. Out: D2 → furniture guide, household-junk, furniture-removal, D8, D1, renovation page, /contact; B12 → moving-clear-outs, room-by-room guide, A6, A12, handover guide, /contact. D9 link waits (not live).
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (71 pages); local server: both 200, one H1, canonical, no robots restriction, JSON-LD parses; 45 internal links / 0 broken; sitemap 42 URLs incl. both; `/llms.txt` lists both; banned-terms scan clean; Playwright 390 and 1366 px: 0 overflow, 0 console errors (B12 three-column table included). Claude SEO plugin not installed in this cloud session (not run).
 - **Images:** D2 keeps its planned `09`, B12 reuses `14`.
+- **Live check (22 Dec 2026, a few minutes after push of `9fc284f`):** both URLs 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap 42 URLs.
 
 ### 2026-12-21 — Day 12A & 12B articles: D6 apartment renovation rules, A6 moving-out sale  (`b626b06`, pushed: yes, owner go-ahead in chat)
 
