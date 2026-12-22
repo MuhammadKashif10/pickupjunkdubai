@@ -15,14 +15,15 @@
 
 ---
 
-### 2026-12-22 — Blog listing newest first; home "Latest articles" moved before the closing CTA  (this commit)
+### 2026-12-22 — Blog listing newest first; home "Latest articles" moved before the closing CTA  (`ded2b98`, pushed: yes, owner go-ahead in chat)
 
 - **Owner request (22 Dec 2026):** blog cards showed oldest first; daily articles should appear first. Home page should show a blog section like the blog page, with only the three most recent, before the footer.
 - **Code:** `latestPosts` in `lib/posts.tsx` (published posts sorted by `date` descending; same-day posts newest-added first; undated posts last). `/blog` now uses it, so the newest article is the featured card. New shared `components/PostCard.tsx` (card with topic and date) used by `/blog` and the home page; `lib/blog-cards.ts` holds `toCard`. Home: the "Helpful guides" section (no dates, in file order) is replaced by **"Latest articles"** (3 newest, dated, same card as /blog, "All articles" link), placed after the FAQs and directly before the closing CTA band and footer.
 - **Unchanged:** URLs, titles, metadata, schema, sitemap and `llms.txt` (still in file order; order doesn't matter there). Article pages' "related" cards still use `publishedPosts` order.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (71 pages); Playwright at 390 and 1366 px: /blog featured = newest (22 Dec 2026), cards newest first; home shows 3 newest dated cards as the last section before the CTA; 0 horizontal overflow, 0 console errors.
+- **Live check (22 Dec 2026, a few minutes after push):** pickupjunkdubai.com home shows "Latest articles" as the last section before the CTA with the 3 newest (22, 22, 21 Dec 2026); /blog features the newest article and lists the rest newest first.
 
-### 2026-12-22 — Owner answers: hazardous items collected (C6, C7 unblocked)  (this commit, pushed: session branch only; goes to `main` with the next article push)
+### 2026-12-22 — Owner answers: hazardous items collected (C6, C7 unblocked)  (`ca731df`, pushed: yes, with `ded2b98`)
 
 - **Owner (chat, 22 Dec 2026):** "We collect everything with following the precautions." Follow-up answers: we collect **paint and chemicals, loose batteries and asbestos**; precautions = **we handle them separately** (transported separately, taken to authorised facilities for that type of waste). **Gas cylinders not confirmed** (articles say "ask us first").
 - **Code:** `confirmed.hazardousItems` added to `lib/content.ts` (not yet used on any page; no visible change).
