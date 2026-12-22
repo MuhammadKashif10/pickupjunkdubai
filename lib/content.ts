@@ -48,7 +48,8 @@ export type Service = {
  * these exact statements, so nothing goes beyond what was confirmed.
  * Not confirmed yet (keep hidden): pricing, timing, whether the customer must be present.
  * Renovation debris and green waste: confirmed by the owner on 4 Dec 2026 (chat answers).
- * Not confirmed: soil, tree trimming, bags for debris, hazardous materials, permits or licences.
+ * Hazardous items (paint and chemicals, loose batteries, asbestos), handled separately: confirmed by the owner on 22 Dec 2026 (chat answers).
+ * Not confirmed: soil, tree trimming, bags for debris, gas cylinders, permits or licences (C&D or hazardous waste transport).
  */
 export const confirmed = {
   insideCollection:
@@ -61,6 +62,8 @@ export const confirmed = {
   renovationDebris:
     'Yes. We collect renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms.',
   greenWaste: 'Yes. We collect garden green waste, including cuttings, branches, palm fronds and grass.',
+  hazardousItems:
+    'Yes. We collect paint and chemicals, loose batteries and asbestos. We handle them separately from general junk, transport them separately and take them to authorised facilities for that type of waste.',
 };
 
 const serviceFaq = (thing: string): Faq[] => [

@@ -15,6 +15,13 @@
 
 ---
 
+### 2026-12-22 — Owner answers: hazardous items collected (C6, C7 unblocked)  (this commit, pushed: session branch only; goes to `main` with the next article push)
+
+- **Owner (chat, 22 Dec 2026):** "We collect everything with following the precautions." Follow-up answers: we collect **paint and chemicals, loose batteries and asbestos**; precautions = **we handle them separately** (transported separately, taken to authorised facilities for that type of waste). **Gas cylinders not confirmed** (articles say "ask us first").
+- **Code:** `confirmed.hazardousItems` added to `lib/content.ts` (not yet used on any page; no visible change).
+- **Records:** SEO-PROJECT-CONTEXT facts table and "To confirm" list updated (excluded items partly answered; new open row: DM authorisation for hazardous/asbestos transport). C6 and C7 moved from skipped to ready in the calendar, registry and mapping.
+- **Guardrail for C6/C7:** state the confirmed collection fact only; no permit, licence or "certified" claims; suspected asbestos must be removed by an approved specialist before collection.
+
 ### 2026-12-22 — Day 14A & 14B articles: D2 clear the space before a renovation, B12 movers or junk removal (E8, C7 blocked)  (`9fc284f`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 12A/12B (published 21 Dec 2026 in `b626b06`), the next briefs are 13A · E8, 13B · C7, 14A · D2, 14B · B12. **E8** stays skipped (debris cluster, recorded 7 Dec 2026). **C7 skipped:** its brief says "Owner to confirm our exclusions list before publishing"; still unanswered. Published **D2** and **B12**.

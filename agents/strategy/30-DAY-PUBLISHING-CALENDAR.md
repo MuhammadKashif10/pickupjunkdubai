@@ -468,7 +468,7 @@
 
 #### 8B · C6 — Where to Dispose of Batteries in Dubai
 
-- **Status:** Skipped 15 Dec 2026 (blocked: owner has not confirmed that we don't collect loose batteries — see the brief's blocker and the "Excluded items" row in SEO-PROJECT-CONTEXT) · **Cluster:** Waste Removal
+- **Status:** Ready (unblocked 22 Dec 2026: owner confirmed we **do** collect loose batteries, handled separately — `confirmed.hazardousItems`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/where-to-dispose-batteries-dubai`
 - **Primary keyword:** where to dispose batteries in dubai [SERP]
 - **Secondary keywords:** how to dispose batteries in dubai [SERP] · where to recycle batteries in dubai [SERP]
@@ -490,7 +490,7 @@
 - **GEO:** DM battery guideline cited
 - **Research sources:** AC, DMBATT
 - **Why publish:** Observed question; AEO opportunity
-- **Blockers / checks:** Owner to confirm we do not collect loose batteries
+- **Blockers / checks:** ~~Owner to confirm we do not collect loose batteries~~ Answered 22 Dec 2026: we collect loose batteries (handled separately). No permit/licence claim (hazardous-transport authorisation still unconfirmed)
 
 ### Day 9
 
@@ -737,7 +737,7 @@
 
 #### 13B · C7 — Hazardous Household Waste in Dubai: What Not to Put Out
 
-- **Status:** Skipped 22 Dec 2026 (blocked: owner has not confirmed our exclusions list — brief blocker; "Excluded items" row in SEO-PROJECT-CONTEXT) · **Cluster:** Waste Removal
+- **Status:** Ready (unblocked 22 Dec 2026: owner confirmed paint/chemicals, loose batteries and asbestos are collected, handled separately; gas cylinders = "ask us first") · **Cluster:** Waste Removal
 - **URL slug:** `/blog/hazardous-household-waste-dubai`
 - **Primary keyword:** hazardous household waste dubai [S]
 - **Secondary keywords:** how to dispose paint dubai [S] · gas cylinder disposal dubai [S]
@@ -758,7 +758,7 @@
 - **GEO:** DM hazardous waste guideline cited
 - **Research sources:** DMHAZ
 - **Why publish:** Sets honest expectations and earns trust
-- **Blockers / checks:** Owner to confirm our exclusions list before publishing
+- **Blockers / checks:** Answered 22 Dec 2026 (see `confirmed.hazardousItems`). The "items junk collectors usually cannot take" section must reflect that we collect these items; gas cylinders = ask first; suspected asbestos removed by an approved specialist; no permit/licence claims
 
 ### Day 14
 

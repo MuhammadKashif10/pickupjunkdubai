@@ -1,7 +1,7 @@
 # SEO Project Context — Pickup Junk Dubai
 
 > Project memory. Update whenever a business fact is confirmed or the architecture changes.
-> Last reviewed: 5 Dec 2026 (documentation audit).
+> Last reviewed: 22 Dec 2026 (owner answers on hazardous items).
 
 ## 1. Confirmed business information [AC]
 
@@ -17,6 +17,7 @@
 | Electronics | Collected from homes and offices (TVs, computers, monitors, printers) | Owner, 29 Nov 2026 | `confirmed.electronics` |
 | Renovation debris | Collected: all renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, old kitchens and bathrooms | Owner, 4 Dec 2026 (chat answer) | `confirmed.renovationDebris` (added 5 Dec 2026) |
 | Green waste | Collected: garden green waste (cuttings, branches, palm fronds, grass) | Owner, 4 Dec 2026 (chat answer) | `confirmed.greenWaste` (added 5 Dec 2026) |
+| Hazardous items | Collected: paint and chemicals, loose batteries, asbestos — handled separately from general junk, transported separately and taken to authorised facilities for that type of waste. Gas cylinders **not** confirmed ("ask us first"). Owner's general statement: "We collect everything with following the precautions" | Owner, 22 Dec 2026 (chat answers) | `confirmed.hazardousItems` (added 22 Dec 2026) |
 | Pricing | **Don't mention pricing yet** (owner decision) | Owner, 29 Nov 2026 | — |
 | Contact form recipient | Set via the `CONTACT_TO_EMAIL` environment variable (owner's inbox; not published) | Owner, 4 Dec 2026 | Hostinger env vars |
 
@@ -74,8 +75,9 @@ Old furniture removal · Appliance removal · Household junk removal · Office c
 | Green waste details: soil, tree trimming offered? | Garden-waste service page (2 FAQs hidden until answered) | Green waste itself confirmed 4 Dec 2026 |
 | Real photo of garden green waste | Garden-waste page image (placeholder `02` used) | Not provided |
 | DM registration/permit for construction & demolition waste transport (own or partner), disposal receipts | Debris service page, E-cluster articles | **Unanswered — blocks commercial debris claims** |
-| Excluded items (hazardous, asbestos, chemicals, paint, gas cylinders, loose batteries, tyres) | C7, A8, C6 articles; service pages | Unanswered |
-| Collected or not: AC units, water heaters, gym equipment, glass, artificial grass, hardscape (paving), flooring, infested furniture | 14 planned articles | Unanswered |
+| Excluded items (hazardous, asbestos, chemicals, paint, gas cylinders, loose batteries, tyres) | C7, A8, C6 articles; service pages | **Partly answered 22 Dec 2026:** paint/chemicals, loose batteries and asbestos are collected (handled separately). Still open: gas cylinders, tyres |
+| DM permit/authorisation for hazardous waste and asbestos transport (own or partner) | C6, C7 articles; any hazardous or asbestos claim | **Unanswered.** Dubai Law No. 18 of 2024 regulates who may carry hazardous waste. Until confirmed, articles state only the confirmed collection fact and tell readers suspected asbestos must be removed by an approved specialist; no licence/permit claims |
+| Collected or not: AC units, water heaters, gym equipment, glass, artificial grass, hardscape (paving), flooring, infested furniture | 14 planned articles | Owner said "we collect everything" (22 Dec 2026), but gas cylinders were not ticked, so confirm item by item before a specific claim |
 | Bags supplied for debris? Dismantling offered (e.g. built-in wardrobes)? | D9, D11, renovation page | Unanswered |
 | Approval of the 30-day content plan | Article production | Pending (plan created 4 Dec 2026) |
 | Article publish dates | `date` on 3 posts | Not set |
