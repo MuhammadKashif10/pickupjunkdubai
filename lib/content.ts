@@ -127,6 +127,7 @@ export const services: Service[] = [
     related: [
       { before: 'Small kitchen appliances and everyday clutter: see ', href: '/services/household-junk', anchor: 'household junk removal', after: '.' },
       { before: 'Clearing old TVs, computers or phones? Read ', href: '/blog/how-to-dispose-of-electronic-waste-dubai', anchor: 'how to dispose of electronic waste in Dubai', after: '.' },
+      { before: 'Getting rid of loose or used batteries? Read ', href: '/blog/where-to-dispose-batteries-dubai', anchor: 'where to dispose of batteries in Dubai', after: '.' },
     ],
   },
   {
@@ -170,6 +171,7 @@ export const services: Service[] = [
     related: [
       { before: 'Getting rid of computers and printers? Read our guide to ', href: '/blog/how-to-dispose-of-electronic-waste-dubai', anchor: 'disposing of electronic waste in Dubai', after: '.' },
       { before: 'Keeping the office running during the clear-out? See our ', href: '/blog/office-clear-out-without-stopping-work', anchor: 'office clearance checklist', after: '.' },
+      { before: 'Deciding between a regular bin contract and a one-off clear-out? Read ', href: '/blog/waste-collection-company-or-junk-removal-dubai', anchor: 'waste collection company or junk removal service', after: '.' },
     ],
   },
   {

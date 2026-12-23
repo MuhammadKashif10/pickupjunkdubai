@@ -468,7 +468,7 @@
 
 #### 8B · C6 — Where to Dispose of Batteries in Dubai
 
-- **Status:** Ready (unblocked 22 Dec 2026: owner confirmed we **do** collect loose batteries, handled separately — `confirmed.hazardousItems`) · **Cluster:** Waste Removal
+- **Status:** Written 23 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/where-to-dispose-batteries-dubai`
 - **Primary keyword:** where to dispose batteries in dubai [SERP]
 - **Secondary keywords:** how to dispose batteries in dubai [SERP] · where to recycle batteries in dubai [SERP]
@@ -737,7 +737,7 @@
 
 #### 13B · C7 — Hazardous Household Waste in Dubai: What Not to Put Out
 
-- **Status:** Ready (unblocked 22 Dec 2026: owner confirmed paint/chemicals, loose batteries and asbestos are collected, handled separately; gas cylinders = "ask us first") · **Cluster:** Waste Removal
+- **Status:** Written 23 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/hazardous-household-waste-dubai`
 - **Primary keyword:** hazardous household waste dubai [S]
 - **Secondary keywords:** how to dispose paint dubai [S] · gas cylinder disposal dubai [S]
@@ -842,7 +842,7 @@
 
 #### 15B · A3 — Furniture With Bed Bugs: What to Do Before You Throw It Out
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Skipped 23 Dec 2026 (blocked: infested furniture collection needs item-by-item owner confirmation; official DM public-health guidance source still to find) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/furniture-with-bed-bugs-what-to-do-dubai`
 - **Primary keyword:** disposing of furniture with bed bugs [S]
 - **Secondary keywords:** how to get rid of bed bugs in dubai [SERP] (context only) · bed bug mattress disposal [S]
@@ -870,7 +870,7 @@
 
 #### 16A · C10 — Waste Collection Company or Junk Removal Service: Which Do You Need?
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Written 23 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/waste-collection-company-or-junk-removal-dubai`
 - **Primary keyword:** waste removal companies in dubai [SERP]
 - **Secondary keywords:** waste collection companies in dubai [SERP] · waste removal dubai [SERP]

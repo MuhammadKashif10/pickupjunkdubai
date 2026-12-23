@@ -88,5 +88,23 @@
     "width": 1200,
     "height": 896,
     "alt": "Old plastic chairs, plant pots and a parasol on an apartment balcony"
+  },
+  "16": {
+    "src": "/images/16-blog-battery-disposal.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Used household batteries, a nine-volt cell and a power bank sorted in a glass jar and cardboard tray"
+  },
+  "17": {
+    "src": "/images/17-blog-hazardous-household-waste.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Sealed metal paint tins, a plastic container, an amber bottle and old fluorescent bulbs waiting in a utility corner"
+  },
+  "18": {
+    "src": "/images/18-blog-waste-collection-vs-junk-removal.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Stacked brown cardboard boxes and an old wooden armchair waiting in a bright apartment hallway"
   }
 }

@@ -461,7 +461,7 @@ export const posts: Post[] = [
           <li><strong>Large appliances:</strong> fridges, washing machines and cookers are electrical equipment too.</li>
           <li><strong>Accessories:</strong> cables, chargers, adapters and remote controls.</li>
         </ul>
-        <p>E-waste is kept separate from ordinary rubbish for a reason. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Recycling of Waste Electrical and Electronic Equipment</a> (version 1.0, 22 August 2024) require recyclers to handle hazardous substances found in e-waste, such as lead and mercury, safely, and to store batteries with their fire risk in mind. Loose batteries are best taken out of devices and kept apart.</p>
+        <p>E-waste is kept separate from ordinary rubbish for a reason. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Recycling of Waste Electrical and Electronic Equipment</a> (version 1.0, 22 August 2024) require recyclers to handle hazardous substances found in e-waste, such as lead and mercury, safely, and to store batteries with their fire risk in mind. Loose batteries are best taken out of devices and kept apart; see <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link>.</p>
 
         <h2 id="e3">Drop-off, reuse and recycling options</h2>
         <h3>Reuse: sell, give away or donate</h3>
@@ -567,6 +567,7 @@ export const posts: Post[] = [
           <li><strong>Old electronics:</strong> see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
           <li><strong>A lot to clear, items to carry from inside, or mixed junk:</strong> a paid private collection is usually the practical choice. Our <Link href="/services">junk removal services</Link> list what we collect.</li>
         </ul>
+        <p>Need ongoing commercial bin collections rather than a one-off clear-out? See <Link href="/blog/waste-collection-company-or-junk-removal-dubai">whether you need a waste collection company or a junk removal service</Link>.</p>
 
         <h2 id="c5">What to send when you ask for a quote</h2>
         <p>The more a company knows, the more accurate its answer. When you get in touch, send:</p>
@@ -876,7 +877,7 @@ export const posts: Post[] = [
         <p>Everything we collect goes to authorised waste disposal or recycling facilities. For what that means in Dubai, from recycling to the Warsan waste-to-energy centre, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected</Link>.</p>
 
         <h2 id="s5">Items to ask about first</h2>
-        <p>We collect all kinds of junk, from furniture and appliances to renovation debris and garden green waste. If you’re not sure about a particular item, ask us before the day. Keep anything potentially hazardous, such as paint, chemicals, gas cylinders or loose batteries, separate and mention it when you get in touch.</p>
+        <p>We collect all kinds of junk, from furniture and appliances to renovation debris and garden green waste. If you’re not sure about a particular item, ask us before the day. Keep anything potentially hazardous, such as paint, chemicals, gas cylinders or loose batteries, separate and mention it when you get in touch; see our guide to <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</p>
 
         <h2 id="s6">Common questions</h2>
         <h3>How does junk collection work?</h3>
@@ -1571,6 +1572,237 @@ export const posts: Post[] = [
         <p>We collect both: household junk before the work, and renovation debris such as rubble, tiles, plaster and old fittings afterwards. Arrange each when it’s ready to go.</p>
 
         <p>Getting ready to renovate? <Link href="/contact">Schedule a pickup</Link> and tell us what needs to go before the work starts.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'where-to-dispose-batteries-dubai',
+    title: 'Where to dispose of batteries in Dubai',
+    seoTitle: 'Where to Dispose of Batteries in Dubai',
+    excerpt: 'Where to dispose of batteries in Dubai, why they stay out of household bins, how to store and tape them safely, and how to arrange a separate collection.',
+    topic: 'home',
+    image: '16',
+    date: '2026-12-23',
+    toc: [
+      { id: 'bt1', label: 'Short answer' },
+      { id: 'bt2', label: 'Why batteries stay out of the bin' },
+      { id: 'bt3', label: 'Drop-off and recycling options' },
+      { id: 'bt4', label: 'Large, lithium and damaged batteries' },
+      { id: 'bt5', label: 'Loose batteries and devices: collection' },
+      { id: 'bt6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of batteries in Dubai, keep them out of household bins and chutes: tape the terminals on lithium, button-cell and 9-volt batteries, store them in a cool, dry, non-conductive container, and use an approved battery drop-off point or book a separate collection that takes them to an authorised facility. Businesses with larger volumes use Dubai Municipality’s online Waste Disposal Service to route battery waste to an accredited recycler.</p>
+        <p>This guide is for Dubai households and offices wondering where to dispose of used batteries safely without risking a fire or environmental contamination.</p>
+
+        <h2 id="bt1">Short answer</h2>
+        <ul>
+          <li><strong>Never use the general bin or waste chute:</strong> batteries can short-circuit and start fires, and they contain hazardous substances.</li>
+          <li><strong>Small household batteries:</strong> check with Dubai Municipality on 800900 for current municipal drop-off points, or ask electronics stores and supermarkets whether they run an active battery collection bin.</li>
+          <li><strong>Businesses and workshops:</strong> apply through Dubai Municipality’s online Waste Disposal Service at <a href="https://hub.dm.gov.ae/link/service" rel="noopener noreferrer" target="_blank">hub.dm.gov.ae</a> to send battery waste to a DM-accredited recycler.</li>
+          <li><strong>Separate collection from home or office:</strong> Pickup Junk Dubai collects loose batteries as well as devices containing batteries, handled and transported separately from general junk.</li>
+          <li><strong>Before handover:</strong> tape exposed terminals with non-conductive tape and keep batteries dry, cool and out of direct sunlight.</li>
+        </ul>
+
+        <h2 id="bt2">Why batteries stay out of the bin</h2>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/5-Battery-Recyling.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Battery Recycling</a> (version 1.0, 22 August 2024) group batteries into primary (non-rechargeable) and secondary (rechargeable) types and require them to be separated from general waste. Batteries can contain hazardous materials such as lead, lithium, cadmium and mercury, which risk contaminating soil and water if they end up in general rubbish.</p>
+        <p>The immediate risk at home or inside a bin truck is fire. The same 2024 guideline warns that mishandling, heat or physical damage can trigger internal or external short circuits in batteries — especially lithium-ion, lithium metal, Ni-Cd and lead-acid types — leading to fire or explosion. Even a flat battery can hold enough residual charge to spark if its terminals touch metal or another cell.</p>
+
+        <h2 id="bt3">Drop-off and recycling options</h2>
+        <h3>Municipal and retail drop-off points</h3>
+        <p>Drop-off locations change over time, so verify before you make a trip:</p>
+        <ul>
+          <li><strong>Dubai Municipality:</strong> call 800900 to check current municipal recycling drop-off points that accept household batteries in your area.</li>
+          <li><strong>Retailers and service centres:</strong> when buying replacement batteries, power tools, laptops or car batteries, ask the store or garage whether it takes back used batteries for recycling.</li>
+          <li><strong>Building management:</strong> some residential towers and office buildings keep a dedicated battery bin in the waste room; ask your management before leaving anything there.</li>
+        </ul>
+
+        <h3>Businesses and large volumes</h3>
+        <p>Under Dubai Municipality’s 2024 battery recycling guideline, commercial waste generators apply online through the Waste Disposal Service (WDS) at <a href="https://hub.dm.gov.ae/link/service" rel="noopener noreferrer" target="_blank">hub.dm.gov.ae</a> for a disposal permit to send battery waste to a DM-accredited recycler or a facility operated by Dubai Municipality. Dubai Municipality publishes its current lists of approved recyclers and approved hazardous waste transporters on its <a href="https://www.dm.gov.ae/municipality-business/waste-department-2/" rel="noopener noreferrer" target="_blank">Waste Department page</a> (last modified 22 December 2026). Check the latest bulletin and requirements before arranging a commercial disposal.</p>
+        <p>Dumping waste in undesignated places is also prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>.</p>
+
+        <h2 id="bt4">Large, lithium and damaged batteries</h2>
+        <p>Larger rechargeable packs — power banks, laptop batteries, tool packs, e-scooter cells and lead-acid batteries — need extra care while you wait to dispose of them. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/22-Technical-Guidelines-on-Hazardous-Waste-Collection-Transport.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Hazardous Waste Collection &amp; Transport</a> (version 1.0, 22 August 2024) set out the key precautions for lithium and damaged batteries:</p>
+        <ul>
+          <li><strong>Tape the terminals:</strong> place a strip of clear adhesive or electrical tape over the metal contacts of 9-volt, button-cell, lithium and rechargeable batteries so they cannot touch each other or metal objects.</li>
+          <li><strong>Use a dry, non-conductive container:</strong> store used cells in a sturdy cardboard box, glass jar or plastic tub — not a metal tin.</li>
+          <li><strong>Keep them cool and dry:</strong> store away from direct sunlight, balconies in summer heat, radiators, water and anything flammable.</li>
+          <li><strong>Watch for damage:</strong> the 2024 guideline flags dents, punctures, cracks, leaking fluid, water damage, corroded or broken terminals and loose wiring as signs of a damaged battery. Keep any swollen, cracked or leaking battery separate in its own non-conductive container, never crush or puncture it, and tell whoever collects it.</li>
+        </ul>
+
+        <h2 id="bt5">Loose batteries and devices: collection</h2>
+        <p>If you have loose batteries alongside old electronics or a larger home clear-out, you do not need to mix them into general waste. Pickup Junk Dubai collects loose batteries — we handle them separately from general junk, transport them separately and take them to authorised facilities for that type of waste. Mention loose or damaged batteries when you get in touch so we prepare separate handling.</p>
+        <p>We also collect electronics and appliances from homes and offices — including TVs, computers, monitors, printers and household appliances — from any room and any floor using the building’s service lift. Wipe personal data before handover; see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link> and <Link href="/services/appliance-removal">appliance removal</Link>. Clearing paint or household chemicals at the same time? Read <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</p>
+
+        <h2 id="bt6">Common questions</h2>
+        <h3>Where can I dispose of batteries in Dubai?</h3>
+        <p>Use an approved battery drop-off point (check current municipal locations with Dubai Municipality on 800900 or ask electronics retailers about take-back), arrange a separate collection for loose batteries, or — for businesses — apply through Dubai Municipality’s Waste Disposal Service to use a DM-accredited recycler.</p>
+
+        <h3>Can batteries go in the household bin?</h3>
+        <p>No. Batteries can short-circuit and cause fires in bins and trucks, and contain hazardous substances such as lead, lithium, cadmium and mercury. Keep both single-use and rechargeable batteries out of general household bins and chutes.</p>
+
+        <h3>Should I tape battery terminals before disposal?</h3>
+        <p>Yes, particularly on 9-volt, button-cell, lithium-ion and larger rechargeable batteries. Covering the terminals with non-conductive tape and keeping cells in a dry plastic, glass or cardboard container helps prevent accidental short circuits.</p>
+
+        <p>Need loose batteries or old electronics collected? <Link href="/contact">Contact us</Link> and tell us what you have so we can arrange separate handling.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'hazardous-household-waste-dubai',
+    title: 'Hazardous household waste in Dubai: what not to put out',
+    seoTitle: 'Hazardous Household Waste in Dubai',
+    excerpt: 'What counts as hazardous household waste in Dubai, how to store paint, chemicals, batteries and gas cylinders safely, and how separate collection works.',
+    topic: 'home',
+    image: '17',
+    date: '2026-12-23',
+    toc: [
+      { id: 'hz1', label: 'What counts as hazardous household waste' },
+      { id: 'hz2', label: 'What needs separate handling (and what to ask about)' },
+      { id: 'hz3', label: 'Where hazardous waste goes in Dubai' },
+      { id: 'hz4', label: 'Storing hazardous items safely meanwhile' },
+      { id: 'hz5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Hazardous household waste in Dubai — such as leftover paint, solvents, cleaning chemicals, pesticides, fluorescent bulbs, loose batteries, gas cylinders and asbestos — must never go into general bins, waste chutes or drains. Keep each item sealed in its original container, never mix chemicals together, and arrange separate hazardous-waste handling or return refillable cylinders to the supplier.</p>
+        <p>This guide is for Dubai residents clearing a flat, storeroom, balcony or villa garage who want to know what stays out of ordinary rubbish and how to deal with it safely.</p>
+
+        <h2 id="hz1">What counts as hazardous household waste</h2>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/22-Technical-Guidelines-on-Hazardous-Waste-Collection-Transport.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Hazardous Waste Collection &amp; Transport</a> (version 1.0, 22 August 2024) define hazardous waste as any waste with properties that are toxic, infectious, corrosive, flammable, oxidising, radioactive, reactive or explosive, where improper handling can harm people, property or the environment.</p>
+        <p>Common household examples listed across that 2024 guideline and Dubai Municipality’s <a href="https://www.dm.gov.ae/rasid/hazardous-waste-management/" rel="noopener noreferrer" target="_blank">Hazardous Waste Management</a> page (last modified 22 December 2026) include:</p>
+        <ul>
+          <li><strong>Paints, varnishes and adhesives:</strong> oil-based and leftover wall paints, wood stains, thinners, white spirit and strong glues.</li>
+          <li><strong>Household chemicals:</strong> drain cleaners, strong acids and alkalis, bleach concentrates, pool chemicals and pesticides or insecticides.</li>
+          <li><strong>Batteries:</strong> loose household cells, power banks, rechargeable tool packs and lead-acid vehicle batteries; see <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link>.</li>
+          <li><strong>Mercury-containing lighting:</strong> fluorescent tubes, compact fluorescent bulbs (CFLs) and older mercury thermometers.</li>
+          <li><strong>Vehicle fluids:</strong> used engine oil, brake fluid, coolant and old oil filters.</li>
+          <li><strong>Expired medicines:</strong> unwanted prescription drugs and sharps.</li>
+          <li><strong>Electronics:</strong> old TVs, monitors and circuit-board devices; see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
+          <li><strong>Pressurised cylinders and aerosols:</strong> LPG cooking gas cylinders, camping canisters, helium tanks and fire extinguishers.</li>
+          <li><strong>Asbestos-containing materials:</strong> older cement sheets, pipe lagging or insulation in legacy buildings.</li>
+        </ul>
+
+        <h2 id="hz2">What needs separate handling (and what to ask about)</h2>
+        <p>Standard bin rooms and mixed junk loads are not set up for hazardous materials. Mixing paint tins, leaking chemicals or loose batteries with general furniture and boxes creates fire, spill and fume risks during lifting and transport.</p>
+        <ul>
+          <li><strong>Paint and chemicals, loose batteries and asbestos:</strong> Pickup Junk Dubai collects these items. We handle them separately from general junk, transport them separately and take them to authorised facilities for that type of waste. Tell us what you have before collection day so it is kept completely apart from general items.</li>
+          <li><strong>Suspected asbestos:</strong> never cut, drill, sand, break or bag suspected asbestos yourself. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2025/01/DM-HSD-GU50-SHA2_-Technical-Guidelines-for-Safe-Handling-of-Asbestos_V5-26-04-2024.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines for Safe Handling of Asbestos</a> (version 4.0, 30 April 2024) note that inhaling airborne asbestos fibres causes serious lung disease and that stripping and sealing require specialist controls and protective equipment. Have suspected asbestos removed and sealed by an approved specialist before arranging collection.</li>
+          <li><strong>Gas cylinders:</strong> gas cylinders are not confirmed as part of our standard collection — <strong>ask us first</strong> before booking. For refillable LPG cooking cylinders, contact your gas supplier about returning the cylinder.</li>
+          <li><strong>Expired medicines and sharps:</strong> ask your pharmacy or clinic about safe medicine take-back rather than putting them in household waste.</li>
+        </ul>
+
+        <h2 id="hz3">Where hazardous waste goes in Dubai</h2>
+        <p>Dubai classifies waste into five main categories — general, green/horticultural, construction and demolition, liquid, and hazardous waste — according to Dubai Municipality’s Hazardous Waste Management page (22 December 2026). That page explains that hazardous waste must not go into regular landfills because it can contaminate surface and groundwater; instead, it requires dedicated treatment, stabilisation or specialised recycling.</p>
+        <p>Under Dubai Municipality’s 2024 hazardous waste collection and transport guidelines, transfers are tracked under the Duty of Care programme, and regulated hazardous waste loads are transported by permitted hazardous waste transporters using tracked vehicles (RASID) to approved facilities such as the Jebel Ali Hazardous Waste Treatment Facility (JA-HWTF). Businesses generating hazardous waste must obtain an online disposal permit through Dubai Municipality and check the current List of Approved Hazardous Waste Transporters on Dubai Municipality’s <a href="https://www.dm.gov.ae/municipality-business/waste-department-2/" rel="noopener noreferrer" target="_blank">Waste Department page</a> (last modified 22 December 2026).</p>
+        <p>Dumping any waste in public areas or undesignated places is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>. For the wider picture of where everyday collected waste ends up, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>.</p>
+
+        <h2 id="hz4">Storing hazardous items safely meanwhile</h2>
+        <ul>
+          <li><strong>Keep original containers and labels:</strong> never decant chemicals or thinners into unlabelled drinks bottles.</li>
+          <li><strong>Never mix leftovers:</strong> Dubai Municipality’s 2024 guideline warns that mixing incompatible substances can trigger chemical reactions, heat, fire or toxic gases.</li>
+          <li><strong>Never pour down sinks or drains:</strong> the same guideline prohibits flushing even small amounts of hazardous material into drainage systems or sewers.</li>
+          <li><strong>Seal and contain leaks:</strong> check that paint lids and caps are tight, and stand rusted or sticky tins inside a sturdy plastic tray or lined tub.</li>
+          <li><strong>Store cool, upright and out of reach:</strong> keep away from direct sunlight, hot balconies, flames, water heaters, children and pets.</li>
+          <li><strong>Wrap fragile bulbs:</strong> place fluorescent tubes and CFL bulbs in a rigid cardboard box so they do not break.</li>
+        </ul>
+
+        <h2 id="hz5">Common questions</h2>
+        <h3>How do I dispose of old paint in Dubai?</h3>
+        <p>Keep leftover paint sealed in its original tin and never pour it down a sink or drain or put liquid paint in the general bin. Keep it separate from general clutter and arrange separate collection to an authorised facility, or check with Dubai Municipality on 800900 for current disposal guidance.</p>
+
+        <h3>What items can’t go in a standard household bin or mixed junk load?</h3>
+        <p>Paint, solvents, pesticides, strong cleaning chemicals, fluorescent bulbs, loose batteries, vehicle oils, expired medicines, gas cylinders and asbestos must stay out of household bins and mixed loads. Pickup Junk Dubai collects paint and chemicals, loose batteries and asbestos separately from general junk; for gas cylinders, ask us first.</p>
+
+        <h3>What should I do if I find suspected asbestos during a clear-out?</h3>
+        <p>Stop and leave it undisturbed — do not break, sand, drill or sweep it. Have it assessed, removed and sealed by an approved specialist first, as airborne asbestos fibres pose serious health risks.</p>
+
+        <p>Clearing paint, chemicals, loose batteries or general household items in Dubai? Read about our <Link href="/">junk removal and collection in Dubai</Link> or <Link href="/contact">contact us</Link> and tell us exactly what you have so we can arrange separate handling.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'waste-collection-company-or-junk-removal-dubai',
+    title: 'Waste collection company or junk removal service: which do you need?',
+    seoTitle: 'Waste Collection vs Junk Removal Dubai',
+    excerpt: 'Comparing waste removal companies in Dubai: when you need a contracted waste collection firm, when a one-off junk pickup fits, and how duty of care works.',
+    topic: 'office',
+    image: '18',
+    date: '2026-12-23',
+    toc: [
+      { id: 'wc1', label: 'Short answer' },
+      { id: 'wc2', label: 'What licensed waste-management contractors do' },
+      { id: 'wc3', label: 'What a one-off junk collection covers' },
+      { id: 'wc4', label: 'Side by side' },
+      { id: 'wc5', label: 'Duty of care: who is responsible' },
+      { id: 'wc6', label: 'Which to choose' },
+      { id: 'wc7', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>When people search for waste removal companies in Dubai, they usually find two different services: licensed waste-management contractors that run scheduled bin and skip collections under a written service contract, and one-off junk removal services that carry unwanted furniture, appliances and clutter out of a home or office on request. Pick a waste collection company for ongoing commercial or building waste; pick a junk removal service for a one-off clear-out.</p>
+        <p>This guide is for Dubai residents, office managers and small businesses deciding which type of service fits their job.</p>
+
+        <h2 id="wc1">Short answer</h2>
+        <ul>
+          <li><strong>Contracted waste collection company:</strong> regular daily or weekly emptying of bins, compactors or skips for commercial premises, buildings and industrial sites, under a written contract with scheduled pickups.</li>
+          <li><strong>One-off junk removal service:</strong> clearing bulky or occasional items — sofas, beds, appliances, office desks, boxes, renovation leftovers or garden cuttings — from inside a property without an ongoing bin contract.</li>
+          <li><strong>Municipal bulky waste:</strong> Dubai Municipality also runs a free residential bulky waste service in eligible areas; see <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">how Dubai Municipality bulky waste collection works</Link>.</li>
+          <li><strong>Duty of care:</strong> whoever generates waste in Dubai is responsible for making sure it is handed over properly and never dumped.</li>
+        </ul>
+
+        <h2 id="wc2">What licensed waste-management contractors do</h2>
+        <p>Commercial buildings, hotels, restaurants, warehouses, clinics and construction sites generate waste every day. In Dubai, ongoing bin and container collection is handled by licensed waste-management companies regulated by Dubai Municipality.</p>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/24-Technical-Guidelines-on-Transport-of-Garbage-Trucks-Activity.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Transport of Garbage Trucks Activity</a> (version 1.0, 22 August 2024) set out how those contractors operate:</p>
+        <ul>
+          <li><strong>Written service contracts:</strong> commercial, industrial, institutional and multi-owner properties enter written contracts stating the start and end dates, collection days and times, waste types and quantities, container sizes and renewal or termination terms.</li>
+          <li><strong>Permitted fleet and tracking:</strong> vehicles must be registered under the licensed transport company, fitted with Dubai Municipality’s RASID GPS and weight-monitoring hardware, and logged through NAFITH smart gates at municipal facilities.</li>
+          <li><strong>Container-point collection:</strong> the client or building prepares labelled waste bins at the designated collection point or waste room and returns them after emptying.</li>
+          <li><strong>Published lists:</strong> Dubai Municipality lists permitted waste management companies and approved hazardous waste transporters in the information bulletins on its <a href="https://www.dm.gov.ae/municipality-business/waste-department-2/" rel="noopener noreferrer" target="_blank">Waste Department page</a> (last modified 22 December 2026).</li>
+        </ul>
+
+        <h2 id="wc3">What a one-off junk collection covers</h2>
+        <p>A junk removal service is built for items that do not belong in an everyday waste bin and do not justify a recurring commercial contract. Typical jobs include clearing a flat before moving out, replacing old sofas or appliances, emptying a storeroom, clearing an office of old desks and computers, or removing leftover renovation debris or garden green waste.</p>
+        <p>Pickup Junk Dubai handles one-off collections for homes and offices across Dubai: we carry items out from inside your property — any room and any floor, using the building’s service lift — so you do not need to haul them to a kerb or bin room, and we take everything we collect to authorised waste disposal or recycling facilities. See our <Link href="/services">junk removal services</Link> and <Link href="/services/office-clear-outs">office clearance</Link>.</p>
+
+        <h2 id="wc4">Side by side</h2>
+        <table>
+          <thead>
+            <tr><th scope="col">Feature</th><th scope="col">Contracted waste collection company</th><th scope="col">One-off junk removal service</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Schedule</td><td>Recurring (daily, weekly or set schedule)</td><td>One-off, arranged when you need it</td></tr>
+            <tr><td>Contract</td><td>Written service agreement with fixed term</td><td>Booked per collection, no ongoing contract</td></tr>
+            <tr><td>Loading</td><td>Empties bins, compactors or skips at a collection point</td><td>Carries items out from inside rooms and upper floors</td></tr>
+            <tr><td>Typical waste</td><td>Daily commercial rubbish, sorted recyclables, trade waste, site skips</td><td>Old furniture, appliances, electronics, boxes, office clear-outs, household renovation and garden leftovers</td></tr>
+            <tr><td>Best for</td><td>Buildings, restaurants, retail units, warehouses, construction sites</td><td>Tenants, homeowners, landlords and offices with a one-off clear-out</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="wc5">Duty of care: who is responsible</h2>
+        <p>According to the UAE Government’s official <a href="https://u.ae/en/information-and-services/environment-and-energy/waste-management" rel="noopener noreferrer" target="_blank">waste management portal</a> (updated 25 November 2026), Dubai classifies waste into five main streams — general, green/horticultural, construction and demolition, liquid, and hazardous waste — under the Dubai Integrated Waste Management Strategy 2021–2041, with Dubai Municipality’s RASID system monitoring registered waste management companies in real time to prevent illegal dumping.</p>
+        <p>Dubai Municipality’s 2024 technical guidelines describe a Duty of Care programme requiring waste transfers to be recorded so waste is managed at source, transported properly and delivered to approved facilities. Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> prohibits dumping waste in public places or undesignated sites. If your business generates regulated commercial, industrial or construction waste that requires permits or disposal certificates, verify your contractor against Dubai Municipality’s published lists and confirm current rules directly with Dubai Municipality on 800900.</p>
+        <p>For a closer look at where collected household waste goes in the city, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>. Dealing with paint, chemicals or batteries? Read <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</p>
+
+        <h2 id="wc6">Which to choose</h2>
+        <ul>
+          <li><strong>Choose a contracted waste collection company</strong> if you manage a residential building, shop, restaurant, hotel, warehouse or commercial site that produces waste daily or weekly, needs permanent bins or skips, or requires formal commercial disposal certificates and manifests.</li>
+          <li><strong>Choose a one-off junk removal service</strong> if you are clearing a flat, villa or office once — moving out, replacing furniture or appliances, clearing a storeroom or balcony, or removing leftover renovation or garden waste — and want items carried out from inside.</li>
+          <li><strong>Check before you book either:</strong> ask exactly what will be taken, how the job is quoted and where the waste goes. Our checklist on <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link> covers the questions to ask.</li>
+        </ul>
+
+        <h2 id="wc7">Common questions</h2>
+        <h3>Do I need a waste management company in Dubai?</h3>
+        <p>You need a licensed waste-management contractor if you run a commercial premises, building or site with ongoing daily or weekly bin collections or regulated trade waste that requires disposal permits and certificates. For a one-off clear-out of unwanted items at home or in an office, a junk removal service is usually the simpler fit.</p>
+
+        <h3>What is the difference between waste collection and junk removal?</h3>
+        <p>Contracted waste collection empties scheduled bins, compactors or skips placed at a collection point under an ongoing agreement. Junk removal is a one-off service that collects bulky or unwanted items directly from inside rooms and upper floors and takes them to authorised disposal or recycling facilities.</p>
+
+        <h3>Can an office use a one-off junk collection instead of a waste contract?</h3>
+        <p>For everyday office rubbish, your building’s contracted waste collection handles the daily bins. When you replace desks, chairs, filing cabinets, monitors or printers — or clear an office at the end of a lease — a one-off office clearance handles those bulky items without changing your daily bin contract.</p>
+
+        <p>Need a one-off clear-out for a home or office? Read about our <Link href="/">junk removal and collection in Dubai</Link> or <Link href="/contact">contact us</Link> and tell us what needs to go.</p>
       </>
     ),
   },
