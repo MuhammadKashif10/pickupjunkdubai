@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-23 — Day 8B, 13B & 16A articles: C6 batteries, C7 hazardous household waste, C10 waste collection vs junk removal (E7, A3 blocked)  (pushed: yes, owner go-ahead in chat)
+### 2026-12-23 — Day 8B, 13B & 16A articles: C6 batteries, C7 hazardous household waste, C10 waste collection vs junk removal (E7, A3 blocked)  (`8f91cb0`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 14A/14B (22 Dec 2026) and the owner's hazardous-waste answers (`ca731df`), **8B · C6** and **13B · C7** were unblocked and ready first in day order. Next in day order: **15A · E7** stays skipped (blocked with the debris cluster since 7 Dec 2026); **15B · A3** skipped (blocked: infested furniture needs item-by-item owner confirmation in `SEO-PROJECT-CONTEXT.md`, and official DM public-health guidance is still "FIND"); **16A · C10** is ready. Published **C6**, **C7** and **C10**.
 - **Published:** `/blog/where-to-dispose-batteries-dubai` (C6), `/blog/hazardous-household-waste-dubai` (C7) and `/blog/waste-collection-company-or-junk-removal-dubai` (C10), all with `date: 2026-12-23`.
@@ -25,7 +25,7 @@
 - **Images:** three new generated 1200×896 WebP cover photos added to `public/images/` and `lib/images.json` (`16-blog-battery-disposal.webp` 51.7 KB, `17-blog-hazardous-household-waste.webp` 50.0 KB, `18-blog-waste-collection-vs-junk-removal.webp` 26.0 KB) with descriptive alt text and no embedded text.
 - **Links:** Out: C6 → `/services/appliance-removal`, C5, C7, `/contact`, DM sources; C7 → `/`, C6, C5, A5, `/contact`, DM sources; C10 → `/`, `/services`, `/services/office-clear-outs`, B2, A5, C7, A1, `/contact`, DM/u.ae sources (links to A8, B3 and `/services/debris-removal` wait until live). In: C5, C7 and `appliance-removal` `related` → C6; C6, C10 and B1 → C7; A1 and `office-clear-outs` `related` → C10; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (74 pages); local server (3456): all routes 200, one H1, canonical, no robots restriction, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 45 internal links / 0 broken; sitemap 45 URLs incl. all three; `/llms.txt` lists all three; banned-terms scan clean; Playwright at 390 and 1366 px across `/`, `/blog` and all three articles (incl. C10 table): 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
-- **Live check:** pending push.
+- **Live check (23 Dec 2026, ~1 minute after push of `8f91cb0`):** all three article URLs and all three WebP cover images return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 45 URLs.
 
 ### 2026-12-22 — Blog listing newest first; home "Latest articles" moved before the closing CTA  (`ded2b98`, pushed: yes, owner go-ahead in chat)
 
