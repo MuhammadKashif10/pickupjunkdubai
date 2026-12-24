@@ -578,7 +578,7 @@ export const posts: Post[] = [
           <li>Any access details, such as parking, loading bays or permitted times set by your building.</li>
           <li>The dates that suit you.</li>
         </ul>
-        <p>To see what happens after that with us, read <Link href="/blog/how-junk-collection-works-dubai">how junk collection works, step by step</Link>.</p>
+        <p>To see what happens after that with us, read <Link href="/blog/how-junk-collection-works-dubai">how junk collection works, step by step</Link>, or follow our checklist on <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</p>
 
         <h2 id="c6">Common questions</h2>
         <h3>How do I know a junk removal company in Dubai is genuine?</h3>
@@ -871,7 +871,7 @@ export const posts: Post[] = [
 
         <h2 id="s3">On collection day</h2>
         <p>You don’t need to bring anything outside. We carry items out from wherever they are, any room and any floor, including high-rise apartments, using the building’s service lift.</p>
-        <p>Buildings have their own rules for lifts and removals, so check with your building management before the day whether the service lift needs to be booked and which times are allowed, and let us know what they say. Keep the route to the door clear and set aside anything that is staying, so nothing goes by mistake.</p>
+        <p>Buildings have their own rules for lifts and removals, so check with your building management before the day whether the service lift needs to be booked and which times are allowed, and let us know what they say. Keep the route to the door clear and set aside anything that is staying, so nothing goes by mistake; see our checklist on <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</p>
 
         <h2 id="s4">Where the items go</h2>
         <p>Everything we collect goes to authorised waste disposal or recycling facilities. For what that means in Dubai, from recycling to the Warsan waste-to-energy centre, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected</Link>.</p>
@@ -1024,7 +1024,7 @@ export const posts: Post[] = [
         </ul>
 
         <h2 id="h5">Collection from any floor</h2>
-        <p>Pickup Junk Dubai collects from any floor, using the building’s service lift. We carry items out from wherever they are, from any room, so you don’t need to bring anything down to the lobby. See <Link href="/services/furniture-removal">old furniture removal</Link> for sofas, beds and wardrobes, or read <Link href="/blog/how-junk-collection-works-dubai">how a collection works, step by step</Link>.</p>
+        <p>Pickup Junk Dubai collects from any floor, using the building’s service lift. We carry items out from wherever they are, from any room, so you don’t need to bring anything down to the lobby. See <Link href="/services/furniture-removal">old furniture removal</Link> for sofas, beds and wardrobes, read <Link href="/blog/how-junk-collection-works-dubai">how a collection works, step by step</Link>, or follow our checklist on <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</p>
 
         <h2 id="h6">Common questions</h2>
         <h3>Do I need a permit to remove furniture from my building?</h3>
@@ -1234,7 +1234,7 @@ export const posts: Post[] = [
           <li><strong>Sell or donate:</strong> office furniture in good condition can be sold or offered to schools, charities or start-ups; check what they accept and whether they collect.</li>
           <li><strong>Dispose:</strong> broken chairs, worn desks, partitions and old filing cabinets go in the collection.</li>
         </ul>
-        <p>Pickup Junk Dubai collects desks, chairs, filing cabinets, shelving, partitions, computers, monitors and printers from inside your office, from any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/office-clear-outs">office clearance</Link>.</p>
+        <p>Pickup Junk Dubai collects desks, chairs, filing cabinets, shelving, partitions, computers, monitors and printers from inside your office, from any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/office-clear-outs">office clearance</Link>. Clearing a storage unit or commercial store at the same time? See <Link href="/blog/how-to-clear-a-warehouse-dubai">clearing a warehouse or storage unit in Dubai</Link>.</p>
 
         <h2 id="o5">Checklist</h2>
         <ol>
@@ -1802,7 +1802,174 @@ export const posts: Post[] = [
         <h3>Can an office use a one-off junk collection instead of a waste contract?</h3>
         <p>For everyday office rubbish, your building’s contracted waste collection handles the daily bins. When you replace desks, chairs, filing cabinets, monitors or printers — or clear an office at the end of a lease — a one-off office clearance handles those bulky items without changing your daily bin contract.</p>
 
-        <p>Need a one-off clear-out for a home or office? Read about our <Link href="/">junk removal and collection in Dubai</Link> or <Link href="/contact">contact us</Link> and tell us what needs to go.</p>
+        <p>Need a one-off clear-out for a home, office or storage unit? See our guide to <Link href="/blog/how-to-clear-a-warehouse-dubai">clearing a warehouse or storage unit</Link>, read about <Link href="/">junk removal and collection in Dubai</Link>, or <Link href="/contact">contact us</Link> and tell us what needs to go.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-prepare-for-a-junk-pickup',
+    title: 'How to prepare for a junk pickup',
+    seoTitle: 'How to Prepare for a Junk Pickup',
+    excerpt: 'How to prepare for junk removal in Dubai: a practical checklist covering item lists, building access, loading areas, separating items and collection day.',
+    topic: 'home',
+    image: '19',
+    date: '2026-12-24',
+    toc: [
+      { id: 'pk1', label: 'Make a list: what, how many, how big' },
+      { id: 'pk2', label: 'Check doorways, lifts and special items' },
+      { id: 'pk3', label: 'Building access: ask about the service lift' },
+      { id: 'pk4', label: 'Parking and loading' },
+      { id: 'pk5', label: 'Separate what stays and clear the path' },
+      { id: 'pk6', label: 'On collection day' },
+      { id: 'pk7', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To prepare for junk removal in Dubai, list everything that needs to go with rough sizes for large pieces, check your building’s service-lift and loading-bay rules, keep items you are keeping separate from what is going, and clear the path to the door. You do not need to carry items outside: Pickup Junk Dubai collects from inside your flat, villa or office, from any room and any floor using the building’s service lift.</p>
+        <p>This junk pickup checklist is for residents and offices in Dubai getting ready to book a collection and wanting the visit to run without delays.</p>
+
+        <h2 id="pk1">Make a list: what, how many, how big</h2>
+        <p>Walk through every room — including the storeroom, balcony, kitchen cupboards and built-in wardrobes — and write down what is going. A clear list helps us arrange the right collection from the start:</p>
+        <ul>
+          <li><strong>Name each large item:</strong> sofa (two- or three-seater, L-shaped), bed and mattress size, wardrobe, fridge, washing machine, desk or dining table.</li>
+          <li><strong>Count smaller items roughly:</strong> for example, eight moving boxes, three bags of clutter, two chairs and a floor lamp.</li>
+          <li><strong>Note where you are in Dubai:</strong> your area, building or villa community, and which floor the items are on.</li>
+          <li><strong>Flag appliances and electronics:</strong> empty fridges and freezers, defrost them beforehand, disconnect washing machines safely, and wipe personal data from computers or phones (see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>).</li>
+        </ul>
+        <p>Not sure which service covers your items? Check our <Link href="/services">junk removal services</Link> or read <Link href="/blog/how-junk-collection-works-dubai">how junk collection works, step by step</Link>.</p>
+
+        <h2 id="pk2">Check doorways, lifts and special items</h2>
+        <p>A quick check before you book prevents surprises when the crew arrives:</p>
+        <ul>
+          <li><strong>Measure tight spots:</strong> check narrow hallways, sharp turns, apartment doors and service-lift openings if you have oversized sofas, American-style fridges or heavy wardrobes.</li>
+          <li><strong>Empty drawers and cupboards:</strong> remove loose contents from chests of drawers, desks, filing cabinets and wardrobes so they can be carried safely and nothing valuable is left inside.</li>
+          <li><strong>Flag hazardous items separately:</strong> keep paint tins, household chemicals, loose batteries and suspected asbestos apart from general junk and mention them before collection day. Gas cylinders are not confirmed for standard collection — ask us first. See <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+          <li><strong>Keep a quick record for yourself:</strong> noting what is leaving is helpful if you are handing back a rented flat or splitting a job between movers and a clear-out.</li>
+        </ul>
+
+        <h2 id="pk3">Building access: ask about the service lift</h2>
+        <p>Towers and gated communities in Dubai set their own rules for removals, and those rules vary by building. Contact your building management, owners’ association or community office before you book and ask:</p>
+        <ul>
+          <li>whether the service lift needs to be booked in advance, and which days and time slots are allowed;</li>
+          <li>whether any move-out permit, gate pass or management approval is needed for a junk collection;</li>
+          <li>what details security needs ahead of time, such as names or vehicle details.</li>
+        </ul>
+        <p>Share any building time windows or access rules with us when you arrange the collection. For the full list of building questions, see <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">junk removal in high-rise buildings</Link>.</p>
+
+        <h2 id="pk4">Parking and loading</h2>
+        <p>In both towers and villa communities, knowing where the collection vehicle can stop saves time on arrival. Check:</p>
+        <ul>
+          <li>where collection vehicles load (loading bay, basement car park, service road or villa driveway);</li>
+          <li>whether there is a basement height restriction or a security gate pass requirement;</li>
+          <li>whether cars blocking a villa driveway or narrow lane need to be moved before the slot.</li>
+        </ul>
+
+        <h2 id="pk5">Separate what stays and clear the path</h2>
+        <ul>
+          <li><strong>Create two clear groups:</strong> move items that are staying into another room, or mark what is going with masking tape so nothing is taken by mistake.</li>
+          <li><strong>Box loose clutter:</strong> gather small household items, cables, toys and kitchenware into sturdy boxes or tied bags so they are quick to carry.</li>
+          <li><strong>Clear the carrying route:</strong> move shoes, hall tables, rugs, fragile frames and plant pots out of hallways and doorways.</li>
+          <li><strong>Keep pets and children safe:</strong> keep them in another room while heavy items are carried out.</li>
+        </ul>
+
+        <h2 id="pk6">On collection day</h2>
+        <ol>
+          <li>Confirm who will be at the property to let the crew in and point out everything on the list.</li>
+          <li>Keep your phone handy in case security or the crew needs to reach you at the gate or reception.</li>
+          <li>Walk through each room at the start so everyone agrees on what goes and what stays.</li>
+          <li>Do a final check of cupboards, the balcony and the storeroom once loading finishes.</li>
+        </ol>
+        <p>Still comparing collectors before you book? See <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link>. Everything Pickup Junk Dubai collects is taken to authorised waste disposal or recycling facilities.</p>
+
+        <h2 id="pk7">Common questions</h2>
+        <h3>What should I do before a junk pickup?</h3>
+        <p>Make a list of the items with rough sizes for large pieces, check your building’s service-lift and loading-bay rules, empty drawers and fridges, keep anything you are keeping clearly separated, and clear the path to the door.</p>
+
+        <h3>Do I need to book the service lift?</h3>
+        <p>Check with your building management or community office before booking the collection. Many Dubai towers require a service-lift booking or advance notice for large items, and rules differ from building to building.</p>
+
+        <h3>Do I need to bring items outside before collection?</h3>
+        <p>No. Pickup Junk Dubai collects from inside your home or office, from any room and any floor, including high-rise apartments, using the building’s service lift.</p>
+
+        <p>Ready to arrange your collection? <Link href="/contact">Book a pickup</Link> and tell us what needs to go and where you are in Dubai.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-clear-a-warehouse-dubai',
+    title: 'Clearing a warehouse or storage unit in Dubai',
+    seoTitle: 'Warehouse & Storage Clear-Out in Dubai',
+    excerpt: 'How to plan a warehouse clear-out or empty a storage unit in Dubai: inventory, stock, shelving and racking, lease-end checks, and arranging collection.',
+    topic: 'office',
+    image: '20',
+    date: '2026-12-24',
+    toc: [
+      { id: 'wh1', label: 'Inventory first' },
+      { id: 'wh2', label: 'Sell, return or dispose of stock' },
+      { id: 'wh3', label: 'Shelving, racking and office fixtures' },
+      { id: 'wh4', label: 'Lease-end obligations and site access' },
+      { id: 'wh5', label: 'Arranging collection' },
+      { id: 'wh6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To plan a warehouse clear-out or empty a storage unit in Dubai, start with a full inventory by section, separate saleable or returnable stock from what needs disposal, check whether shelving or racking belongs to you or the landlord, review your lease-end handover terms, and arrange collection well before your final inspection date.</p>
+        <p>This guide is for small businesses, operations teams and individuals clearing a commercial store, industrial unit or rented self-storage unit in Dubai.</p>
+
+        <h2 id="wh1">Inventory first</h2>
+        <p>A clear-out goes wrong when teams start loading before deciding what belongs where. Walk every aisle, mezzanine, back office and corner of the unit and group items into clear categories:</p>
+        <ul>
+          <li><strong>Keep or relocate:</strong> active stock, tools, equipment and records moving to another site.</li>
+          <li><strong>Customer or leased property:</strong> rented machines, pooled pallets, consignment stock or landlord fixtures that must be returned or left in place.</li>
+          <li><strong>Sell or donate:</strong> surplus stock, clean packaging, usable desks, chairs and freestanding shelving.</li>
+          <li><strong>Collect and dispose:</strong> damaged stock, broken pallets, old cartons, obsolete office furniture, electronics and general clutter.</li>
+          <li><strong>Separate handling:</strong> paints, solvents, oils, chemicals, loose batteries and gas cylinders — never mix these into general loads. See <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+        </ul>
+        <p>Mark kept zones clearly with tape or signage so nothing still in use leaves by mistake, especially if staff or contractors are still working in the unit.</p>
+
+        <h2 id="wh2">Sell, return or dispose of stock</h2>
+        <p>Deal with stock before clearing fixtures and shelving, because empty racks are much easier to inspect and move:</p>
+        <ul>
+          <li><strong>Check supplier returns:</strong> ask suppliers or distributors whether unopened stock or pooled pallets can be returned.</li>
+          <li><strong>Clear usable stock early:</strong> sell surplus goods, spare packaging or working equipment before your final week so only true leftovers remain.</li>
+          <li><strong>Protect records and IT:</strong> shred confidential paper archives according to your company policy, and wipe or remove hard drives from old office computers, printers and scanners before disposal (see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>).</li>
+          <li><strong>Check regulated commercial waste:</strong> if your business holds large quantities of regulated industrial, chemical or trade waste that require Dubai Municipality disposal permits or destruction certificates, check whether a contracted waste-management company is needed (see <Link href="/blog/waste-collection-company-or-junk-removal-dubai">waste collection company or junk removal service</Link>).</li>
+        </ul>
+
+        <h2 id="wh3">Shelving, racking and office fixtures</h2>
+        <p>Treat lightweight storage shelves and heavy warehouse racking differently:</p>
+        <ul>
+          <li><strong>Check ownership first:</strong> confirm in your lease whether racking, mezzanines, partitions or lighting fixtures belong to your business or to the landlord.</li>
+          <li><strong>Empty racks completely before touching them:</strong> never loosen bolts or uprights while stock is still on the shelves.</li>
+          <li><strong>Fixed or bolted industrial racking:</strong> have heavy pallet racking or wall-anchored structures dismantled safely by a specialist or contractor before booking removal, and stack beams and uprights neatly off the floor.</li>
+          <li><strong>Freestanding shelving and office furniture:</strong> loose shelving units, desks, chairs, filing cabinets, meeting tables and partitions can be listed directly for collection.</li>
+        </ul>
+        <p>If your warehouse includes an active office area that must stay open during the clear-out, see <Link href="/blog/office-clear-out-without-stopping-work">planning an office clear-out without stopping work</Link>.</p>
+
+        <h2 id="wh4">Lease-end obligations and site access</h2>
+        <p>Commercial warehouses, industrial zones and self-storage facilities in Dubai each set their own handover and security rules. Check your tenancy contract and contact facility or zone management well ahead of your exit date to confirm:</p>
+        <ul>
+          <li><strong>Handover condition:</strong> whether the unit must be returned completely empty and swept, and whether landlord fixtures must stay.</li>
+          <li><strong>Gate passes and vehicle access:</strong> whether industrial parks, free zones or storage centres require advance vehicle registration, security passes or loading-dock bookings.</li>
+          <li><strong>Permitted hours:</strong> which days and hours commercial loading is allowed, and any height limits for loading bays or lifts.</li>
+          <li><strong>Keep fire exits and shared lanes clear:</strong> do not stage piles of cartons or racking across loading docks or neighbouring units.</li>
+        </ul>
+
+        <h2 id="wh5">Arranging collection</h2>
+        <p>Once you have your list of unwanted furniture, shelving, boxes, electronics or storage-unit leftovers, arrange collection before your final handover inspection. Pickup Junk Dubai collects office and commercial clear-out items — including desks, chairs, filing cabinets, shelving, partitions, computers, monitors and printers — as well as household storage-unit clutter such as boxes, suitcases, rugs and small furniture.</p>
+        <p>We collect from inside your unit, from any room and any floor using the building’s service lift where applicable, and take everything we collect to authorised waste disposal or recycling facilities. For commercial units, see <Link href="/services/office-clear-outs">office clearance</Link>; for personal storage units, see <Link href="/services/household-junk">household junk removal</Link>. For collection-day preparation tips, follow <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</p>
+
+        <h2 id="wh6">Common questions</h2>
+        <h3>How do I clear a storage unit before the lease ends?</h3>
+        <p>Check your handover deadline and access rules with the storage facility, inventory what is inside, take out everything you are keeping, sell or give away usable items early, and book a collection for the remaining boxes, furniture or clutter before the final inspection.</p>
+
+        <h3>What do I do with old shelving?</h3>
+        <p>Confirm whether the shelving belongs to you or the landlord. Empty it completely first: freestanding units can be sold, donated or collected, while bolted or heavy industrial racking should be dismantled safely by a specialist or contractor before removal.</p>
+
+        <h3>Can a warehouse clear-out include office furniture and electronics?</h3>
+        <p>Yes. Pickup Junk Dubai collects office desks, chairs, filing cabinets, shelving, partitions, computers, monitors and printers in the same collection and takes them to authorised waste disposal or recycling facilities. Remove or wipe any data storage before collection.</p>
+
+        <p>Clearing a warehouse or storage unit in Dubai? <Link href="/contact">Contact us</Link> with what needs to go, your area and any facility access details so we can arrange the collection.</p>
       </>
     ),
   },

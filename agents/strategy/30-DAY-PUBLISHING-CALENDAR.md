@@ -896,7 +896,7 @@
 
 #### 16B · D5 — Old Carpet and Flooring Disposal in Dubai
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Skipped 24 Dec 2026 (blocked: flooring collection needs item-by-item owner confirmation) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/old-carpet-and-flooring-disposal-dubai`
 - **Primary keyword:** old carpet disposal dubai [S]
 - **Secondary keywords:** laminate flooring disposal [S] · parquet removal waste [S]
@@ -949,7 +949,7 @@
 
 #### 17B · A11 — How to Prepare for a Junk Pickup
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 24 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/how-to-prepare-for-a-junk-pickup`
 - **Primary keyword:** how to prepare for junk removal [S]
 - **Secondary keywords:** junk pickup checklist [S]
@@ -978,7 +978,7 @@
 
 #### 18A · C12 — Dubai's Waste Management Law Explained for Households
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Skipped 24 Dec 2026 (blocked: primary official source `dlp.dubai.gov.ae` for Law No. 18 of 2024 cannot be opened from this environment) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/dubai-waste-management-law-explained`
 - **Primary keyword:** dubai waste management law [S]
 - **Secondary keywords:** law no 18 of 2024 dubai [S]
@@ -1004,7 +1004,7 @@
 
 #### 18B · D9 — Removing Built-In Wardrobes: What to Expect
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Skipped 24 Dec 2026 (blocked: dismantling offered or not is unconfirmed by owner) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/built-in-wardrobe-removal-dubai`
 - **Primary keyword:** built in wardrobe removal [S]
 - **Secondary keywords:** fitted wardrobe disposal [S]
@@ -1055,7 +1055,7 @@
 
 #### 19B · B6 — Clearing a Warehouse or Storage Unit in Dubai
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 24 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/how-to-clear-a-warehouse-dubai`
 - **Primary keyword:** warehouse clear out [S]
 - **Secondary keywords:** storage unit clear out dubai [S] · warehouse clearance dubai [SERP — mostly "warehouse sale" intent]

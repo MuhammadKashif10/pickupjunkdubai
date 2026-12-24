@@ -172,6 +172,7 @@ export const services: Service[] = [
       { before: 'Getting rid of computers and printers? Read our guide to ', href: '/blog/how-to-dispose-of-electronic-waste-dubai', anchor: 'disposing of electronic waste in Dubai', after: '.' },
       { before: 'Keeping the office running during the clear-out? See our ', href: '/blog/office-clear-out-without-stopping-work', anchor: 'office clearance checklist', after: '.' },
       { before: 'Deciding between a regular bin contract and a one-off clear-out? Read ', href: '/blog/waste-collection-company-or-junk-removal-dubai', anchor: 'waste collection company or junk removal service', after: '.' },
+      { before: 'Emptying a storage unit or commercial unit? Read ', href: '/blog/how-to-clear-a-warehouse-dubai', anchor: 'clearing a warehouse or storage unit in Dubai', after: '.' },
     ],
   },
   {
