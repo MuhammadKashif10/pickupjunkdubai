@@ -173,6 +173,7 @@ export const services: Service[] = [
       { before: 'Keeping the office running during the clear-out? See our ', href: '/blog/office-clear-out-without-stopping-work', anchor: 'office clearance checklist', after: '.' },
       { before: 'Deciding between a regular bin contract and a one-off clear-out? Read ', href: '/blog/waste-collection-company-or-junk-removal-dubai', anchor: 'waste collection company or junk removal service', after: '.' },
       { before: 'Emptying a storage unit or commercial unit? Read ', href: '/blog/how-to-clear-a-warehouse-dubai', anchor: 'clearing a warehouse or storage unit in Dubai', after: '.' },
+      { before: 'Wiping and clearing company machines? Read ', href: '/blog/dispose-old-laptops-and-computers-securely-dubai', anchor: 'how to dispose of old laptops and computers securely', after: '.' },
     ],
   },
   {
@@ -233,6 +234,7 @@ export const services: Service[] = [
       { before: 'Hiring a contractor? Check ', href: '/blog/does-your-renovation-contractor-remove-debris', anchor: 'whether your contractor removes the debris', after: '.' },
       { before: 'Refitting a bathroom? Read ', href: '/blog/bathroom-renovation-waste-dubai', anchor: 'bathroom renovation waste', after: '.' },
       { before: 'Renovating a flat? Check the ', href: '/blog/apartment-renovation-rules-dubai-waste', anchor: 'apartment renovation rules for waste', after: '.' },
+      { before: 'Wrapping up a home refit? Follow our ', href: '/blog/post-renovation-checklist-dubai', anchor: 'post-renovation checklist for Dubai homes', after: '.' },
     ],
   },
   {

@@ -1083,7 +1083,7 @@
 
 #### 20A · C4 — How to Dispose of Old Artificial Grass
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Skipped 25 Dec 2026 (blocked: artificial grass collection needs item-by-item owner confirmation in `SEO-PROJECT-CONTEXT.md`; official source still to find) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/how-to-dispose-of-artificial-grass-dubai`
 - **Primary keyword:** how to dispose artificial grass [S]
 - **Secondary keywords:** artificial turf removal [S]
@@ -1108,7 +1108,7 @@
 
 #### 20B · A4 — Clearing a Loved One's Home in Dubai: A Practical Guide
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Skipped 25 Dec 2026 (blocked: remote arrangements and whether customer must be present are unconfirmed in `SEO-PROJECT-CONTEXT.md`; official inheritance/tenancy links still to find) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/clearing-a-loved-ones-home-dubai`
 - **Primary keyword:** deceased estate clearance dubai [S]
 - **Secondary keywords:** estate clearance dubai [S] · clearing a parent's home [S]
@@ -1136,7 +1136,7 @@
 
 #### 21A · D7 — Post-Renovation Checklist for Dubai Homes
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Written 25 Dec 2026 (pushed to `main`) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/post-renovation-checklist-dubai`
 - **Primary keyword:** post renovation checklist dubai [S]
 - **Secondary keywords:** after renovation checklist [S]
@@ -1162,7 +1162,7 @@
 
 #### 21B · B5 — How to Dispose of Old Laptops and Computers Securely
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 25 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/dispose-old-laptops-and-computers-securely-dubai`
 - **Primary keyword:** how to dispose old laptops securely [S]
 - **Secondary keywords:** data wiping before recycling [S] · office it disposal dubai [S]

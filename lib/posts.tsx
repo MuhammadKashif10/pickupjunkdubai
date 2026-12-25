@@ -489,7 +489,7 @@ export const posts: Post[] = [
           <li><strong>Remove</strong> SIM cards, memory cards and any external drives.</li>
           <li><strong>Old hard drives:</strong> if a computer won’t start, consider taking the drive out and keeping it, or having it securely wiped or destroyed by a specialist.</li>
         </ol>
-        <p>Printers, routers and office phones can also store names, numbers and network details, so reset them too.</p>
+        <p>Printers, routers and office phones can also store names, numbers and network details, so reset them too. For device-by-device wiping steps, dead drives and office IT clear-outs, read <Link href="/blog/dispose-old-laptops-and-computers-securely-dubai">how to dispose of old laptops and computers securely</Link>.</p>
 
         <h2 id="e6">Common questions</h2>
         <h3>How do I dispose of e-waste in Dubai?</h3>
@@ -959,7 +959,7 @@ export const posts: Post[] = [
           <li><strong>The old kitchen or bathroom is out</strong> and needs to go before the new one arrives; see <Link href="/blog/old-kitchen-removal-what-to-do-dubai">what to do with an old kitchen</Link>.</li>
           <li><strong>You’re clearing furniture and boxes</strong> before the work starts; see <Link href="/blog/clear-the-space-before-a-renovation">clearing the space before a renovation</Link> and <Link href="/services/household-junk">household junk removal</Link>.</li>
         </ul>
-        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>.</p>
+        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>. For everything else to check before moving back in, follow our <Link href="/blog/post-renovation-checklist-dubai">post-renovation checklist for Dubai homes</Link>.</p>
 
         <h2 id="d6">Common questions</h2>
         <h3>Is debris removal included in a renovation quote?</h3>
@@ -1226,7 +1226,7 @@ export const posts: Post[] = [
           <li><strong>Wipe or remove storage:</strong> follow your IT policy to erase drives securely, or remove hard drives and keep or destroy them through a specialist.</li>
           <li><strong>Reset printers, copiers and phones,</strong> which can store contacts, scans and network settings.</li>
         </ol>
-        <p>For the options for electronics, see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
+        <p>For step-by-step data wiping and office IT disposal options, read <Link href="/blog/dispose-old-laptops-and-computers-securely-dubai">how to dispose of old laptops and computers securely</Link>; for general e-waste options, see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
 
         <h2 id="o4">Furniture: reuse, sell, dispose</h2>
         <ul>
@@ -1559,7 +1559,7 @@ export const posts: Post[] = [
 
         <h2 id="cs4">Booking a clear-out before the contractor arrives</h2>
         <p>Book the collection for a few days before the work starts, once you’ve sorted what’s going. Pickup Junk Dubai collects old furniture, household clutter, appliances and storeroom leftovers from inside your home, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/household-junk">household junk removal</Link> and <Link href="/services/furniture-removal">old furniture removal</Link>.</p>
-        <p>The renovation itself will produce rubble, tiles and old fittings. Check whether your contractor removes them (see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link>), and read <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> for the options. We also collect renovation debris; see <Link href="/services/renovation-waste-removal">renovation waste removal</Link>.</p>
+        <p>The renovation itself will produce rubble, tiles and old fittings. Check whether your contractor removes them (see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link>), and read <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> for the options. We also collect renovation debris; see <Link href="/services/renovation-waste-removal">renovation waste removal</Link>. Once the work finishes, follow our <Link href="/blog/post-renovation-checklist-dubai">post-renovation checklist for Dubai homes</Link> before moving back in.</p>
 
         <h2 id="cs5">Common questions</h2>
         <h3>Should I remove furniture before renovating?</h3>
@@ -1970,6 +1970,160 @@ export const posts: Post[] = [
         <p>Yes. Pickup Junk Dubai collects office desks, chairs, filing cabinets, shelving, partitions, computers, monitors and printers in the same collection and takes them to authorised waste disposal or recycling facilities. Remove or wipe any data storage before collection.</p>
 
         <p>Clearing a warehouse or storage unit in Dubai? <Link href="/contact">Contact us</Link> with what needs to go, your area and any facility access details so we can arrange the collection.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'post-renovation-checklist-dubai',
+    title: 'Post-renovation checklist for Dubai homes',
+    seoTitle: 'Post-Renovation Checklist: Dubai Homes',
+    excerpt: 'A post-renovation checklist for Dubai flats and villas: snagging, leftover materials and debris, packaging, arranging cleaners, and booking final collection.',
+    topic: 'home',
+    image: '21',
+    date: '2026-12-25',
+    toc: [
+      { id: 'pr1', label: 'Snagging' },
+      { id: 'pr2', label: 'Leftover materials and debris' },
+      { id: 'pr3', label: 'Packaging and offcuts' },
+      { id: 'pr4', label: 'Deep cleaning (by your cleaner or contractor)' },
+      { id: 'pr5', label: 'Final collection' },
+      { id: 'pr6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Before you move back into a renovated flat or villa in Dubai, walk through the property in a set order: complete your snagging check with the contractor first, sort leftover materials and debris from anything worth keeping, clear all packaging and offcuts, arrange final waste collection, and only then book a thorough deep clean.</p>
+        <p>This after-renovation checklist is for Dubai homeowners and tenants wrapping up a kitchen, bathroom, flooring or full-home refit.</p>
+
+        <h2 id="pr1">Snagging</h2>
+        <p>Do your snagging walk in daylight before you sign off the work or bring furniture back in, while the room is still empty and easy to inspect:</p>
+        <ul>
+          <li><strong>Walls, ceilings and paintwork:</strong> check for patchy coats, plaster cracks, scuffs near skirting boards and neat silicone joints around wet areas.</li>
+          <li><strong>Flooring and tiles:</strong> look for uneven lippage, chipped edges, hollow-sounding tiles or missing grout lines.</li>
+          <li><strong>Doors, windows and joinery:</strong> open and close every door, cupboard and drawer; check latches, handles, soft-close hinges and alignment.</li>
+          <li><strong>Plumbing and fixtures:</strong> run every tap and shower, check water pressure and drainage, flush toilets and inspect under sinks for slow drips.</li>
+          <li><strong>Electrical and air conditioning:</strong> test every light switch, socket and dimmer, check thermostat controls, and look at AC vents for trapped plaster dust.</li>
+          <li><strong>List and photograph faults:</strong> share one written snag list with your contractor so touch-ups happen before final cleaning.</li>
+        </ul>
+
+        <h2 id="pr2">Leftover materials and debris</h2>
+        <p>Once trades pack up, rooms and balconies often hold a mix of useful spares and genuine waste. Split them into three piles:</p>
+        <ul>
+          <li><strong>Keep a small set of spares:</strong> save a few unbroken floor or wall tiles from the same batch, spare grout or trim pieces, and small clearly labelled touch-up paint pots stored upright in a cool indoor cupboard.</li>
+          <li><strong>Check what your contractor agreed to remove:</strong> review your quote to see whether rubble, tiles, plaster, concrete pieces, broken fixtures and old kitchen or bathroom units were included; see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link></li>
+          <li><strong>Keep hazardous leftovers separate:</strong> old paint tins, thinners, adhesives, sealants, aerosols and loose batteries should not go into general rubbish or mixed rubble bags; see <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+        </ul>
+        <p>For the disposal options open to Dubai households after building work, read <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link>.</p>
+
+        <h2 id="pr3">Packaging and offcuts</h2>
+        <p>Even when a contractor takes away heavy rubble, lighter materials are often left in cupboards, corridors or balconies:</p>
+        <ul>
+          <li><strong>Appliance and fixture cartons:</strong> flattened cardboard boxes, polystyrene blocks and timber crates from new ovens, vanities, mirrors and lighting.</li>
+          <li><strong>Floor and doorway protection:</strong> rolled kraft paper, corrugated plastic sheets, dust cloths and strips of masking tape.</li>
+          <li><strong>Offcuts and hardware:</strong> short lengths of skirting, tile trims, plumbing pipe offcuts, empty silicone tubes and stray screws or nails.</li>
+        </ul>
+        <p>Check built-in cupboards, under-sink spaces, balconies and storerooms — contractors often tuck spare cartons and offcuts out of sight while finishing.</p>
+
+        <h2 id="pr4">Deep cleaning (by your cleaner or contractor)</h2>
+        <p>Fine plaster and tile dust settles inside cupboards, on window tracks, on top of doors and inside AC grilles for days after work ends. Plan cleaning in the right sequence:</p>
+        <ul>
+          <li><strong>Clear debris and packaging first:</strong> carrying heavy tiles, rubble or cartons through freshly cleaned rooms tracks dust straight back across the floor.</li>
+          <li><strong>Check who handles the clean:</strong> confirm whether your contractor includes a handover clean or whether you are booking a separate cleaning company. Pickup Junk Dubai removes waste and unwanted items, not cleaning, so arrange cleaners separately after final collection.</li>
+          <li><strong>Check building common areas:</strong> if renovation work dusted corridors or the service lift lobby, confirm with your contractor or building management that shared areas are left clean.</li>
+        </ul>
+
+        <h2 id="pr5">Final collection</h2>
+        <p>When you are ready to clear leftover debris, old fittings or unwanted household items left over from the refit, group everything in one accessible spot and check your building’s rules on service lifts and collection hours (see <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>).</p>
+        <p>Pickup Junk Dubai collects renovation debris — including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms — as well as unwanted household clutter and packaging from inside your home, from any room and any floor using the building’s service lift. Paint and chemicals are handled and transported separately from general junk, and everything we collect goes to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> and <Link href="/services/household-junk">household junk removal</Link>.</p>
+        <p>Still planning an upcoming phase in another room? Read <Link href="/blog/clear-the-space-before-a-renovation">before a renovation: clear the space first</Link>.</p>
+
+        <h2 id="pr6">Common questions</h2>
+        <h3>What should I check after a renovation?</h3>
+        <p>Walk every room in daylight before moving furniture back in: inspect paintwork, tiles, grout, doors, cabinets, taps, drains, sockets, lights and AC vents, and send one written snag list to your contractor before final cleaning.</p>
+
+        <h3>Who removes leftover renovation materials?</h3>
+        <p>It depends on your agreement with the contractor. Some contracts cover all rubble, old units and packaging; others leave leftover materials and cartons to the homeowner. Check your written scope and arrange a separate collection for anything not included.</p>
+
+        <h3>Should debris collection happen before deep cleaning?</h3>
+        <p>Yes. Remove leftover rubble, offcuts, packaging and unwanted items first so carrying them out does not scuff new walls or spread dust across freshly cleaned floors.</p>
+
+        <p>Wrapping up a renovation in Dubai with leftover debris, packaging or old fittings still in the flat or villa? <Link href="/contact">Schedule a pickup</Link> and tell us what needs to go and where it is.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'dispose-old-laptops-and-computers-securely-dubai',
+    title: 'How to dispose of old laptops and computers securely',
+    seoTitle: 'How to Dispose of Old Laptops Securely',
+    excerpt: 'How to dispose of old laptops and computers securely in Dubai: wiping data by device, when to destroy drives, official recycling routes and IT collection.',
+    topic: 'office',
+    image: '22',
+    date: '2026-12-25',
+    toc: [
+      { id: 'lt1', label: 'Wipe your data first' },
+      { id: 'lt2', label: 'When to remove or destroy drives' },
+      { id: 'lt3', label: 'Recycling and disposal options in Dubai' },
+      { id: 'lt4', label: 'Office IT clear-outs' },
+      { id: 'lt5', label: 'What Pickup Junk Dubai collects' },
+      { id: 'lt6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of old laptops and computers securely in Dubai, back up what you need, sign out of accounts and device locks, factory-reset or securely wipe every drive (or remove the drive if the machine will not turn on), and then send the hardware through reuse, a retailer take-back scheme, Dubai Municipality’s bulky waste service for eligible homes, an accredited e-waste recycler for businesses, or an electronics collection that uses authorised disposal or recycling facilities.</p>
+        <p>Simply deleting files or emptying the recycle bin does not remove personal or company data. This guide covers both Dubai households clearing old machines and offices decommissioning company IT.</p>
+
+        <h2 id="lt1">Wipe your data first</h2>
+        <p>Deal with your data before a device leaves your desk. The exact steps depend on the device:</p>
+        <ul>
+          <li><strong>Windows laptops and desktops:</strong> back up files to an external drive or cloud storage, sign out of Microsoft and browser accounts, turn off device encryption recovery links if reusing the machine, then run Windows Reset (<em>Remove everything</em> with the clean-data option enabled).</li>
+          <li><strong>MacBooks and iMacs:</strong> back up with Time Machine or cloud storage, sign out of iCloud, iMessage and Apple services, turn off Find My Mac, and run <em>Erase All Content and Settings</em> (on Apple silicon or T2 Macs) or erase the startup disk in macOS Recovery.</li>
+          <li><strong>Phones and tablets:</strong> back up contacts and photos, sign out of Apple ID or Google accounts so activation lock is removed, factory reset, and take out any SIM or microSD card.</li>
+          <li><strong>Printers, scanners and routers:</strong> office multifunction printers often hold an internal drive or memory containing recent scans, address books and Wi-Fi credentials — run the manufacturer’s factory reset before disposal.</li>
+          <li><strong>Removable media:</strong> check every optical drive, SD card slot, USB dongle and docking station before packing machines away.</li>
+        </ul>
+
+        <h2 id="lt2">When to remove or destroy drives</h2>
+        <p>Software resets are not always possible or enough. Consider removing the storage drive before the computer leaves your hands if:</p>
+        <ul>
+          <li><strong>The laptop or desktop will not power on:</strong> a dead screen or motherboard does not erase the hard drive or SSD inside. Remove the drive yourself or ask an IT technician to take it out before sending the chassis for disposal.</li>
+          <li><strong>The machine held confidential or regulated business data:</strong> financial records, client files, HR data or compliance-bound records may require documented erasure or physical shredding under your company’s IT policy.</li>
+          <li><strong>You need a certificate of data destruction:</strong> arrange drive wiping or physical destruction through a specialist IT asset disposal (ITAD) or accredited e-waste provider that issues formal certificates. Pickup Junk Dubai collects the hardware itself — we do not wipe drives or issue data destruction certificates.</li>
+        </ul>
+
+        <h2 id="lt3">Recycling and disposal options in Dubai</h2>
+        <p>Keep computers, laptops and accessories out of household bins and commercial general-waste skips. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Recycling of Waste Electrical and Electronic Equipment</a> (version 1.0, 22 August 2024) note that e-waste contains hazardous substances such as lead and mercury, that batteries present a fire risk and require safe storage, and that priority should be given to reuse or refurbishment early in the process where feasible. The same guidelines require WEEE facility operators to include a methodology for deleting personal data from telecommunications and IT devices, though wiping or removing drives yourself first remains the safest step.</p>
+        <ul>
+          <li><strong>Reuse, resell or donate working machines:</strong> after wiping and unlocking a working laptop or monitor, sell it or donate it to someone who can use it.</li>
+          <li><strong>Retailer trade-in or take-back:</strong> when upgrading a laptop or desktop, ask the store whether it accepts old hardware for trade-in or recycling.</li>
+          <li><strong>Households — Dubai Municipality bulky waste:</strong> eligible residents outside investment, development and free zones can request Dubai Municipality’s free bulky waste service for unwanted household electronics via <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">dm.gov.ae</a> or 800900; see our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection guide</Link>.</li>
+          <li><strong>Businesses — WDS permits and accredited recyclers:</strong> under the 2024 WEEE guidelines, waste transfers follow a recorded duty of care, and businesses disposing of e-waste apply online through Dubai Municipality’s Waste Disposal Service (WDS) at <a href="https://hub.dm.gov.ae/link/service" rel="noopener noreferrer" target="_blank">hub.dm.gov.ae</a> for a disposal permit to send WEEE to a DM-accredited recycler or DM-operated facility, where destruction certificates can be obtained. Accredited operators are published on Dubai Municipality’s <a href="https://www.dm.gov.ae/municipality-business/waste-department-2/" rel="noopener noreferrer" target="_blank">Waste Department information page</a> (updated 22 December 2026).</li>
+        </ul>
+        <p>For the broader rules covering TVs, small appliances and everyday electricals, see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
+
+        <h2 id="lt4">Office IT clear-outs</h2>
+        <p>When clearing multiple laptops, desktops, monitors and printers during an office move, downsize or hardware refresh, run a simple IT handover checklist before booking collection:</p>
+        <ol>
+          <li><strong>Log serial and asset numbers</strong> against your company asset register so decommissioned hardware is accounted for.</li>
+          <li><strong>Unenrol devices from company management:</strong> remove laptops from Mobile Device Management (MDM), Active Directory, Apple Business Manager or Intune, and revoke software licences.</li>
+          <li><strong>Wipe or pull drives consistently</strong> across desktops, laptops, servers and multifunction printers, storing removed drives securely until destroyed.</li>
+          <li><strong>Check for swollen or loose laptop batteries:</strong> keep detached or damaged lithium-ion batteries separate from general electronics and tape exposed terminals; see <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link>.</li>
+          <li><strong>Bundle cables and peripherals neatly</strong> and agree service-lift times with building management; see <Link href="/blog/office-clear-out-without-stopping-work">planning an office clear-out without stopping work</Link>.</li>
+        </ol>
+
+        <h2 id="lt5">What Pickup Junk Dubai collects</h2>
+        <p>Once your devices are wiped or drives are removed, Pickup Junk Dubai collects electronics from homes and offices — including computers, laptops, monitors, TVs and printers — along with office desks, chairs and household clutter. We carry items out from inside your flat, villa or office, from any room and any floor using the building’s service lift, and take everything we collect to authorised waste disposal or recycling facilities.</p>
+        <p>If you also have loose batteries to clear, tell us when you book: loose batteries are handled and transported separately from general junk and taken to authorised facilities for that type of waste. See <Link href="/services/office-clear-outs">office clearance</Link> for commercial IT and furniture clear-outs, or <Link href="/services/appliance-removal">appliance removal</Link> for home electronics and appliances.</p>
+
+        <h2 id="lt6">Common questions</h2>
+        <h3>How do I wipe a laptop before recycling?</h3>
+        <p>Back up your files, sign out of cloud and device-tracking accounts (such as Microsoft, iCloud and Find My), remove any SD cards or USB receivers, and run the operating system’s full factory reset. If the laptop will not start, remove the hard drive or SSD before handing over the machine.</p>
+
+        <h3>Where can I recycle computers in Dubai?</h3>
+        <p>Working computers can be sold or donated after wiping. Residents in covered areas can use Dubai Municipality’s free bulky waste service or retailer take-back schemes, businesses can apply through Dubai Municipality’s Waste Disposal Service to use a DM-accredited WEEE recycler, or you can book a collection service that takes computers to authorised waste disposal or recycling facilities.</p>
+
+        <h3>What should I do if an old laptop won’t turn on?</h3>
+        <p>Do not assume the data is gone — storage drives often remain readable even when a laptop will not power up. Remove the internal drive (or have an IT technician remove it) so you can keep it or send it to a specialist for physical destruction, then dispose of the rest of the laptop as electronic waste.</p>
+
+        <p>Have wiped laptops, desktops, monitors or office IT ready to clear in Dubai? <Link href="/contact">Contact us</Link> with what needs collecting, your building and floor, and we’ll arrange the pickup.</p>
       </>
     ),
   },
