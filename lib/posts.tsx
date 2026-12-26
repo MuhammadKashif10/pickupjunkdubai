@@ -811,7 +811,7 @@ export const posts: Post[] = [
         <h2 id="j6">What you can do before collection</h2>
         <ul>
           <li><strong>Sell or give away</strong> anything that still works or is in good condition.</li>
-          <li><strong>Separate</strong> electronics, metal items and garden green waste from general junk where you can.</li>
+          <li><strong>Separate</strong> electronics, metal items and garden green waste from general junk where you can; for daily household sorting, see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link>.</li>
           <li><strong>Remove</strong> batteries from devices, and wipe personal data from phones and computers.</li>
           <li><strong>Keep hazardous items apart,</strong> such as paint, chemicals and gas cylinders, and ask how they should be handled.</li>
           <li><strong>Ask your collector</strong> where your items will go. A reliable collector can tell you; see <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link>.</li>
@@ -1155,7 +1155,7 @@ export const posts: Post[] = [
         <h2 id="l4">What changes for households</h2>
         <p>For most residents, the changes happen after the bin is emptied, not in the daily routine. What you can do helps the system work:</p>
         <ul>
-          <li><strong>Keep using the bins and recycling options</strong> your building or community provides.</li>
+          <li><strong>Keep using the bins and recycling options</strong> your building or community provides; see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link> for what goes in the green and black bins.</li>
           <li><strong>Reuse first:</strong> sell, give away or donate usable furniture and appliances.</li>
           <li><strong>Separate</strong> electronics, batteries and hazardous items such as paint and chemicals from general waste; see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
           <li><strong>Never dump bulky items:</strong> Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024</a> bans leaving waste anywhere not designated for it. Use Dubai Municipality’s <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">bulky waste service</Link> where it covers you, or a collection.</li>
@@ -1667,7 +1667,7 @@ export const posts: Post[] = [
     body: (
       <>
         <p>Hazardous household waste in Dubai — such as leftover paint, solvents, cleaning chemicals, pesticides, fluorescent bulbs, loose batteries, gas cylinders and asbestos — must never go into general bins, waste chutes or drains. Keep each item sealed in its original container, never mix chemicals together, and arrange separate hazardous-waste handling or return refillable cylinders to the supplier.</p>
-        <p>This guide is for Dubai residents clearing a flat, storeroom, balcony or villa garage who want to know what stays out of ordinary rubbish and how to deal with it safely.</p>
+        <p>This guide is for Dubai residents clearing a flat, storeroom, balcony or <Link href="/blog/garage-clear-out-dubai-villa">villa garage</Link> who want to know what stays out of ordinary rubbish and how to deal with it safely.</p>
 
         <h2 id="hz1">What counts as hazardous household waste</h2>
         <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/22-Technical-Guidelines-on-Hazardous-Waste-Collection-Transport.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Hazardous Waste Collection &amp; Transport</a> (version 1.0, 22 August 2024) define hazardous waste as any waste with properties that are toxic, infectious, corrosive, flammable, oxidising, radioactive, reactive or explosive, where improper handling can harm people, property or the environment.</p>
@@ -2124,6 +2124,159 @@ export const posts: Post[] = [
         <p>Do not assume the data is gone — storage drives often remain readable even when a laptop will not power up. Remove the internal drive (or have an IT technician remove it) so you can keep it or send it to a specialist for physical destruction, then dispose of the rest of the laptop as electronic waste.</p>
 
         <p>Have wiped laptops, desktops, monitors or office IT ready to clear in Dubai? <Link href="/contact">Contact us</Link> with what needs collecting, your building and floor, and we’ll arrange the pickup.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'garage-clear-out-dubai-villa',
+    title: 'Clearing out a villa garage in Dubai',
+    seoTitle: 'Clearing Out a Villa Garage in Dubai',
+    excerpt: 'How to clear out a villa garage in Dubai: sort by zone, what fills garages, items that need separate handling, selling usable gear, and booking collection.',
+    topic: 'home',
+    image: '23',
+    date: '2026-12-26',
+    toc: [
+      { id: 'vg1', label: 'Sort by zone' },
+      { id: 'vg2', label: 'What usually fills Dubai villa garages' },
+      { id: 'vg3', label: 'Items that need separate handling' },
+      { id: 'vg4', label: 'Selling and donating' },
+      { id: 'vg5', label: 'Booking a collection' },
+      { id: 'vg6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To clear out a villa garage in Dubai without getting stuck halfway, work one section at a time: pull items out into four piles (keep, sell or donate, general collection, and separate hazardous handling), keep paint, chemicals and loose batteries apart from general clutter, check your villa community’s gate-access rules, and book a collection once everything unwanted is grouped together.</p>
+        <p>This guide is for Dubai villa residents reclaiming parking or storage space in a single garage, double garage, covered carport or attached utility store.</p>
+
+        <h2 id="vg1">Sort by zone</h2>
+        <p>Emptying an entire double garage into the driveway at once usually ends in heat fatigue and half-sorted boxes going straight back inside. Divide the space into three or four manageable zones — left wall, right wall, rear shelving and overhead racks — and finish one zone before opening the next:</p>
+        <ol>
+          <li><strong>Start early in the morning</strong> during warmer months so you are not sorting in direct midday heat.</li>
+          <li><strong>Mark four clear landing spots:</strong> <em>Keep</em> (returns to shelves), <em>Sell or donate</em> (clean, working items), <em>Collect</em> (broken or unwanted household and garden items), and <em>Separate handling</em> (paint, chemicals, loose batteries or anything you need to check first).</li>
+          <li><strong>Check what heat and dust have ruined:</strong> summer temperatures in uncooled villa garages dry out rubber seals, warp cardboard cartons, rust unused tools and degrade old plastic chairs — test items before deciding to keep them.</li>
+          <li><strong>Put kept items back neatly</strong> in lidded plastic crates off the floor before moving to the next zone.</li>
+        </ol>
+
+        <h2 id="vg2">What usually fills Dubai villa garages</h2>
+        <p>Most Dubai villa garages collect the same mix of household, outdoor and renovation leftovers over a few years:</p>
+        <ul>
+          <li><strong>Unpacked moving boxes and luggage:</strong> old cartons, worn suitcases, seasonal decorations and spare kitchenware.</li>
+          <li><strong>Spare furniture and mattresses:</strong> extra bed frames, old sofas, shelving units and flat-packed pieces waiting for a room that never needed them.</li>
+          <li><strong>Outdoor and garden gear:</strong> faded patio chairs, broken parasols, empty plant pots, old barbecues, hoses and garden tools.</li>
+          <li><strong>Sports and kids’ items:</strong> outgrown bicycles, scooters, camping chairs, coolers and toys.</li>
+          <li><strong>Appliances and electronics:</strong> a second fridge or freezer, broken water dispensers, vacuum cleaners, old printers and tangled cables.</li>
+          <li><strong>Leftover renovation materials:</strong> spare boxes of floor tiles, timber offcuts, broken fixtures and old paint tins tucked behind shelves.</li>
+        </ul>
+
+        <h2 id="vg3">Items that need separate handling</h2>
+        <p>Garages often hold hazardous household materials that must never go into a domestic bin or a mixed junk load. Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/22-Technical-Guidelines-on-Hazardous-Waste-Collection-Transport.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Hazardous Waste Collection &amp; Transport</a> (version 1.0, 22 August 2024) warn against mixing incompatible chemicals or flushing hazardous liquids into drains or sewers. Set these aside cleanly:</p>
+        <ul>
+          <li><strong>Paint tins, thinners, adhesives, pool and garden chemicals:</strong> keep sealed in their original labelled containers, upright in a tray or tub. Pickup Junk Dubai collects paint and chemicals, handling and transporting them separately from general junk to authorised facilities for that type of waste.</li>
+          <li><strong>Loose batteries and power tool packs:</strong> store detached household cells, rechargeable packs and vehicle batteries apart from metal tools so terminals cannot short-circuit. Pickup Junk Dubai collects loose batteries separately; see <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link>.</li>
+          <li><strong>Gas cylinders and old car tyres:</strong> gas cylinders and tyres are not confirmed as part of our standard collection — <strong>ask us first</strong> before booking. Refillable LPG cooking or barbecue cylinders can usually be returned to your gas supplier, and tyre shops often take old tyres when fitting replacements.</li>
+          <li><strong>Suspected asbestos sheets or legacy insulation:</strong> leave undisturbed and have them removed and sealed by an approved specialist before arranging collection.</li>
+        </ul>
+        <p>For full safe-storage and disposal guidance, read <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai: what not to put out</Link>.</p>
+
+        <h2 id="vg4">Selling and donating</h2>
+        <p>Before booking a collection, pull out items that still work and have real resale or reuse value — bicycles, good patio furniture, shelving, working second fridges and sports gear:</p>
+        <ul>
+          <li><strong>Sell or offer locally first:</strong> villa community noticeboards and neighbourhood groups are often the quickest way to pass on bulky bikes, kids’ gear or outdoor furniture without long travel.</li>
+          <li><strong>Set a firm cut-off date:</strong> if an item has not been collected by your deadline, move it to the collection pile so it does not sit in the garage for another year.</li>
+          <li><strong>Wipe electronics before passing them on:</strong> see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link> for devices and <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> for reuse and donation routes.</li>
+        </ul>
+
+        <h2 id="vg5">Booking a collection</h2>
+        <p>When your unwanted items are grouped, check whether your villa community requires a visitor or vehicle gate pass for collection vehicles, and keep the driveway clear on collection day (see <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>).</p>
+        <p>Pickup Junk Dubai collects household clutter, old furniture, appliances, electronics, balcony and garden items, garden green waste, and renovation debris from inside your villa, garage, garden or roof — you do not need to drag heavy items out to the street. Paint, chemicals and loose batteries are handled and transported separately from general junk, and everything we collect goes to authorised waste disposal or recycling facilities.</p>
+        <p>See <Link href="/services/household-junk">household junk removal</Link> for boxes and stored clutter, <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link> for outdoor furniture and pots, or <Link href="/services/garden-waste-removal">garden waste removal</Link> if you are clearing cuttings and palm fronds at the same time.</p>
+
+        <h2 id="vg6">Common questions</h2>
+        <h3>How do I clear a garage quickly?</h3>
+        <p>Work in one zone at a time rather than emptying the whole garage at once, sort straight into four clear piles (keep, sell or donate, collect, and separate hazardous items), set a short deadline for selling usable gear, and book one collection to take the remaining clutter in a single visit.</p>
+
+        <h3>What can’t go in a general junk load from a garage?</h3>
+        <p>Paint, solvents, pool or garden chemicals, vehicle fluids, loose batteries, gas cylinders and suspected asbestos must stay out of mixed general loads. Pickup Junk Dubai collects paint and chemicals, loose batteries and asbestos separately from general junk; for gas cylinders or old tyres, ask us first.</p>
+
+        <h3>Do I need to move garage items out to the driveway first?</h3>
+        <p>No. We carry items out from wherever they are — inside the villa, garage, storeroom, garden or roof — and arrange vehicle access with you for your community.</p>
+
+        <p>Ready to reclaim your villa garage in Dubai? <Link href="/contact">Book a pickup</Link> and tell us your community, villa number and roughly what needs to go.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'waste-segregation-at-home-dubai',
+    title: 'Waste segregation at home in Dubai',
+    seoTitle: 'Waste Segregation at Home in Dubai',
+    excerpt: 'How waste segregation at home works in Dubai: Dubai Municipality’s two-bin rollout, green and black bin rules, what goes in neither bin, and bulky items.',
+    topic: 'home',
+    image: '24',
+    date: '2026-12-26',
+    toc: [
+      { id: 'ws1', label: 'What is changing in Dubai' },
+      { id: 'ws2', label: 'How to separate at home' },
+      { id: 'ws3', label: 'What goes in neither bin' },
+      { id: 'ws4', label: 'Bulky and special items' },
+      { id: 'ws5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Waste segregation at home in Dubai means separating clean, dry recyclables (green bin or clear bag) from general and food waste (black bin or black bag), while keeping hazardous items, electronics, batteries and bulky furniture out of domestic bins altogether. In December 2026, Dubai Municipality announced an expansion across 67 residential areas distributing separate black and green doorstep bins to replace shared communal containers.</p>
+        <p>This guide explains the current Dubai Municipality colour system, how to set up simple sorting in a flat or villa, and where to send items that belong in neither bin.</p>
+
+        <h2 id="ws1">What is changing in Dubai</h2>
+        <p>Dubai Municipality is moving residential neighbourhoods toward sorting at source under the Dubai Integrated Waste Management Strategy 2041. In its <a href="https://www.dm.gov.ae/%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%AA%D8%B9%D9%87%D9%8A%D8%AF-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D9%8A%D8%A7%D8%AA-%D9%84/" rel="noopener noreferrer" target="_blank">16 December 2026 announcement</a> (last modified 24 December 2026), Dubai Municipality confirmed a phased plan extending to 2028 across 67 residential areas — operated by Dulsco in 34 areas and Imdaad in 33 areas.</p>
+        <p>Under that operational plan, Dubai Municipality will distribute 105,861 containers directly to residential units within the designated areas: 53,101 black containers for organic and general waste, and 52,760 green containers for recyclable materials. The doorstep system replaces traditional communal waste containers and uses container RFID tags or QR codes to track collections. Because apartment towers and private master communities operate their own bin rooms or chutes, check with your building or community management to see which bins are currently provided at your address.</p>
+        <p>The move sits alongside Dubai’s wider landfill-diversion programme; see <Link href="/blog/dubai-landfill-closure-2027">Dubai’s landfill closures by 2027</Link> for the broader context.</p>
+
+        <h2 id="ws2">How to separate at home</h2>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" rel="noopener noreferrer" target="_blank">Waste Segregation Guide</a> (December 2024) sets out the standard bin colour codes — green for dry mixed recyclables, black for non-recyclable general waste, and brown for organic waste where provided (where no brown bin is provided, organic and food waste go in the black bin). Where waste bags are used, the guide specifies at least two bags: a black bag for general waste and a clear bag for recyclable materials.</p>
+
+        <table>
+          <thead>
+            <tr><th scope="col">Stream</th><th scope="col">Bin or bag</th><th scope="col">Examples from Dubai Municipality’s guide</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Dry mixed recyclables</td><td>Green bin or clear bag</td><td>Clean paper, newspapers, magazines, envelopes, flattened cardboard, cereal boxes, rinsed milk and juice cartons, plastic water, milk, shampoo and detergent bottles, rinsed food tubs and trays, metal cans, foil trays, glass bottles and jars</td></tr>
+            <tr><td>General and food waste</td><td>Black bin or black bag (brown bin for organics where provided)</td><td>Food scraps, used tissues and paper towels, greasy or plastic-coated takeaway cartons, paper cups and plates, laminated food or coffee pouches, Styrofoam and polystyrene cups or packing foam, crisp packets, plastic toys, toothpaste tubes, ceramics and broken drinking glasses</td></tr>
+            <tr><td>Neither bin (separate route)</td><td>Keep apart from domestic bins</td><td>Batteries, e-waste, fluorescent bulbs, paint, solvents, pesticides, aerosol cans, gas cylinders, vehicle oils, expired medicines, bulky furniture and renovation debris</td></tr>
+          </tbody>
+        </table>
+
+        <p>Four practical habits from Dubai Municipality’s 2024 guide keep recyclables from being rejected due to contamination:</p>
+        <ul>
+          <li><strong>Empty and rinse first:</strong> rinse drink cartons, cans, jars and plastic bottles before putting them in the green bin; replace bottle lids and crush bottles if possible.</li>
+          <li><strong>Keep dry recyclables dry:</strong> food residue or liquid leaking onto paper and cardboard spoils the whole batch.</li>
+          <li><strong>Flatten cardboard and remove plastic film:</strong> remove food scraps from boxes, and strip plastic wrapping or staples from magazines and newspapers.</li>
+          <li><strong>Empty general waste often in summer heat:</strong> keep food and wet kitchen waste in a tied black bag and take it out regularly so odours and pests do not build up.</li>
+        </ul>
+
+        <h2 id="ws3">What goes in neither bin</h2>
+        <p>Some everyday items should never enter either the green recycling bin or the black general-waste bin. Section 04 of Dubai Municipality’s December 2024 Waste Segregation Guide directs residents to dedicated drop-off points or approved specialist channels for these streams:</p>
+        <ul>
+          <li><strong>Electronic waste, batteries and lamps:</strong> small electronics, used batteries and lamps can be taken to Dubai Municipality’s Smart Sustainability Oasis centres (the 2024 guide lists centres including Al Twar Center, Quranic Garden in Al Khawaneej, Mirdif Park and Nadd Al Hamar Park) or handled through an approved e-waste processor. See <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link> and <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
+          <li><strong>Paint, solvents, pesticides and household chemicals:</strong> never put chemical containers or liquid paint into household bins or drains; use separate hazardous-waste handling. See <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+          <li><strong>Pressurised cylinders and aerosols:</strong> LPG cooking gas cylinders, camping canisters and fire extinguishers must stay out of domestic bins; return refillable cylinders to your gas supplier.</li>
+          <li><strong>Clothing and textiles:</strong> clean unwanted clothes can be donated or placed in textile banks or Smart Sustainability Oasis centres.</li>
+        </ul>
+
+        <h2 id="ws4">Bulky and special items</h2>
+        <p>Old sofas, mattresses, fridges, washing machines, boxes of storeroom clutter and leftover renovation materials do not belong in domestic bins or apartment waste chutes — and leaving waste in undesignated areas is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>.</p>
+        <p>For eligible residential areas, Dubai Municipality’s December 2024 guide directs residents to the free Bulky Waste Collection Program via 800900 or <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">dm.gov.ae</a> for unwanted household furniture and white goods (outside investment, development and free zones); see our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection guide</Link>.</p>
+        <p>When you have bulky furniture, appliances, electronics, household clutter, garden green waste or renovation debris to clear from inside a flat or villa, Pickup Junk Dubai collects from any room and any floor using the building’s service lift and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals, loose batteries and asbestos are handled and transported separately from general junk. Read about our <Link href="/">junk removal and collection in Dubai</Link>, browse all <Link href="/services">services</Link>, or see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>.</p>
+
+        <h2 id="ws5">Common questions</h2>
+        <h3>Is Dubai introducing two bins per home?</h3>
+        <p>Yes, in designated residential areas. On 16 December 2026, Dubai Municipality announced a phased rollout through 2028 across 67 residential areas providing 105,861 doorstep containers — 53,101 black containers for organic and general waste and 52,760 green containers for recyclables — to replace shared communal containers.</p>
+
+        <h3>What goes in the green bin in Dubai?</h3>
+        <p>Clean, dry mixed recyclables: paper, newspapers, magazines, flattened clean cardboard, rinsed milk and juice cartons, rinsed plastic water/milk/detergent bottles and food tubs, metal drink and food cans, foil trays, and rinsed glass bottles and jars. Keep food scraps, tissues, greasy cartons, Styrofoam, batteries and chemicals out of the green bin.</p>
+
+        <h3>Where do batteries, electronics and bulky furniture go?</h3>
+        <p>Keep them out of both domestic bins. Small electronics, batteries and lamps can go to Dubai Municipality Smart Sustainability Oasis centres or approved e-waste channels; eligible households can request Dubai Municipality’s free bulky waste service on 800900; or you can book a private collection that handles loose batteries separately and takes items to authorised facilities.</p>
+
+        <p>Have bulky furniture, appliances, clutter or separated items that won’t fit your household bins? <Link href="/contact">Arrange a collection</Link> and tell us what needs to go and where you are in Dubai.</p>
       </>
     ),
   },

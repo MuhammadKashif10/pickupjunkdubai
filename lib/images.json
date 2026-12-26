@@ -130,5 +130,17 @@
     "width": 1200,
     "height": 896,
     "alt": "Two closed laptops, a desktop monitor, coiled cables, a removed hard drive and a screwdriver on an office desk"
+  },
+  "23": {
+    "src": "/images/23-blog-villa-garage-clear-out.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "Cardboard boxes, metal shelving, folded wooden chairs, a bicycle and sealed paint tins neatly sorted inside a Dubai villa garage"
+  },
+  "24": {
+    "src": "/images/24-blog-waste-segregation-home.webp",
+    "width": 1200,
+    "height": 896,
+    "alt": "A matte black general waste bin and green recycling bin beside tied cardboard, clean glass jars and rinsed plastic bottles"
   }
 }

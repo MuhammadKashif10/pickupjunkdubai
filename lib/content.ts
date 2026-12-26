@@ -148,6 +148,7 @@ export const services: Service[] = [
       { before: 'Fridges, washing machines and other large appliances: see ', href: '/services/appliance-removal', anchor: 'appliance removal', after: '.' },
       { before: 'Not sure what to keep? Our ', href: '/blog/moving-out-room-by-room-guide', anchor: 'room-by-room decluttering guide', after: ' works for any clear-out, not only a move.' },
       { before: 'Renovating soon? Read ', href: '/blog/clear-the-space-before-a-renovation', anchor: 'how to clear a room before a renovation', after: '.' },
+      { before: 'Reclaiming space in a villa? Follow our guide to ', href: '/blog/garage-clear-out-dubai-villa', anchor: 'clearing out a villa garage in Dubai', after: '.' },
     ],
   },
   {
@@ -253,6 +254,7 @@ export const services: Service[] = [
     faq: serviceFaq('balcony and garden items'),
     related: [
       { before: 'Cuttings, branches, palm fronds or grass? See ', href: '/services/garden-waste-removal', anchor: 'garden waste removal', after: '.' },
+      { before: 'Clearing outdoor gear and clutter from a villa? Read ', href: '/blog/garage-clear-out-dubai-villa', anchor: 'clearing out a villa garage in Dubai', after: '.' },
     ],
   },
   {

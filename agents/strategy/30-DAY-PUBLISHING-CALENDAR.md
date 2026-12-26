@@ -1215,7 +1215,7 @@
 
 #### 22B · A8 — Clearing Out a Villa Garage in Dubai
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 26 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/garage-clear-out-dubai-villa`
 - **Primary keyword:** garage clear out dubai [S]
 - **Secondary keywords:** villa storage clear out [S]
@@ -1243,7 +1243,7 @@
 
 #### 23A · C8 — Waste Segregation at Home in Dubai
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Written 26 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/waste-segregation-at-home-dubai`
 - **Primary keyword:** waste segregation at home dubai [S]
 - **Secondary keywords:** dubai two bins per home [S] · green bin dubai [SERP]
