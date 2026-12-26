@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-26 — Day 22B & 23A articles: A8 villa garage clear-out, C8 waste segregation at home in Dubai (E10 blocked)  (pushed: yes, owner go-ahead in chat)
+### 2026-12-26 — Day 22B & 23A articles: A8 villa garage clear-out, C8 waste segregation at home in Dubai (E10 blocked)  (`62077ac`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 21B · B5 (25 Dec 2026), next in day order: **22A · E10** stays skipped (blocked with the debris cluster since 7 Dec 2026); **22B · A8** is ready (paint/chemicals and loose batteries confirmed 22 Dec 2026; tyres and gas cylinders marked "ask us first"); **23A · C8** is ready (current official Dubai Municipality residential two-bin rollout and Waste Segregation Guide verified today). Published **A8** and **C8**.
 - **Published:** `/blog/garage-clear-out-dubai-villa` (A8) and `/blog/waste-segregation-at-home-dubai` (C8), both with `date: 2026-12-26`.
@@ -25,7 +25,7 @@
 - **Images:** two new generated 1200×896 WebP cover photos added to `public/images/` and `lib/images.json` (`23-blog-villa-garage-clear-out.webp` 51.1 KB, `24-blog-waste-segregation-home.webp` 45.4 KB) with descriptive alt text and no embedded text.
 - **Links:** Out: A8 → `/services/household-junk`, `/services/balcony-and-garden-junk`, `/services/garden-waste-removal`, C6, C7, C5, furniture guide, A11, `/contact`, DMHAZ (link to planned A9 waits until live); C8 → `/`, `/services`, C9, C6, C5, C7, B2, A5, `/contact`, official DM sources (links to planned B3, C11, B11 wait until live). In: C7, `household-junk` `related` and `balcony-and-garden-junk` `related` → A8; A5 and C9 → C8; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (80 pages); local server (3456, stopped afterwards): all routes 200, one H1, canonical, no robots restriction, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 51 internal links / 0 broken; sitemap 51 URLs incl. both; `/llms.txt` lists both; banned-terms scan clean; Playwright at 390 and 1366 px across `/`, `/blog`, A8 and C8 (incl. C8 three-column bin table after fixing slash-joined mobile wrapping): 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
-- **Live check:** pending deploy verification.
+- **Live check (26 Dec 2026, ~48 seconds after push of `62077ac`):** both article URLs and both WebP cover images return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 51 URLs.
 
 ### 2026-12-25 — Day 21A & 21B articles: D7 post-renovation checklist, B5 secure laptop and computer disposal (C4, A4 blocked)  (`09b67cb`, pushed: yes, owner go-ahead in chat)
 
