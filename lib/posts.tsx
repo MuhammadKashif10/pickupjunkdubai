@@ -61,7 +61,7 @@ export const posts: Post[] = [
         <h3>Living room</h3>
         <p>Measure your new space before deciding on large furniture. A sofa that doesn’t fit the new room is better left behind.</p>
         <h3>Storeroom and balcony</h3>
-        <p>Boxes you never unpacked last time are a good sign of what you can let go of now.</p>
+        <p>Boxes you never unpacked last time are a good sign of what you can let go of now. See our <Link href="/blog/time-to-clear-your-storeroom">storeroom declutter checklist</Link> if the storeroom is packed to the door.</p>
         <h2 id="s4">Arrange the collection early</h2>
         <p>Once you know what’s going, get in touch so the collection can be arranged around your move — not squeezed in at the last minute.</p>
         <p>Our <Link href="/services/moving-clear-outs">moving-out house clearance</Link> covers the furniture, appliances and boxes that aren’t coming with you.</p>
@@ -1422,10 +1422,76 @@ export const posts: Post[] = [
   {
     slug: 'time-to-clear-your-storeroom',
     title: 'Five signs it’s time to clear your storeroom',
-    excerpt: 'If you can’t get to the thing you need, start here.',
+    seoTitle: 'Storeroom Declutter Checklist: 5 Signs',
+    excerpt: 'A practical storeroom declutter checklist for Dubai flats and villas: five signs it is full, a one-afternoon plan, sorting rules, and booking collection.',
     topic: 'home',
     image: '08',
-    date: null,
+    date: '2026-12-27',
+    toc: [
+      { id: 'sr1', label: 'Five signs your storeroom needs clearing' },
+      { id: 'sr2', label: 'A one-afternoon declutter plan' },
+      { id: 'sr3', label: 'Keep, donate or dispose' },
+      { id: 'sr4', label: 'Getting unwanted items collected' },
+      { id: 'sr5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>If you cannot reach the back shelf of your storeroom without shifting three stacks of boxes, it is time to clear it out. Work through one shelf at a time over a single afternoon, sort everything into keep, donate or sell, general collection, and separate hazardous items, wipe the shelves before reloading only what fits, and book a collection for the unwanted clutter.</p>
+        <p>This storeroom declutter checklist is for Dubai apartment and villa residents turning an overcrowded utility room, maid’s room or storage cupboard back into usable space.</p>
+
+        <h2 id="sr1">Five signs your storeroom needs clearing</h2>
+
+        <h3>1. You cannot reach what is at the back</h3>
+        <p>When fetching a suitcase, folding chair or spare fan means unloading half the room into the hallway first, the storeroom has stopped working as storage and started acting as a dead-end cupboard.</p>
+
+        <h3>2. Unpacked boxes from your last move are still sealed</h3>
+        <p>If tape-sealed moving cartons have sat untouched for a year or more, you have already proved you do not need what is inside. Open each box once, rescue any documents or keepsakes, and clear the rest.</p>
+
+        <h3>3. You keep buying duplicates</h3>
+        <p>Buying a second iron, extra extension leads, new luggage scales or duplicate kitchenware because you cannot see what is already on the shelf is a clear sign the room needs a reset.</p>
+
+        <h3>4. Broken appliances and empty cartons outnumber usable items</h3>
+        <p>Empty TV boxes kept “just in case”, old lamps, tangled chargers, cracked suitcases and appliances waiting to be repaired quietly eat up most of an apartment storeroom’s floor area.</p>
+
+        <h3>5. The door barely closes or clutter is spilling out</h3>
+        <p>When bags start migrating onto the balcony, behind bedroom doors or into the hallway because the storeroom is packed floor to ceiling, a single afternoon clear-out saves space across the whole flat.</p>
+
+        <h2 id="sr2">A one-afternoon declutter plan</h2>
+        <p>Most apartment storerooms can be cleared in two to three hours if you work in a fixed sequence rather than pulling random bags out:</p>
+        <ol>
+          <li><strong>Clear a landing zone outside the door:</strong> lay down a sheet or clear a strip of hallway so you have room to sort without blocking entrances.</li>
+          <li><strong>Empty one section at a time:</strong> start with the floor, then work top shelf to bottom shelf so dust falls onto empty surfaces.</li>
+          <li><strong>Check every box and bag:</strong> look for passports, warranty folders, spare keys, photos and electronics with personal data before anything enters a disposal pile.</li>
+          <li><strong>Wipe and reset the shelves before loading back:</strong> clean shelves while they are bare, place heavy or seasonal items (suitcases, spare bedding) on the highest or lowest shelves, and keep everyday items in clear labelled tubs at eye level.</li>
+        </ol>
+
+        <h2 id="sr3">Keep, donate or dispose</h2>
+        <p>Sort every item into four straightforward groups as soon as you lift it off the shelf:</p>
+        <ul>
+          <li><strong>Keep:</strong> things you use regularly or genuinely need for the coming year, and that fit neatly back on the shelves without blocking floor access.</li>
+          <li><strong>Sell or donate:</strong> clean clothes, working small appliances, usable luggage, books and household goods; set a short deadline to pass them on so they do not drift back into the room.</li>
+          <li><strong>Separate hazardous items:</strong> leftover paint tins, cleaning chemicals, pesticides, aerosols and loose batteries must stay out of general rubbish and mixed bags; see <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link> and <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link>.</li>
+          <li><strong>Collect and dispose:</strong> broken lamps, worn rugs, old toys, damaged suitcases, empty cartons, small furniture and unwanted electronics. Wipe personal data from old phones, tablets or laptops first; see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
+        </ul>
+
+        <h2 id="sr4">Getting unwanted items collected</h2>
+        <p>Once your unwanted pile is grouped near the storeroom door or in one room, check your building’s rules on service lifts and collection hours before booking (see <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>).</p>
+        <p>Pickup Junk Dubai collects household junk — including boxes of clutter, toys, lamps, kitchenware, rugs, suitcases, small furniture and storeroom leftovers — as well as appliances and electronics from inside your flat or villa, from any room and any floor using the building’s service lift. Paint, chemicals and loose batteries are handled and transported separately from general junk, and everything we collect goes to authorised waste disposal or recycling facilities.</p>
+        <p>See <Link href="/services/household-junk">household junk removal</Link> for what we take. Decluttering ahead of a move? Follow our <Link href="/blog/moving-out-room-by-room-guide">room-by-room guide to deciding what to keep</Link>. Clearing a villa garage as well? Read <Link href="/blog/garage-clear-out-dubai-villa">clearing out a villa garage in Dubai</Link>.</p>
+
+        <h2 id="sr5">Common questions</h2>
+        <h3>How do I declutter a storeroom?</h3>
+        <p>Clear a sorting space outside the door, empty one shelf or floor stack at a time, check boxes for documents or valuables, sort straight into keep, sell or donate, separate hazardous items and collection piles, then reload only what fits cleanly back on the shelves.</p>
+
+        <h3>What should I throw away first from a storeroom?</h3>
+        <p>Start with the easiest wins: flattened empty appliance cartons, expired household products, broken lamps or small appliances, torn suitcases, duplicate cables and boxes you have not opened since your last move.</p>
+
+        <h3>Do I need to carry storeroom clutter to the lobby for collection?</h3>
+        <p>No. Pickup Junk Dubai carries items out from inside your home — from any room and any floor, including high-rise apartments, using the building’s service lift.</p>
+
+        <p>Ready to clear your storeroom in Dubai? <Link href="/contact">Book a pickup</Link> and tell us what needs to go, your building and which floor you’re on.</p>
+      </>
+    ),
   },
   {
     slug: 'movers-or-junk-removal-who-takes-leftovers-dubai',
@@ -1802,7 +1868,7 @@ export const posts: Post[] = [
         <h3>Can an office use a one-off junk collection instead of a waste contract?</h3>
         <p>For everyday office rubbish, your building’s contracted waste collection handles the daily bins. When you replace desks, chairs, filing cabinets, monitors or printers — or clear an office at the end of a lease — a one-off office clearance handles those bulky items without changing your daily bin contract.</p>
 
-        <p>Need a one-off clear-out for a home, office or storage unit? See our guide to <Link href="/blog/how-to-clear-a-warehouse-dubai">clearing a warehouse or storage unit</Link>, read about <Link href="/">junk removal and collection in Dubai</Link>, or <Link href="/contact">contact us</Link> and tell us what needs to go.</p>
+        <p>Need a one-off clear-out for a home, office, shop or storage unit? See our guides to <Link href="/blog/how-to-clear-a-warehouse-dubai">clearing a warehouse or storage unit</Link> and <Link href="/blog/closing-a-shop-clearing-fixtures-dubai">closing a shop in Dubai</Link>, read about <Link href="/">junk removal and collection in Dubai</Link>, or <Link href="/contact">contact us</Link> and tell us what needs to go.</p>
       </>
     ),
   },
@@ -1944,7 +2010,7 @@ export const posts: Post[] = [
           <li><strong>Fixed or bolted industrial racking:</strong> have heavy pallet racking or wall-anchored structures dismantled safely by a specialist or contractor before booking removal, and stack beams and uprights neatly off the floor.</li>
           <li><strong>Freestanding shelving and office furniture:</strong> loose shelving units, desks, chairs, filing cabinets, meeting tables and partitions can be listed directly for collection.</li>
         </ul>
-        <p>If your warehouse includes an active office area that must stay open during the clear-out, see <Link href="/blog/office-clear-out-without-stopping-work">planning an office clear-out without stopping work</Link>.</p>
+        <p>If your warehouse includes an active office area that must stay open during the clear-out, see <Link href="/blog/office-clear-out-without-stopping-work">planning an office clear-out without stopping work</Link>. Closing a retail unit instead? Read <Link href="/blog/closing-a-shop-clearing-fixtures-dubai">closing a shop in Dubai: clearing fixtures and stock</Link>.</p>
 
         <h2 id="wh4">Lease-end obligations and site access</h2>
         <p>Commercial warehouses, industrial zones and self-storage facilities in Dubai each set their own handover and security rules. Check your tenancy contract and contact facility or zone management well ahead of your exit date to confirm:</p>
@@ -2189,7 +2255,7 @@ export const posts: Post[] = [
         <h2 id="vg5">Booking a collection</h2>
         <p>When your unwanted items are grouped, check whether your villa community requires a visitor or vehicle gate pass for collection vehicles, and keep the driveway clear on collection day (see <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>).</p>
         <p>Pickup Junk Dubai collects household clutter, old furniture, appliances, electronics, balcony and garden items, garden green waste, and renovation debris from inside your villa, garage, garden or roof — you do not need to drag heavy items out to the street. Paint, chemicals and loose batteries are handled and transported separately from general junk, and everything we collect goes to authorised waste disposal or recycling facilities.</p>
-        <p>See <Link href="/services/household-junk">household junk removal</Link> for boxes and stored clutter, <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link> for outdoor furniture and pots, or <Link href="/services/garden-waste-removal">garden waste removal</Link> if you are clearing cuttings and palm fronds at the same time.</p>
+        <p>See <Link href="/services/household-junk">household junk removal</Link> for boxes and stored clutter, <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link> for outdoor furniture and pots, or <Link href="/services/garden-waste-removal">garden waste removal</Link> if you are clearing cuttings and palm fronds at the same time. Tackling an indoor storeroom next? Follow our <Link href="/blog/time-to-clear-your-storeroom">storeroom declutter checklist</Link>.</p>
 
         <h2 id="vg6">Common questions</h2>
         <h3>How do I clear a garage quickly?</h3>
@@ -2277,6 +2343,79 @@ export const posts: Post[] = [
         <p>Keep them out of both domestic bins. Small electronics, batteries and lamps can go to Dubai Municipality Smart Sustainability Oasis centres or approved e-waste channels; eligible households can request Dubai Municipality’s free bulky waste service on 800900; or you can book a private collection that handles loose batteries separately and takes items to authorised facilities.</p>
 
         <p>Have bulky furniture, appliances, clutter or separated items that won’t fit your household bins? <Link href="/contact">Arrange a collection</Link> and tell us what needs to go and where you are in Dubai.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'closing-a-shop-clearing-fixtures-dubai',
+    title: 'Closing a shop in Dubai: clearing fixtures and stock',
+    seoTitle: 'Shop Closure Clearance Guide for Dubai',
+    excerpt: 'How to plan a shop closure clearance in Dubai: lease reinstatement checks, selling stock and fixtures, clear-out vs strip-out, waste rules, and timeline.',
+    topic: 'office',
+    image: '25',
+    date: '2026-12-27',
+    toc: [
+      { id: 'sc1', label: 'Check your lease and reinstatement terms' },
+      { id: 'sc2', label: 'Sell, return or donate stock and fixtures' },
+      { id: 'sc3', label: 'Clear-out vs strip-out' },
+      { id: 'sc4', label: 'Waste rules for commercial premises' },
+      { id: 'sc5', label: 'Shop closure timeline' },
+      { id: 'sc6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To manage a shop closure clearance in Dubai without missing your lease handover date, start by checking your tenancy contract’s reinstatement clause, get landlord or mall handover rules in writing, clear stock and reusable fixtures early, separate loose clear-out items from structural strip-out works, and book collection well before your final inspection.</p>
+        <p>This guide is for Dubai retail owners, salon or café operators and store managers closing or relocating a street-front shop, community retail unit or mall store.</p>
+
+        <h2 id="sc1">Check your lease and reinstatement terms</h2>
+        <p>Before touching shelving, partitions or signage, confirm exactly what condition the unit must be returned in:</p>
+        <ul>
+          <li><strong>Reinstatement clause:</strong> check whether your lease requires returning the unit to bare shell-and-core, keeping landlord-supplied finishes, or handing over as-is, and ask the landlord or mall management for the handover specification in writing.</li>
+          <li><strong>Shopfront signage:</strong> confirm who handles sign removal and whether any advertising or signage permit needs cancelling with the issuing authority. Illuminated or elevated shopfront signs involve live electrical wiring and work at height — have an electrician isolate the supply and a sign contractor take the sign down safely.</li>
+          <li><strong>Access, hours and NOCs:</strong> malls, mixed-use podiums and commercial buildings usually restrict retail move-outs to specific overnight or off-peak hours and require advance NOCs, loading-dock bookings and vehicle registration.</li>
+          <li><strong>Utilities and accounts:</strong> plan final meter readings and disconnections for electricity, water, chiller and telecom lines after lighting and lifts are no longer needed for the clear-out.</li>
+        </ul>
+
+        <h2 id="sc2">Sell, return or donate stock and fixtures</h2>
+        <p>Emptying merchandise first makes inspecting fixtures and walls far easier:</p>
+        <ul>
+          <li><strong>Run a closing sale or return stock early:</strong> check whether suppliers accept unopened cartons or consignment goods, and clear remaining merchandise before your final fortnight.</li>
+          <li><strong>Resell or transfer loose retail fixtures:</strong> freestanding display racks, clothing rails, gondolas, mannequins, cash counters, mirrors, back-office desks, chairs and working display chillers often hold resale value for other retailers if listed early.</li>
+          <li><strong>Wipe POS and back-office IT before disposal:</strong> point-of-sale terminals, card readers, receipt printers, CCTV recorders, routers and office computers can hold customer and company data; back up what you need and reset or remove storage drives first (see <Link href="/blog/dispose-old-laptops-and-computers-securely-dubai">how to dispose of old laptops and computers securely</Link>).</li>
+          <li><strong>Set aside hazardous back-room items:</strong> cleaning chemicals, leftover paints, aerosols, fluorescent tubes and loose batteries must stay out of general rubbish; see <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+        </ul>
+
+        <h2 id="sc3">Clear-out vs strip-out</h2>
+        <p>Retail handovers often mix two different jobs. Separating them early avoids delays and unexpected contractor costs:</p>
+        <ul>
+          <li><strong>Shop clear-out (loose contents):</strong> leftover stock, packaging cartons, freestanding shelving, clothing rails, display stands, counters, desks, chairs, filing cabinets, stockroom racking that has been unbolted, and wiped computers or printers.</li>
+          <li><strong>Shop strip-out (structural fit-out removal):</strong> removing fixed gypsum partitions, false ceilings, flooring, tiled wet areas, built-in joinery, HVAC ductwork, plumbing or electrical wiring. Structural strip-outs normally require landlord or mall approvals and a specialist fit-out or demolition contractor.</li>
+        </ul>
+        <p>If bolted display racking, wall-anchored shelving or hardwired counters need to come out, arrange for a contractor or technician to disconnect and dismantle them safely before booking loose collection.</p>
+
+        <h2 id="sc4">Waste rules for commercial premises</h2>
+        <p>Commercial premises in Dubai are subject to strict waste handling rules. Under Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/24-Technical-Guidelines-on-Transport-of-Garbage-Trucks-Activity.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Transport of Garbage Trucks Activity</a> (version 1.0, 22 August 2024), commercial properties use written waste contracts with licensed companies for routine bin collections, and Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Construction &amp; Demolition Waste Collection and Transportation</a> (version 1.0, 22 August 2024) set out recorded Duty of Care transfers and licensed transport to approved facilities for fit-out and demolition debris.</p>
+        <p>If your closure generates heavy strip-out rubble, large volumes of commercial e-waste or trade waste requiring Dubai Municipality disposal permits or destruction certificates, check the published lists of permitted waste companies and accredited recyclers on Dubai Municipality’s <a href="https://www.dm.gov.ae/municipality-business/waste-department-2/" rel="noopener noreferrer" target="_blank">Waste Department page</a> (updated 22 December 2026) or call 800900. Dumping waste in undesignated areas is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>. For the difference between an ongoing waste contract and a one-off clear-out, read <Link href="/blog/waste-collection-company-or-junk-removal-dubai">waste collection company or junk removal service</Link>.</p>
+
+        <h2 id="sc5">Shop closure timeline</h2>
+        <ol>
+          <li><strong>Four to six weeks before handover:</strong> review your lease reinstatement clause, request the landlord or mall handover checklist, confirm signage permit cancellation steps, and start clearing stock.</li>
+          <li><strong>Two to three weeks before handover:</strong> list usable fixtures and equipment for sale, book an electrician/sign contractor for fixed signage and any fit-out contractor needed for structural strip-out, and request mall loading-dock or building NOCs.</li>
+          <li><strong>Final week:</strong> wipe and pack POS and office IT, clear remaining loose fixtures, shelving, back-room clutter and cartons, complete any wall repairs or repainting required by the lease, arrange cleaning separately, and walk the empty unit with the landlord for final sign-off.</li>
+        </ol>
+        <p>For loose fixtures, back-office furniture and stockroom leftovers, Pickup Junk Dubai collects desks, chairs, shelving, filing cabinets, partitions, computers, monitors, printers and unwanted cartons from inside your commercial unit, from any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals and loose batteries are handled and transported separately. See <Link href="/services/office-clear-outs">office clearance</Link>, or read <Link href="/blog/how-to-clear-a-warehouse-dubai">clearing a warehouse or storage unit in Dubai</Link> and <Link href="/blog/office-clear-out-without-stopping-work">planning an office clear-out without stopping work</Link>.</p>
+
+        <h2 id="sc6">Common questions</h2>
+        <h3>What do I need to clear before handing back a shop?</h3>
+        <p>All merchandise, packaging, loose retail displays, counters, back-room shelving, office furniture, wiped POS/IT hardware and branding, plus any fixed partitions, signage or alterations your lease’s reinstatement clause requires you to remove. Always confirm the exact handover list in writing with your landlord or mall management.</p>
+
+        <h3>Who removes shop fit-out waste?</h3>
+        <p>Structural strip-out waste from tearing down gypsum walls, ceilings, flooring or shopfronts is usually handled by your fit-out contractor or a licensed waste management company under Dubai Municipality’s Duty of Care rules. A junk collection service handles loose fixtures, furniture, cartons, wiped IT equipment and small leftover renovation debris once fixed structures are safely dismantled.</p>
+
+        <h3>Can loose retail shelving and back-office IT be collected together?</h3>
+        <p>Yes. Pickup Junk Dubai collects loose commercial shelving, desks, chairs, filing cabinets, computers, monitors and printers in the same collection and takes them to authorised waste disposal or recycling facilities. Wipe or remove data storage from POS terminals and computers before handover.</p>
+
+        <p>Closing or relocating a retail unit in Dubai? <Link href="/contact">Contact us</Link> with what needs clearing, your location and your building or mall access hours so we can arrange the collection.</p>
       </>
     ),
   },

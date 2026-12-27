@@ -149,6 +149,7 @@ export const services: Service[] = [
       { before: 'Not sure what to keep? Our ', href: '/blog/moving-out-room-by-room-guide', anchor: 'room-by-room decluttering guide', after: ' works for any clear-out, not only a move.' },
       { before: 'Renovating soon? Read ', href: '/blog/clear-the-space-before-a-renovation', anchor: 'how to clear a room before a renovation', after: '.' },
       { before: 'Reclaiming space in a villa? Follow our guide to ', href: '/blog/garage-clear-out-dubai-villa', anchor: 'clearing out a villa garage in Dubai', after: '.' },
+      { before: 'Tackling a packed cupboard or utility room? See our ', href: '/blog/time-to-clear-your-storeroom', anchor: 'storeroom declutter checklist', after: '.' },
     ],
   },
   {
@@ -175,6 +176,7 @@ export const services: Service[] = [
       { before: 'Deciding between a regular bin contract and a one-off clear-out? Read ', href: '/blog/waste-collection-company-or-junk-removal-dubai', anchor: 'waste collection company or junk removal service', after: '.' },
       { before: 'Emptying a storage unit or commercial unit? Read ', href: '/blog/how-to-clear-a-warehouse-dubai', anchor: 'clearing a warehouse or storage unit in Dubai', after: '.' },
       { before: 'Wiping and clearing company machines? Read ', href: '/blog/dispose-old-laptops-and-computers-securely-dubai', anchor: 'how to dispose of old laptops and computers securely', after: '.' },
+      { before: 'Handing back retail premises? Follow our ', href: '/blog/closing-a-shop-clearing-fixtures-dubai', anchor: 'shop closure clearance guide for Dubai', after: '.' },
     ],
   },
   {

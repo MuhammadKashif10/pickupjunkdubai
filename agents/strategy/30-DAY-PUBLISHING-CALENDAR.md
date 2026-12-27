@@ -1268,7 +1268,7 @@
 
 #### 23B · B7 — Closing a Shop in Dubai: Clearing Fixtures and Stock
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 27 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/closing-a-shop-clearing-fixtures-dubai`
 - **Primary keyword:** shop closure clearance dubai [S]
 - **Secondary keywords:** retail fixtures disposal [S]
@@ -1296,7 +1296,7 @@
 
 #### 24A · D11 — Bagging Renovation Waste: What Goes Where
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Skipped 27 Dec 2026 (blocked: whether Pickup Junk Dubai supplies bags for renovation debris is unconfirmed in `SEO-PROJECT-CONTEXT.md`) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/bagging-renovation-waste-what-goes-where`
 - **Primary keyword:** renovation waste bags [SERP]
 - **Secondary keywords:** renovation waste bin [SERP]
@@ -1322,7 +1322,7 @@
 
 #### 24B · A9 — Five Signs It's Time to Clear Your Storeroom
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 27 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/time-to-clear-your-storeroom`
 - **Primary keyword:** storeroom declutter checklist [S]
 - **Secondary keywords:** storeroom organisation apartment [S]
