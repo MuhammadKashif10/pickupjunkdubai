@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-27 — Day 23B & 24B articles: B7 closing a shop clearance guide, A9 storeroom declutter checklist (D11 blocked)  (pushed: yes, owner go-ahead in chat)
+### 2026-12-27 — Day 23B & 24B articles: B7 closing a shop clearance guide, A9 storeroom declutter checklist (D11 blocked)  (`6ae5446`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 23A · C8 (26 Dec 2026), next in day order: **23B · B7** is ready; **24A · D11** skipped (blocked: whether Pickup Junk Dubai supplies bags for renovation debris is unconfirmed in `SEO-PROJECT-CONTEXT.md`); **24B · A9** is ready (fills in the pre-existing stub `/blog/time-to-clear-your-storeroom` in `lib/posts.tsx`). Published **B7** and **A9**.
 - **Published:** `/blog/closing-a-shop-clearing-fixtures-dubai` (B7) and `/blog/time-to-clear-your-storeroom` (A9), both with `date: 2026-12-27`.
@@ -25,7 +25,7 @@
 - **Images:** B7 uses a newly generated 1200×896 WebP cover photo added to `public/images/` and `lib/images.json` (`25-blog-closing-a-shop-clearance.webp` 40.7 KB) with descriptive alt text and no embedded text. Image generation hit quota on the second call, so A9 retains its pre-existing dedicated, otherwise unused `08-blog-storeroom.webp` (`1200×896`, 38.8 KB).
 - **Links:** Out: B7 → `/services/office-clear-outs`, B5, C7, C10, B6, B4, `/contact`, official DM sources (links to planned E8 and `/services/debris-removal` wait until live); A9 → `/services/household-junk`, C7, C6, C5, A11, moving-out room-by-room guide, A8, `/contact` (link to planned B10 waits until live). In: B6, C10 and `office-clear-outs` `related` → B7; A8, moving-out room-by-room guide and `household-junk` `related` → A9; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (82 pages); local server (3456, stopped afterwards): all routes 200, one H1, canonical, no robots restriction, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 53 internal links / 0 broken; sitemap 53 URLs incl. both; `/llms.txt` lists both; banned-terms scan clean; Playwright at 390 and 1366 px across `/`, `/blog`, B7 and A9: 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
-- **Live check:** pending deploy verification.
+- **Live check (27 Dec 2026, ~49 seconds after push of `6ae5446`):** both article URLs and both WebP cover images return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 53 URLs.
 
 ### 2026-12-26 — Day 22B & 23A articles: A8 villa garage clear-out, C8 waste segregation at home in Dubai (E10 blocked)  (`62077ac`, pushed: yes, owner go-ahead in chat)
 
