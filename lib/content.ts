@@ -203,6 +203,7 @@ export const services: Service[] = [
       { before: 'Ending a tenancy? See ', href: '/blog/clearing-out-before-handing-back-keys', anchor: 'clearing out a flat before you hand back the keys', after: '.' },
       { before: 'Selling furniture before you leave? Follow our ', href: '/blog/moving-out-sale-dubai-sell-donate-clear', anchor: 'moving-out sale timeline', after: '.' },
       { before: 'Booked movers already? See ', href: '/blog/movers-or-junk-removal-who-takes-leftovers-dubai', anchor: 'who takes the leftovers: movers or junk removal', after: '.' },
+      { before: 'Turning around a rental property? Read our ', href: '/blog/clearing-a-rental-between-tenants-dubai', anchor: 'landlord’s guide to clearing a rental between tenants', after: '.' },
     ],
   },
   {

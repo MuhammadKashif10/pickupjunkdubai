@@ -100,7 +100,7 @@ export const posts: Post[] = [
         <h2 id="k4">Ask your building about lifts and access</h2>
         <p>Buildings handle moves differently. Ask your building management whether you need to book the service lift or arrange a move-out permit, and which times are allowed. Knowing this early makes the collection easier to plan. Our guide to <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules in high-rise buildings</Link> covers what to ask.</p>
         <h2 id="k5">Book the collection before the final inspection</h2>
-        <p>Arrange the collection for a day or two before your handover, so the flat is empty when it’s inspected. We collect from any room and any floor, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect, or <Link href="/contact">request a collection</Link>.</p>
+        <p>Arrange the collection for a day or two before your handover, so the flat is empty when it’s inspected. We collect from any room and any floor, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect, or <Link href="/contact">request a collection</Link>. Turning around a rental as a landlord? Read our <Link href="/blog/clearing-a-rental-between-tenants-dubai">landlord’s guide to clearing a rental between tenants</Link>.</p>
       </>
     ),
   },
@@ -811,7 +811,7 @@ export const posts: Post[] = [
         <h2 id="j6">What you can do before collection</h2>
         <ul>
           <li><strong>Sell or give away</strong> anything that still works or is in good condition.</li>
-          <li><strong>Separate</strong> electronics, metal items and garden green waste from general junk where you can; for daily household sorting, see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link>.</li>
+          <li><strong>Separate</strong> electronics, metal items and garden green waste from general junk where you can; for daily household sorting and public drop-off locations, see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link> and <Link href="/blog/recycling-centres-in-dubai">recycling centres in Dubai</Link>.</li>
           <li><strong>Remove</strong> batteries from devices, and wipe personal data from phones and computers.</li>
           <li><strong>Keep hazardous items apart,</strong> such as paint, chemicals and gas cylinders, and ask how they should be handled.</li>
           <li><strong>Ask your collector</strong> where your items will go. A reliable collector can tell you; see <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link>.</li>
@@ -1155,7 +1155,7 @@ export const posts: Post[] = [
         <h2 id="l4">What changes for households</h2>
         <p>For most residents, the changes happen after the bin is emptied, not in the daily routine. What you can do helps the system work:</p>
         <ul>
-          <li><strong>Keep using the bins and recycling options</strong> your building or community provides; see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link> for what goes in the green and black bins.</li>
+          <li><strong>Keep using the bins and recycling options</strong> your building or community provides; see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link> and <Link href="/blog/recycling-centres-in-dubai">recycling centres in Dubai</Link>.</li>
           <li><strong>Reuse first:</strong> sell, give away or donate usable furniture and appliances.</li>
           <li><strong>Separate</strong> electronics, batteries and hazardous items such as paint and chemicals from general waste; see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
           <li><strong>Never dump bulky items:</strong> Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024</a> bans leaving waste anywhere not designated for it. Use Dubai Municipality’s <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">bulky waste service</Link> where it covers you, or a collection.</li>
@@ -2321,7 +2321,7 @@ export const posts: Post[] = [
         <h2 id="ws3">What goes in neither bin</h2>
         <p>Some everyday items should never enter either the green recycling bin or the black general-waste bin. Section 04 of Dubai Municipality’s December 2024 Waste Segregation Guide directs residents to dedicated drop-off points or approved specialist channels for these streams:</p>
         <ul>
-          <li><strong>Electronic waste, batteries and lamps:</strong> small electronics, used batteries and lamps can be taken to Dubai Municipality’s Smart Sustainability Oasis centres (the 2024 guide lists centres including Al Twar Center, Quranic Garden in Al Khawaneej, Mirdif Park and Nadd Al Hamar Park) or handled through an approved e-waste processor. See <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link> and <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
+          <li><strong>Electronic waste, batteries and lamps:</strong> small electronics, used batteries and lamps can be taken to Dubai Municipality’s Smart Sustainability Oasis centres (see our full list of <Link href="/blog/recycling-centres-in-dubai">recycling centres in Dubai</Link>) or handled through an approved e-waste processor. See <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link> and <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
           <li><strong>Paint, solvents, pesticides and household chemicals:</strong> never put chemical containers or liquid paint into household bins or drains; use separate hazardous-waste handling. See <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
           <li><strong>Pressurised cylinders and aerosols:</strong> LPG cooking gas cylinders, camping canisters and fire extinguishers must stay out of domestic bins; return refillable cylinders to your gas supplier.</li>
           <li><strong>Clothing and textiles:</strong> clean unwanted clothes can be donated or placed in textile banks or Smart Sustainability Oasis centres.</li>
@@ -2416,6 +2416,152 @@ export const posts: Post[] = [
         <p>Yes. Pickup Junk Dubai collects loose commercial shelving, desks, chairs, filing cabinets, computers, monitors and printers in the same collection and takes them to authorised waste disposal or recycling facilities. Wipe or remove data storage from POS terminals and computers before handover.</p>
 
         <p>Closing or relocating a retail unit in Dubai? <Link href="/contact">Contact us</Link> with what needs clearing, your location and your building or mall access hours so we can arrange the collection.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'clearing-a-rental-between-tenants-dubai',
+    title: 'Clearing a rental between tenants: a landlord’s guide',
+    seoTitle: 'Landlord Clearance Between Tenants Dubai',
+    excerpt: 'A landlord’s guide to clearing a rental flat or villa between tenants in Dubai: handover inspection, items left behind, refreshing, and booking collection.',
+    topic: 'moving',
+    image: '05',
+    date: '2026-12-28',
+    toc: [
+      { id: 'lr1', label: 'Inspection and photos' },
+      { id: 'lr2', label: 'Items left behind' },
+      { id: 'lr3', label: 'Clearing and refreshing' },
+      { id: 'lr4', label: 'Booking a collection' },
+      { id: 'lr5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To clear a rental flat or villa between tenants in Dubai without delaying the next lease, inspect and photograph every room at key handover, check your Ejari tenancy contract and follow official Dubai Land Department guidance before disposing of anything a tenant left behind, clear unwanted furniture and clutter before painters or cleaners arrive, and book collection around your building’s access rules.</p>
+        <p>This practical checklist is for Dubai landlords and property managers turning around an apartment, townhouse or villa between tenancies.</p>
+
+        <h2 id="lr1">Inspection and photos</h2>
+        <p>Before moving or throwing anything away, complete a full walkthrough in daylight and document the property’s condition against the move-in inventory:</p>
+        <ul>
+          <li><strong>Photograph every room and storage space:</strong> take dated photos of living areas, bedrooms, kitchens, bathrooms, balconies, storerooms, maid’s rooms, garages and allocated parking bays.</li>
+          <li><strong>Check the inventory list:</strong> if the property was leased furnished or semi-furnished, mark which landlord furniture and appliances are staying, which need repair, and which are worn out and ready for replacement.</li>
+          <li><strong>Inspect inside cupboards and appliances:</strong> tenants frequently leave old kitchenware, hangers, expired food, boxes or loose batteries on top wardrobe shelves, under sinks or inside fridges.</li>
+          <li><strong>Confirm keys, access cards and clearances:</strong> collect all keys, parking remotes and building access cards, and verify final utility clearances with the outgoing tenant.</li>
+        </ul>
+
+        <h2 id="lr2">Items left behind</h2>
+        <p>Do not rush to throw out belongings a former tenant left in the unit without checking the proper steps first. In Dubai, landlord–tenant relationships are governed by Law No. (26) of 2007 (as amended by Law No. (33) of 2008), and handover or security-deposit disputes are handled by the Rental Disputes Center (RDC) at Dubai Land Department — see Dubai Land Department’s <a href="https://dubailand.gov.ae/en/frequently-asked-questions/" rel="noopener noreferrer" target="_blank">official FAQs</a> and the UAE Government’s <a href="https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae" rel="noopener noreferrer" target="_blank">leasing a property guide</a>.</p>
+        <ul>
+          <li><strong>Record everything left behind:</strong> photograph and itemise any furniture, boxes, appliances or personal belongings remaining after handover.</li>
+          <li><strong>Contact the outgoing tenant in writing:</strong> confirm whether items were left intentionally to be cleared or whether they need to be collected, and keep a written record of their response.</li>
+          <li><strong>Set aside documents and valuables:</strong> never dispose of passports, Emirates IDs, tenancy papers, mail, electronics or personal valuables.</li>
+          <li><strong>Check before disposing in a dispute:</strong> if the tenant cannot be reached or there is a dispute over handover or deposit deductions, seek guidance from Dubai Land Department or the Rental Disputes Center (or a legal adviser) rather than acting on assumptions.</li>
+        </ul>
+
+        <h2 id="lr3">Clearing and refreshing</h2>
+        <p>Once you have confirmed what can be cleared, work in the right sequence so contractors are not stepping around old furniture and bags:</p>
+        <ol>
+          <li><strong>Tag what stays vs what goes:</strong> in a furnished rental, clearly label landlord sofas, beds, tables or appliances that remain so nothing is collected by mistake.</li>
+          <li><strong>Clear unwanted furniture, appliances and clutter first:</strong> remove broken bed frames, stained mattresses, worn sofas, non-working appliances, curtains, boxes and balcony clutter before trades enter.</li>
+          <li><strong>Keep hazardous leftovers separate:</strong> old touch-up paint tins, cleaning chemicals, pesticides and loose batteries must stay out of general rubbish and mixed loads; see <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+          <li><strong>Book maintenance, repainting and deep cleaning afterwards:</strong> once the unit is empty, bring in your maintenance team, painters and cleaners so walls and floors stay clean for viewings. Pickup Junk Dubai removes unwanted items and waste — arrange painting and cleaning separately.</li>
+        </ol>
+
+        <h2 id="lr4">Booking a collection</h2>
+        <p>Check your building or community management rules before collection day — apartment towers often require a move-out permit or service-lift booking, and gated villa communities may require a visitor vehicle gate pass (see <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules in high-rise buildings</Link> and <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>).</p>
+        <p>Pickup Junk Dubai clears unwanted furniture, mattresses, appliances, electronics, boxes, storeroom leftovers and balcony items from inside your rental flat or villa — from any room and any floor using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals and loose batteries are handled and transported separately from general junk. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> and <Link href="/services/furniture-removal">old furniture removal</Link>.</p>
+        <p>Sharing a move-out checklist with an outgoing tenant ahead of handover? Send them our guide to <Link href="/blog/clearing-out-before-handing-back-keys">clearing out a flat before handing back the keys</Link>.</p>
+
+        <h2 id="lr5">Common questions</h2>
+        <h3>What can a landlord do with items left behind by a tenant in Dubai?</h3>
+        <p>Photograph and list the items first, check your Ejari tenancy contract, and contact the outgoing tenant in writing to confirm whether the items are unwanted or to be collected. If the tenant is unreachable or there is a handover dispute, check the proper process with Dubai Land Department or the Rental Disputes Center before disposing of anything.</p>
+
+        <h3>How quickly can a rental unit be cleared between tenants?</h3>
+        <p>Turnaround depends on how much needs clearing, booking availability, and how long your building or community takes to approve move-out permits or service-lift slots. Contact us as soon as you know the handover date and what needs to go so we can arrange the collection with you.</p>
+
+        <h3>What should I clear before bringing in painters or cleaners?</h3>
+        <p>Remove all unwanted furniture, mattresses, appliances, curtains, boxes, balcony items and leftover clutter first so painters and cleaners have clear access to every wall, cupboard and floor.</p>
+
+        <p>Clearing a rental flat or villa between tenants in Dubai? <Link href="/contact">Contact us</Link> with your building or community, floor and what needs removing so we can arrange the collection.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'recycling-centres-in-dubai',
+    title: 'Recycling centres in Dubai: where to take what',
+    seoTitle: 'Recycling Centres in Dubai: Where to Go',
+    excerpt: 'Where to find official recycling centres in Dubai (checked December 2026), what materials each accepts, how to prepare drop-offs, and options for large items.',
+    topic: 'home',
+    image: '24',
+    date: '2026-12-28',
+    toc: [
+      { id: 'rc1', label: 'How Dubai’s recycling drop-off network works' },
+      { id: 'rc2', label: 'What to take, by material' },
+      { id: 'rc3', label: 'Large items: collection instead of drop-off' },
+      { id: 'rc4', label: 'Check before you go' },
+      { id: 'rc5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Dubai Municipality operates 13 public recycling drop-off centres across residential areas — called Smart Sustainability Oases — where residents can take sorted paper, cardboard, plastic, metal, glass, clothing, small e-waste, used batteries and lamps (locations checked December 2026). Bulky furniture, large appliances and hazardous chemicals do not go to drop-off centres and require municipal bulky waste pickup or a separate collection.</p>
+        <p>This guide lists the official Dubai Municipality locations verified in December 2026, what belongs in each stream, and when to arrange a collection instead.</p>
+
+        <h2 id="rc1">How Dubai’s recycling drop-off network works</h2>
+        <p>Alongside kerbside and building recycling bins (see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link>), Dubai Municipality runs residential drop-off stations called Smart Sustainability Oases. In its <a href="https://www.dm.gov.ae/construction-innovation-showcased-at-wetex-2026/" rel="noopener noreferrer" target="_blank">20 October 2026 announcement</a>, Dubai Municipality noted a network of 13 Smart Sustainability Oases in residential areas, 11 reverse vending machines at municipality and partner facilities, and 20 dedicated collection containers at public beaches.</p>
+        <p>As listed on Dubai Municipality’s <a href="https://www.dm.gov.ae/contact/service-centers-2/" rel="noopener noreferrer" target="_blank">Service Centers directory</a> (last modified 24 December 2026), the 13 Smart Sustainability Oasis locations are:</p>
+        <ul>
+          <li><strong>Deira, Al Qusais and northeast Dubai:</strong> Al Tawar Centre (Makani 3686588189), Al Nahda 2 Pond Park, Muhaisnah 1 Park, Al Rashidiya Park, Mirdif Park (Makani 4593892020), The Quranic Park in Al Khawaneej (Makani 4074190172), and Nadd Al Hamar Park (Makani 3733595088).</li>
+          <li><strong>Bur Dubai, Jumeirah and central Dubai:</strong> Al Karama Park, Al Satwa Park, Al Manara Centre, Umm Suqaim Park, and Al Barsha 2 Pond Park.</li>
+          <li><strong>Hatta:</strong> Hatta Centre.</li>
+        </ul>
+        <p>Makani numbers above are taken from Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" rel="noopener noreferrer" target="_blank">Waste Segregation Guide</a> (December 2024).</p>
+
+        <h2 id="rc2">What to take, by material</h2>
+        <p>Dubai Municipality’s December 2024 Waste Segregation Guide separates everyday recyclable drop-offs from special streams and non-recyclables:</p>
+
+        <table>
+          <thead>
+            <tr><th scope="col">Material</th><th scope="col">Where to take it</th><th scope="col">How to prepare</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Paper and cardboard</td><td>Green recycling bin or Smart Sustainability Oasis</td><td>Keep clean and dry; flatten boxes; remove plastic wrap and food residue</td></tr>
+            <tr><td>Plastic bottles and tubs</td><td>Green bin, reverse vending machine or Smart Sustainability Oasis</td><td>Empty, rinse, crush if possible and replace lids; keep out Styrofoam and pouches</td></tr>
+            <tr><td>Glass bottles and jars</td><td>Green recycling bin or Smart Sustainability Oasis</td><td>Empty and rinse; keep ceramics, Pyrex and drinking glasses out of recycling</td></tr>
+            <tr><td>Metal cans and foil</td><td>Green recycling bin or Smart Sustainability Oasis</td><td>Empty and rinse cans and trays; keep aerosol cans and chemical tins separate</td></tr>
+            <tr><td>Small e-waste, batteries and lamps</td><td>Smart Sustainability Oasis or approved e-waste processor</td><td>Wipe personal data first; tape loose battery terminals and box fragile lamps</td></tr>
+            <tr><td>Clothing and textiles</td><td>Smart Sustainability Oasis or charity donation bank</td><td>Bag clean, dry, usable items only</td></tr>
+            <tr><td>Paint, chemicals and gas cylinders</td><td>Not accepted at public recycling centres</td><td>Keep sealed in original containers; use separate hazardous handling or return LPG cylinders to the supplier</td></tr>
+          </tbody>
+        </table>
+
+        <p>For detailed safety steps on special streams, see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>, <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link>, and <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</p>
+
+        <h2 id="rc3">Large items: collection instead of drop-off</h2>
+        <p>Public drop-off centres are designed for sorted household recyclables and small devices, not sofas, beds, wardrobes, fridges, washing machines or bulk clear-outs. For large household items:</p>
+        <ul>
+          <li><strong>Dubai Municipality bulky waste:</strong> Section 04 of the December 2024 Waste Segregation Guide directs residents to Dubai Municipality’s free Bulky Waste Collection Program via 800900 or <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">dm.gov.ae</a> for unwanted furniture and white goods in eligible areas (outside investment, development and free zones); see our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection guide</Link>.</li>
+          <li><strong>Private collection from inside your home or office:</strong> Pickup Junk Dubai collects furniture, large appliances, TVs, computers, printers, household clutter, renovation debris and garden green waste from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals, loose batteries and asbestos are handled and transported separately.</li>
+        </ul>
+        <p>See <Link href="/services/appliance-removal">appliance removal</Link>, read about our <Link href="/">junk removal and collection in Dubai</Link>, or see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>.</p>
+
+        <h2 id="rc4">Check before you go</h2>
+        <p>Drop-off locations, park gate hours and accepted material slots can change over time. Before loading your car:</p>
+        <ul>
+          <li>Confirm the centre is open via Dubai Municipality’s <a href="https://www.dm.gov.ae/contact/service-centers-2/" rel="noopener noreferrer" target="_blank">Service Centers page</a>, the Dubai Municipality app, or 800900.</li>
+          <li>Remember that centres located inside public parks follow park access rules and parking availability.</li>
+          <li>Sort materials into separate bags or boxes at home so unloading takes only a few minutes.</li>
+        </ul>
+
+        <h2 id="rc5">Common questions</h2>
+        <h3>Where are recycling centres in Dubai?</h3>
+        <p>Dubai Municipality’s Service Centers directory (checked December 2026) lists 13 Smart Sustainability Oasis recycling centres across residential areas, including Al Barsha 2 Pond Park, Umm Suqaim Park, Al Manara Centre, Al Karama Park, Al Satwa Park, Mirdif Park, Al Rashidiya Park, The Quranic Park, Nadd Al Hamar Park, Al Tawar Centre, Muhaisnah 1 Park, Al Nahda 2 Pond Park and Hatta Centre.</p>
+
+        <h3>What can I recycle at Dubai Municipality Smart Sustainability Oases?</h3>
+        <p>Clean, dry paper and cardboard, rinsed plastic bottles and tubs, metal cans, glass bottles and jars, clean clothing, and small e-waste, batteries and lamps. Keep food waste, soiled packaging, Styrofoam, paint, household chemicals and gas cylinders out.</p>
+
+        <h3>Can I drop off old furniture or large appliances at a recycling centre?</h3>
+        <p>No. Smart Sustainability Oases are for sorted recyclables and small devices. For bulky furniture and large white goods, use Dubai Municipality’s free bulky waste service on 800900 if your area is covered, or book a collection from inside your home.</p>
+
+        <p>Have large appliances, furniture or a full room of clutter that will not fit in a car boot? <Link href="/contact">Arrange a collection</Link> and tell us what needs to go and where you are in Dubai.</p>
       </>
     ),
   },

@@ -1374,7 +1374,7 @@
 
 #### 25B · B8 — Clearing a Rental Between Tenants: A Landlord's Guide
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 28 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/clearing-a-rental-between-tenants-dubai`
 - **Primary keyword:** landlord clearance between tenants dubai [S]
 - **Secondary keywords:** abandoned furniture rental dubai [S]
@@ -1401,7 +1401,7 @@
 
 #### 26A · C11 — Recycling Centres in Dubai: Where to Take What
 
-- **Status:** Planned · **Cluster:** Waste Removal
+- **Status:** Written 28 Dec 2026 (pushed to `main`) · **Cluster:** Waste Removal
 - **URL slug:** `/blog/recycling-centres-in-dubai`
 - **Primary keyword:** recycling centres in dubai [S]
 - **Secondary keywords:** recycling points dubai [S]
