@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-28 — Day 25B & 26A articles: B8 landlord clearance between tenants, C11 recycling centres in Dubai (E11 blocked)  (pushed: yes, owner go-ahead in chat)
+### 2026-12-28 — Day 25B & 26A articles: B8 landlord clearance between tenants, C11 recycling centres in Dubai (E11 blocked)  (`f79b2c6`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 24B · A9 (27 Dec 2026), next in day order: **25A · E11** stays skipped (blocked with the debris cluster since 7 Dec 2026, plus broken glass collection unconfirmed); **25B · B8** is ready; **26A · C11** is ready (all 13 official Dubai Municipality Smart Sustainability Oasis locations verified from DM's 24 Dec 2026 Service Centers directory). Published **B8** and **C11**.
 - **Published:** `/blog/clearing-a-rental-between-tenants-dubai` (B8) and `/blog/recycling-centres-in-dubai` (C11), both with `date: 2026-12-28`.
@@ -25,7 +25,7 @@
 - **Images:** reused existing available 1200×896 WebP images per owner instruction (`05-blog-hand-back-keys.webp` for B8, `24-blog-waste-segregation-home.webp` for C11).
 - **Links:** Out: B8 → `/services/moving-clear-outs`, `/services/furniture-removal`, handover guide, A12, A11, C7, `/contact`, DLD/u.ae sources (links to planned A4 and A7 wait until live); C11 → `/`, `/services/appliance-removal`, C8, C5, C6, C7, B2, A5, `/contact`, official DM sources. In: handover guide and `moving-clear-outs` `related` → B8; A5, C8 and C9 → C11; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (84 pages); local server (3456, stopped afterwards): all routes 200, one H1, canonical, no robots restriction, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 55 internal links / 0 broken; sitemap 55 URLs incl. both; `/llms.txt` lists both; banned-terms scan clean; Playwright at 390 and 1366 px across `/`, `/blog`, B8 and C11 (incl. C11 three-column material table): 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
-- **Live check:** pending deploy verification.
+- **Live check (28 Dec 2026, ~48 seconds after push of `f79b2c6`):** both article URLs return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 55 URLs.
 
 ### 2026-12-27 — Day 23B & 24B articles: B7 closing a shop clearance guide, A9 storeroom declutter checklist (D11 blocked)  (`6ae5446`, pushed: yes, owner go-ahead in chat)
 
