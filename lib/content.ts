@@ -104,6 +104,8 @@ export const services: Service[] = [
       { before: 'Weighing up your options? Read ', href: '/blog/furniture-you-no-longer-need', anchor: 'how to dispose of old furniture in Dubai', after: '.' },
       { before: 'Getting rid of a bed or mattress? See ', href: '/blog/how-to-dispose-of-a-mattress-in-dubai', anchor: 'how to dispose of a mattress in Dubai', after: '.' },
       { before: 'Checking the public service first? Read ', href: '/blog/dubai-municipality-bulky-waste-collection-guide', anchor: 'how Dubai Municipality bulky waste collection works', after: '.' },
+      { before: 'Not sure which items count? See ', href: '/blog/what-is-bulky-waste', anchor: 'what counts as bulky waste (and what doesn’t)', after: '.' },
+      { before: 'Clearing up after heavy rain or a leak? Read our guide to ', href: '/blog/flood-damaged-furniture-disposal-dubai', anchor: 'flood-damaged furniture disposal in Dubai', after: '.' },
     ],
   },
   {

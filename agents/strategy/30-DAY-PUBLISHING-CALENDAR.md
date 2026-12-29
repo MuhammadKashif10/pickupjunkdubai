@@ -1426,7 +1426,7 @@
 
 #### 26B · A10 — Flood-Damaged Furniture in Dubai: What to Keep and What to Clear
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 29 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/flood-damaged-furniture-disposal-dubai`
 - **Primary keyword:** flood damaged furniture disposal dubai [S]
 - **Secondary keywords:** water damaged furniture [S] · wet carpet disposal [S]
@@ -1454,7 +1454,7 @@
 
 #### 27A · D10 — Replacing AC Units or Water Heaters: What Happens to the Old Ones
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Skipped 29 Dec 2026 (blocked: AC unit and water heater collection needs item-by-item owner confirmation; official refrigerant rules source still to find) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/old-ac-and-water-heater-disposal-dubai`
 - **Primary keyword:** old ac unit disposal dubai [S]
 - **Secondary keywords:** water heater disposal dubai [S]
@@ -1479,7 +1479,7 @@
 
 #### 27B · B9 — How to Get Rid of Old Gym Equipment in Dubai
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Skipped 29 Dec 2026 (blocked: gym equipment collection needs item-by-item owner confirmation) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/how-to-dispose-of-gym-equipment-dubai`
 - **Primary keyword:** gym equipment disposal dubai [S]
 - **Secondary keywords:** treadmill disposal dubai [S]
@@ -1531,7 +1531,7 @@
 
 #### 28B · B10 — Outgrown Baby and Kids' Furniture: Reuse, Donate or Dispose
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Skipped 29 Dec 2026 (blocked: no official UAE baby-furniture safety or recall guidance source found) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/outgrown-baby-and-kids-furniture-dubai`
 - **Primary keyword:** what to do with old baby furniture [S]
 - **Secondary keywords:** donate kids furniture dubai [S]
@@ -1558,7 +1558,7 @@
 
 #### 29A · B3 — What Counts as Bulky Waste (and What Doesn't)
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Written 29 Dec 2026 (pushed to `main`) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/what-is-bulky-waste`
 - **Primary keyword:** what is bulky waste [SERP]
 - **Secondary keywords:** what happens to bulky waste [SERP] · bulky waste examples [S]

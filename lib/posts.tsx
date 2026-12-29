@@ -136,7 +136,7 @@ export const posts: Post[] = [
         <ul>
           <li><strong>Good condition and you have time</strong> — sell it or give it away.</li>
           <li><strong>Usable, but you want it gone quickly</strong> — offer it to friends or a charity that collects.</li>
-          <li><strong>Worn out or broken</strong> — use the municipality’s service if your area is covered, or have it collected.</li>
+          <li><strong>Worn out, broken or water-damaged</strong> — use the municipality’s service if your area is covered, or have it collected. After heavy rain or a leak, see <Link href="/blog/flood-damaged-furniture-disposal-dubai">flood-damaged furniture in Dubai</Link>.</li>
           <li><strong>A lot of items, or a whole flat to clear</strong> — book a collection. When you’re moving out, see <Link href="/services/moving-clear-outs">moving-out house clearance</Link>.</li>
         </ul>
       </>
@@ -322,7 +322,7 @@ export const posts: Post[] = [
         <p>Dubai Municipality describes its bulky waste disposal service as a free public service covering used household furniture, electrical appliances and electronics, except in real estate development zones and free zones, according to its <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022 announcement</a> (also noted in <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a>). Check directly with Dubai Municipality whether your address is covered and whether mattresses can be included in your request — see our guide to <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection</Link> for the official channels.</p>
 
         <h3>A private collection from inside your home</h3>
-        <p>When a mattress is stained, damaged, too heavy to move downstairs, or in a community outside municipal coverage, a private collection is the simplest route. Pickup Junk Dubai collects mattresses, bed frames and other bedroom items from inside your flat or villa — any room and any floor, using the building’s service lift — so you don’t need to carry anything outside. See <Link href="/services/furniture-removal">old furniture removal</Link> for what we collect, or read <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> if you’re clearing other pieces too.</p>
+        <p>When a mattress is stained, damaged, too heavy to move downstairs, or in a community outside municipal coverage, a private collection is the simplest route. Pickup Junk Dubai collects mattresses, bed frames and other bedroom items from inside your flat or villa — any room and any floor, using the building’s service lift — so you don’t need to carry anything outside. See <Link href="/services/furniture-removal">old furniture removal</Link> for what we collect, read <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> if you’re clearing other pieces too, or see <Link href="/blog/flood-damaged-furniture-disposal-dubai">flood-damaged furniture in Dubai</Link> if the mattress was soaked by a leak or heavy rain.</p>
 
         <h2 id="m3">Preparing a mattress for collection</h2>
         <p>A few simple steps make collection straightforward, whether you live in a villa or a tower:</p>
@@ -385,7 +385,7 @@ export const posts: Post[] = [
 
         <h2 id="b2">What it covers</h2>
         <p>According to Dubai Municipality announcements published in <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a> and <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022</a>, the bulky waste service is designed for large household items that do not belong in ordinary domestic bins — specifically used household furniture, electrical appliances and electronics. The 2022 announcement also notes that recycling companies screen and recycle most of the collected bulky waste for reuse.</p>
-        <p>For old TVs, computers and other devices, see also <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
+        <p>For a full breakdown of bulky, general and hazardous categories, see <Link href="/blog/what-is-bulky-waste">what counts as bulky waste (and what doesn’t)</Link>. For old TVs, computers and other devices, see also <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</p>
         <p>It is a residential bulky-item service, not a general contractor clean-up. The 2022 announcement does not list renovation rubble or garden waste under this service — for those, see our guides on <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> and <Link href="/blog/how-to-get-rid-of-garden-waste-dubai">how to get rid of garden waste in Dubai</Link>.</p>
 
         <h2 id="b3">Who it does not cover</h2>
@@ -1762,7 +1762,7 @@ export const posts: Post[] = [
         <h2 id="hz3">Where hazardous waste goes in Dubai</h2>
         <p>Dubai classifies waste into five main categories — general, green/horticultural, construction and demolition, liquid, and hazardous waste — according to Dubai Municipality’s Hazardous Waste Management page (22 December 2026). That page explains that hazardous waste must not go into regular landfills because it can contaminate surface and groundwater; instead, it requires dedicated treatment, stabilisation or specialised recycling.</p>
         <p>Under Dubai Municipality’s 2024 hazardous waste collection and transport guidelines, transfers are tracked under the Duty of Care programme, and regulated hazardous waste loads are transported by permitted hazardous waste transporters using tracked vehicles (RASID) to approved facilities such as the Jebel Ali Hazardous Waste Treatment Facility (JA-HWTF). Businesses generating hazardous waste must obtain an online disposal permit through Dubai Municipality and check the current List of Approved Hazardous Waste Transporters on Dubai Municipality’s <a href="https://www.dm.gov.ae/municipality-business/waste-department-2/" rel="noopener noreferrer" target="_blank">Waste Department page</a> (last modified 22 December 2026).</p>
-        <p>Dumping any waste in public areas or undesignated places is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>. For the wider picture of where everyday collected waste ends up, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>.</p>
+        <p>Dumping any waste in public areas or undesignated places is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>. For oversized furniture and appliances that follow a separate route, see <Link href="/blog/what-is-bulky-waste">what counts as bulky waste</Link>, or read <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>.</p>
 
         <h2 id="hz4">Storing hazardous items safely meanwhile</h2>
         <ul>
@@ -2329,7 +2329,7 @@ export const posts: Post[] = [
 
         <h2 id="ws4">Bulky and special items</h2>
         <p>Old sofas, mattresses, fridges, washing machines, boxes of storeroom clutter and leftover renovation materials do not belong in domestic bins or apartment waste chutes — and leaving waste in undesignated areas is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>.</p>
-        <p>For eligible residential areas, Dubai Municipality’s December 2024 guide directs residents to the free Bulky Waste Collection Program via 800900 or <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">dm.gov.ae</a> for unwanted household furniture and white goods (outside investment, development and free zones); see our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection guide</Link>.</p>
+        <p>For eligible residential areas, Dubai Municipality’s December 2024 guide directs residents to the free Bulky Waste Collection Program via 800900 or <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">dm.gov.ae</a> for unwanted household furniture and white goods (outside investment, development and free zones); see <Link href="/blog/what-is-bulky-waste">what counts as bulky waste (and what doesn’t)</Link> and our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection guide</Link>.</p>
         <p>When you have bulky furniture, appliances, electronics, household clutter, garden green waste or renovation debris to clear from inside a flat or villa, Pickup Junk Dubai collects from any room and any floor using the building’s service lift and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals, loose batteries and asbestos are handled and transported separately from general junk. Read about our <Link href="/">junk removal and collection in Dubai</Link>, browse all <Link href="/services">services</Link>, or see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>.</p>
 
         <h2 id="ws5">Common questions</h2>
@@ -2562,6 +2562,162 @@ export const posts: Post[] = [
         <p>No. Smart Sustainability Oases are for sorted recyclables and small devices. For bulky furniture and large white goods, use Dubai Municipality’s free bulky waste service on 800900 if your area is covered, or book a collection from inside your home.</p>
 
         <p>Have large appliances, furniture or a full room of clutter that will not fit in a car boot? <Link href="/contact">Arrange a collection</Link> and tell us what needs to go and where you are in Dubai.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'flood-damaged-furniture-disposal-dubai',
+    title: 'Flood-damaged furniture in Dubai: what to keep and what to clear',
+    seoTitle: 'Flood-Damaged Furniture Disposal Dubai',
+    excerpt: 'What to do with flood-damaged furniture in Dubai: electrical safety first, recording damage for insurance, what can be saved, drying, and safe disposal.',
+    topic: 'home',
+    image: '06',
+    date: '2026-12-29',
+    toc: [
+      { id: 'fd1', label: 'Safety first: electrics and appliances' },
+      { id: 'fd2', label: 'Record damage for insurance' },
+      { id: 'fd3', label: 'What can be saved (and what usually goes)' },
+      { id: 'fd4', label: 'Clearing soaked furniture, rugs and appliances' },
+      { id: 'fd5', label: 'Preventing mould while drying out' },
+      { id: 'fd6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>After heavy rain, a burst pipe or a major AC leak in Dubai, start with electrical safety before touching wet furniture or appliances, photograph all damage before throwing anything out for insurance or landlord records, separate hard-surface items that can dry cleanly from soaked porous pieces that usually need replacing, and arrange collection to authorised facilities without leaving wet waste where it blocks drains.</p>
+        <p>This guide is for Dubai flat and villa residents deciding what can be saved after water damage and how to clear the rest safely.</p>
+
+        <h2 id="fd1">Safety first: electrics and appliances</h2>
+        <p>Before moving soaked sofas, rugs or white goods, make sure the affected rooms are electrically safe. In its <a href="https://dewa.gov.ae/en/consumer/useful-tools/waterproofing-electricity" rel="noopener noreferrer" target="_blank">rain and extreme weather electrical safety guide</a> (updated 4 November 2026), Dubai Electricity and Water Authority (DEWA) advises residents to:</p>
+        <ul>
+          <li><strong>Check the Distribution Board (DB) and isolate affected circuits:</strong> if power trips during or after heavy rain, check your home’s DB first and contact a licensed electrical contractor or your building maintenance team for internal electrical faults. If the cause is unclear, report it through DEWA’s Smart Response service on DEWA’s digital channels or the DubaiNow app.</li>
+          <li><strong>Have water-exposed electrics inspected first:</strong> arrange for a qualified electrical technician to inspect the home’s electrical system for water ingress, and check switches, sockets and appliances for damage before restoring power to wet rooms.</li>
+          <li><strong>Do not operate wet equipment:</strong> DEWA specifically instructs residents not to operate electrical equipment that has been exposed to water, and to ensure outdoor electrical equipment is completely dry before use.</li>
+        </ul>
+        <p>For rainwater accumulation around a villa or building, Dubai Municipality’s <a href="https://www.dm.gov.ae/dubai-municipality-ready-for-rainy-season/" rel="noopener noreferrer" target="_blank">rainy season guidance</a> (published 22 October 2026, updated 24 December 2026) directs residents to report rainwater pooling and related emergencies on 800900 or its official WhatsApp service, keep home and basement drains clear, and avoid standing water. According to the UAE Government’s <a href="https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies" rel="noopener noreferrer" target="_blank">handling emergencies guide</a> (updated 30 November 2026), Dubai’s emergency numbers are 991 for DEWA electricity failures, 999 for Police, 997 for Civil Defence and 998 for Ambulance.</p>
+
+        <h2 id="fd2">Record damage for insurance</h2>
+        <p>It is tempting to drag ruined furniture out straight away, but disposing of items before documenting them can complicate a home-contents insurance claim or a tenancy maintenance report.</p>
+        <ol>
+          <li><strong>Take clear, dated photos and short videos:</strong> capture the high-water line on walls and skirting boards, standing water, and close-ups of each damaged sofa, bed, wardrobe, rug or appliance — including serial numbers or model plates on appliances where accessible.</li>
+          <li><strong>Make an itemised list:</strong> note the room, item, approximate age and what was affected (clean tap/AC leak versus outdoor rainwater or backflow).</li>
+          <li><strong>Check with your insurer or landlord before discarding:</strong> read your home-contents or building-insurance policy terms and ask whether an assessor needs to inspect damaged items first. If you rent, notify your landlord and building management in writing straight away.</li>
+        </ol>
+
+        <h2 id="fd3">What can be saved (and what usually goes)</h2>
+        <p>Whether a water-damaged piece can be dried and kept depends on the material, how long it stood in water, and whether the water came from a clean indoor pipe or dirty rainwater runoff:</p>
+        <ul>
+          <li><strong>Often salvageable (if dried and cleaned promptly):</strong> solid hardwood furniture (not veneer over chipboard), powder-coated or stainless metal frames, glass-topped tables, marble or stone surfaces, and hard plastic outdoor chairs. Wipe them down, dry them thoroughly in a ventilated space and check joints for swelling over the next few days.</li>
+          <li><strong>Usually needs replacing:</strong> particleboard, MDF and chipboard wardrobes, TV units and flat-pack bookcases (which swell, delaminate and lose structural strength once soaked); foam and spring mattresses that absorbed standing water; deeply soaked upholstered sofas, armchairs and fabric headboards; and soggy cardboard storage boxes.</li>
+          <li><strong>Water-exposed electrical appliances:</strong> do not switch on a fridge, washing machine, dryer, TV or microwave that has been standing in water. Have a qualified technician check whether it is safe to repair, or replace and dispose of it safely.</li>
+        </ul>
+
+        <h2 id="fd4">Clearing soaked furniture, rugs and appliances</h2>
+        <p>Once your insurer or landlord has confirmed items can be removed, separate what is going from what is staying and keep wet items clear of hallways, fire exits and outdoor drains. Dubai Municipality’s rainy season guidance emphasises keeping rainwater drains unobstructed, and Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> bans dumping or leaving waste in undesignated areas.</p>
+        <ul>
+          <li><strong>Furniture, mattresses and rugs:</strong> Pickup Junk Dubai collects water-damaged sofas, armchairs, beds, mattresses, wardrobes, tables, shelving, rugs and boxes of spoiled clutter from inside your flat or villa — from any room and any floor, using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/furniture-removal">old furniture removal</Link> and <Link href="/blog/how-to-dispose-of-a-mattress-in-dubai">how to dispose of a mattress in Dubai</Link>.</li>
+          <li><strong>Fitted or wall-to-wall wet carpet:</strong> loose rugs are part of our standard household collection, while fitted carpet and flooring are not confirmed as standard — <strong>ask us first</strong> before booking, and have any glued or tacked flooring lifted by a contractor beforehand.</li>
+          <li><strong>Flooded appliances and electronics:</strong> we collect unplugged fridges, freezers, washing machines, dryers, cookers, dishwashers, TVs and computers; make sure every unit is disconnected from power and water lines before pickup. See <Link href="/services/appliance-removal">appliance removal</Link>.</li>
+          <li><strong>Wet chemicals, paint and batteries:</strong> if a storeroom or garage flooded, keep water-damaged paint tins, household chemicals, loose batteries and any suspected asbestos separate from general junk and mention them when booking — we handle and transport those separately. See <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+        </ul>
+        <p>In apartment buildings, check with building management about service-lift booking and floor protection before wet or dripping items are carried through corridors.</p>
+
+        <h2 id="fd5">Preventing mould while drying out</h2>
+        <p>In Dubai’s humidity and closed air-conditioned interiors, damp upholstery, rugs and timber can start smelling musty and growing mould quickly if moisture stays trapped:</p>
+        <ul>
+          <li><strong>Get wet porous items out promptly:</strong> soaked mattresses, foam cushions and swollen MDF cabinets hold water and raise indoor humidity as long as they sit inside.</li>
+          <li><strong>Dry the space steadily once electrics are cleared safe:</strong> open windows if outdoor air is drier, or run air conditioning, fans or a dehumidifier after an electrician confirms the circuits are safe to use.</li>
+          <li><strong>Lift damp rugs and pull furniture away from walls:</strong> let air reach skirting boards, tiles and plaster behind cabinets so hidden damp patches can dry.</li>
+          <li><strong>Arrange deep cleaning or remediation separately:</strong> Pickup Junk Dubai removes damaged furniture, appliances and clutter; for structural drying, mould remediation or deep cleaning, book a specialist contractor once the room is cleared.</li>
+        </ul>
+
+        <h2 id="fd6">Common questions</h2>
+        <h3>Can water-damaged furniture be saved?</h3>
+        <p>Solid wood, metal, glass and stone pieces can often be dried and saved if water was clean and they are wiped down promptly. Soaked particleboard or MDF cabinets, saturated foam mattresses and heavily waterlogged upholstered sofas usually warp, break down or hold damp and need to be replaced.</p>
+
+        <h3>How do I dispose of flood-damaged furniture in Dubai?</h3>
+        <p>Document the damage for your insurer or landlord first, never leave wet furniture beside bins or near rainwater drains, and book a collection to take damaged sofas, mattresses, wardrobes, rugs and disconnected appliances from inside your home to authorised disposal or recycling facilities.</p>
+
+        <h3>Is it safe to plug in an appliance after a leak or flood?</h3>
+        <p>No. DEWA’s rain safety guidance states not to operate electrical equipment exposed to water. Keep flooded appliances unplugged and have a qualified electrical technician inspect both the home’s sockets and the appliance before use, or arrange appliance disposal.</p>
+
+        <p>Need soaked furniture, mattresses, rugs or water-damaged appliances cleared from your Dubai flat or villa? <Link href="/contact">Call us or arrange a collection</Link> and tell us what needs to go and which floor you are on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'what-is-bulky-waste',
+    title: 'What counts as bulky waste (and what doesn’t)',
+    seoTitle: 'What Counts as Bulky Waste in Dubai?',
+    excerpt: 'What counts as bulky waste in Dubai, a table of bulky, general and hazardous items, what happens after collection, and how to arrange pickup.',
+    topic: 'home',
+    image: '10',
+    date: '2026-12-29',
+    toc: [
+      { id: 'bw1', label: 'Definition' },
+      { id: 'bw2', label: 'Bulky, not bulky, and hazardous: examples' },
+      { id: 'bw3', label: 'What happens to bulky waste' },
+      { id: 'bw4', label: 'How to get bulky waste collected' },
+      { id: 'bw5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Bulky waste is oversized household waste that is too large or heavy for standard domestic bins or apartment waste chutes — in Dubai, primarily unwanted household furniture, electrical appliances (white goods) and electronics. Everyday bagged rubbish, recyclables, renovation rubble, garden green waste and hazardous materials are separate waste streams and do not belong in bulky waste.</p>
+        <p>This guide defines bulky waste using Dubai Municipality’s categories, gives a quick reference table of what is and isn’t included, and explains what happens after collection.</p>
+
+        <h2 id="bw1">Definition</h2>
+        <p>In Dubai Municipality’s terminology — set out in its <a href="https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2020</a> and <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022</a> bulky waste announcements and Section 04 of its <a href="https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" rel="noopener noreferrer" target="_blank">Waste Segregation Guide</a> (December 2024) — bulky waste covers large unwanted household items that cannot be placed inside regular waste containers, specifically:</p>
+        <ul>
+          <li><strong>Used household furniture:</strong> sofas, armchairs, beds, bed frames, mattresses, wardrobes, tables, dining chairs, desks and shelving units.</li>
+          <li><strong>Electrical appliances (white goods):</strong> fridges, freezers, washing machines, dryers, cookers, ovens and dishwashers.</li>
+          <li><strong>Household electronics:</strong> TVs, monitors, computers and other unwanted electronic equipment.</li>
+        </ul>
+        <p>Because these items jam apartment chutes, block bin rooms and contain recoverable wood, metal or electrical components, they are kept separate from routine household waste.</p>
+
+        <h2 id="bw2">Bulky, not bulky, and hazardous: examples</h2>
+        <p>If you are sorting a flat or villa clear-out in Dubai, this table shows which items count as bulky waste and which belong in another stream:</p>
+
+        <table>
+          <thead>
+            <tr><th scope="col">Category</th><th scope="col">Examples</th><th scope="col">Where it goes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Bulky waste</td><td>Sofas, armchairs, beds, mattresses, wardrobes, tables, chairs, fridges, washing machines, cookers, dishwashers and TVs</td><td>Dubai Municipality bulky waste service in eligible areas, or a private junk collection</td></tr>
+            <tr><td>Not bulky: dry recyclables</td><td>Clean paper, flattened cardboard, rinsed plastic bottles and tubs, metal cans, glass bottles and jars</td><td>Green recycling bin, clear recycling bag or a Smart Sustainability Oasis centre</td></tr>
+            <tr><td>Not bulky: general and food waste</td><td>Food scraps, tissues, greasy takeaway boxes, Styrofoam, crisp packets, broken crockery and bagged kitchen rubbish</td><td>Black general waste bin or apartment chute (brown bin for organics where provided)</td></tr>
+            <tr><td>Not bulky: renovation and garden waste</td><td>Rubble, broken tiles, plaster, concrete pieces, old kitchen units, branches, palm fronds and grass clippings</td><td>Dedicated renovation debris or garden green waste collection (never household bins)</td></tr>
+            <tr><td>Hazardous and special waste</td><td>Paint, solvents, cleaning chemicals, pesticides, fluorescent bulbs, loose batteries, gas cylinders, expired medicines and asbestos</td><td>Keep out of bins and mixed loads; use separate hazardous handling, drop-off points or supplier return</td></tr>
+          </tbody>
+        </table>
+
+        <p>For household bin sorting rules, see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link>. For paint, chemicals, batteries and gas cylinders, read <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</p>
+
+        <h2 id="bw3">What happens to bulky waste</h2>
+        <p>When bulky waste is collected properly rather than dumped in mixed general rubbish, more of it can be sorted instead of sent straight to landfill:</p>
+        <ul>
+          <li><strong>Municipal bulky waste:</strong> in its 2022 announcement, Dubai Municipality stated that recycling companies screen and recycle most of the bulky waste collected through its service for reuse.</li>
+          <li><strong>Authorised facilities and waste-to-energy:</strong> private collections such as Pickup Junk Dubai take collected furniture, appliances and household items to authorised waste disposal or recycling facilities. Non-recyclable residual waste across the emirate is increasingly diverted away from landfill towards recovery facilities such as Warsan.</li>
+        </ul>
+        <p>For the full picture of sorting and disposal routes across the city, read <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link> and <Link href="/blog/dubai-landfill-closure-2027">Dubai’s 2027 landfill goal</Link>. Leaving bulky furniture beside communal bins or on the pavement is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>.</p>
+
+        <h2 id="bw4">How to get bulky waste collected</h2>
+        <p>In Dubai, residents have two main collection routes once reusable items have been sold or donated:</p>
+        <ul>
+          <li><strong>Dubai Municipality’s free bulky waste service:</strong> available to residents outside real estate development zones, investment zones and free zones, per Dubai Municipality’s 2022 announcement and <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">official services page</a>. For full eligibility details and step-by-step instructions on how to submit a request, follow our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection guide</Link>.</li>
+          <li><strong>Private collection from inside your home:</strong> if your building or villa community sits outside municipal coverage, if you need items carried out from inside any room and any floor using the service lift, or if you are clearing bulky furniture alongside appliances, boxes, renovation leftovers or garden waste, Pickup Junk Dubai can collect everything in one arranged pickup and take it to authorised waste disposal or recycling facilities. Paint, chemicals, loose batteries and asbestos are handled and transported separately.</li>
+        </ul>
+        <p>See what we collect on our <Link href="/services/furniture-removal">old furniture removal</Link> and <Link href="/services/appliance-removal">appliance removal</Link> pages.</p>
+
+        <h2 id="bw5">Common questions</h2>
+        <h3>What is bulky waste?</h3>
+        <p>Bulky waste is oversized household waste that does not fit into domestic bins or apartment waste chutes. In Dubai Municipality’s service description, it covers used household furniture, electrical appliances (white goods) and electronics.</p>
+
+        <h3>Is a mattress bulky waste?</h3>
+        <p>Yes. An old mattress is an oversized household furniture item and must never be put in a bin room or left on the pavement. See <Link href="/blog/how-to-dispose-of-a-mattress-in-dubai">how to dispose of a mattress in Dubai</Link> for retailer take-back, donation, municipal eligibility and private collection options.</p>
+
+        <h3>What happens to bulky waste in Dubai?</h3>
+        <p>Dubai Municipality states that recycling companies screen and recycle most bulky waste collected through its service for reuse, and private collections like Pickup Junk Dubai take collected items to authorised waste disposal or recycling facilities.</p>
+
+        <p>Have bulky furniture, mattresses or appliances to clear from your Dubai home? <Link href="/contact">Book a pickup</Link> and tell us what needs to go and which floor you are on.</p>
       </>
     ),
   },
