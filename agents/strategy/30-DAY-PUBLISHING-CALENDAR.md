@@ -1583,7 +1583,7 @@
 
 #### 29B · A7 — Replacing Furniture in a Dubai Holiday Home Between Guests
 
-- **Status:** Planned · **Cluster:** Junk Removal Dubai
+- **Status:** Written 30 Dec 2026 (pushed to `main`) · **Cluster:** Junk Removal Dubai
 - **URL slug:** `/blog/replacing-furniture-in-a-holiday-home-dubai`
 - **Primary keyword:** holiday home furniture replacement dubai [S]
 - **Secondary keywords:** holiday home refresh dubai [S]
@@ -1611,7 +1611,7 @@
 
 #### 30A · B11 — Balcony Clutter in Dubai: Rules and How to Clear It
 
-- **Status:** Planned · **Cluster:** Dubai Junk Collection
+- **Status:** Skipped 30 Dec 2026 (blocked: no official Dubai Municipality page on residential balcony clutter/misuse rules or fines found) · **Cluster:** Dubai Junk Collection
 - **URL slug:** `/blog/balcony-clutter-rules-dubai`
 - **Primary keyword:** balcony rules dubai [S]
 - **Secondary keywords:** balcony misuse fine dubai [S]
@@ -1636,7 +1636,7 @@
 
 #### 30B · D12 — Declutter Before Selling or Renting Out Your Dubai Home
 
-- **Status:** Planned · **Cluster:** Renovation Removal
+- **Status:** Written 30 Dec 2026 (pushed to `main`) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/declutter-before-selling-or-renting-dubai`
 - **Primary keyword:** declutter home before selling dubai [S]
 - **Secondary keywords:** prepare home for viewings dubai [S]

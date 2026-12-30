@@ -1036,7 +1036,7 @@ export const posts: Post[] = [
         <h3>Can junk be collected from a high floor?</h3>
         <p>Yes. We collect from any floor, including high-rise apartments, using the building’s service lift.</p>
 
-        <p>Living in a tower and need things gone? <Link href="/contact">Arrange a collection</Link> and tell us your floor and what your building has said about the service lift.</p>
+        <p>Living in a tower and need things gone? <Link href="/contact">Arrange a collection</Link> and tell us your floor and what your building has said about the service lift. Managing a short-term let in a tower? See <Link href="/blog/replacing-furniture-in-a-holiday-home-dubai">replacing furniture in a Dubai holiday home between guests</Link>.</p>
       </>
     ),
   },
@@ -1403,7 +1403,7 @@ export const posts: Post[] = [
 
         <h2 id="ms5">Last-week leftovers: book a collection</h2>
         <p>Even a well-run sale leaves something behind: the sofa nobody wanted, the bed you slept on until the last night, boxes from the storeroom and the balcony chairs. Book a collection for a day or two before handover, so the home is empty when it’s inspected.</p>
-        <p>Pickup Junk Dubai collects from inside your home, from any room and any floor using the building’s service lift, so you don’t need to carry anything down. We take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect. Using a moving company too? See <Link href="/blog/movers-or-junk-removal-who-takes-leftovers-dubai">movers or junk removal: who takes the leftovers?</Link></p>
+        <p>Pickup Junk Dubai collects from inside your home, from any room and any floor using the building’s service lift, so you don’t need to carry anything down. We take everything to authorised waste disposal or recycling facilities. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> for what we collect. Using a moving company too? See <Link href="/blog/movers-or-junk-removal-who-takes-leftovers-dubai">movers or junk removal: who takes the leftovers?</Link> Clearing ahead of listing photos or viewings? Read how to <Link href="/blog/declutter-before-selling-or-renting-dubai">declutter before selling or renting out your Dubai home</Link>.</p>
 
         <h2 id="ms6">Common questions</h2>
         <h3>How early should I start a moving-out sale?</h3>
@@ -2100,7 +2100,7 @@ export const posts: Post[] = [
         <h2 id="pr5">Final collection</h2>
         <p>When you are ready to clear leftover debris, old fittings or unwanted household items left over from the refit, group everything in one accessible spot and check your building’s rules on service lifts and collection hours (see <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>).</p>
         <p>Pickup Junk Dubai collects renovation debris — including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms — as well as unwanted household clutter and packaging from inside your home, from any room and any floor using the building’s service lift. Paint and chemicals are handled and transported separately from general junk, and everything we collect goes to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> and <Link href="/services/household-junk">household junk removal</Link>.</p>
-        <p>Still planning an upcoming phase in another room? Read <Link href="/blog/clear-the-space-before-a-renovation">before a renovation: clear the space first</Link>.</p>
+        <p>Still planning an upcoming phase in another room? Read <Link href="/blog/clear-the-space-before-a-renovation">before a renovation: clear the space first</Link>. Putting the property on the market after the refit? See how to <Link href="/blog/declutter-before-selling-or-renting-dubai">declutter before selling or renting out your Dubai home</Link>.</p>
 
         <h2 id="pr6">Common questions</h2>
         <h3>What should I check after a renovation?</h3>
@@ -2469,7 +2469,7 @@ export const posts: Post[] = [
         <h2 id="lr4">Booking a collection</h2>
         <p>Check your building or community management rules before collection day — apartment towers often require a move-out permit or service-lift booking, and gated villa communities may require a visitor vehicle gate pass (see <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules in high-rise buildings</Link> and <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>).</p>
         <p>Pickup Junk Dubai clears unwanted furniture, mattresses, appliances, electronics, boxes, storeroom leftovers and balcony items from inside your rental flat or villa — from any room and any floor using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals and loose batteries are handled and transported separately from general junk. See <Link href="/services/moving-clear-outs">moving-out house clearance</Link> and <Link href="/services/furniture-removal">old furniture removal</Link>.</p>
-        <p>Sharing a move-out checklist with an outgoing tenant ahead of handover? Send them our guide to <Link href="/blog/clearing-out-before-handing-back-keys">clearing out a flat before handing back the keys</Link>.</p>
+        <p>Sharing a move-out checklist with an outgoing tenant ahead of handover? Send them our guide to <Link href="/blog/clearing-out-before-handing-back-keys">clearing out a flat before handing back the keys</Link>. Running a short-stay unit instead? See <Link href="/blog/replacing-furniture-in-a-holiday-home-dubai">replacing furniture in a Dubai holiday home between guests</Link>.</p>
 
         <h2 id="lr5">Common questions</h2>
         <h3>What can a landlord do with items left behind by a tenant in Dubai?</h3>
@@ -2718,6 +2718,163 @@ export const posts: Post[] = [
         <p>Dubai Municipality states that recycling companies screen and recycle most bulky waste collected through its service for reuse, and private collections like Pickup Junk Dubai take collected items to authorised waste disposal or recycling facilities.</p>
 
         <p>Have bulky furniture, mattresses or appliances to clear from your Dubai home? <Link href="/contact">Book a pickup</Link> and tell us what needs to go and which floor you are on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'replacing-furniture-in-a-holiday-home-dubai',
+    title: 'Replacing furniture in a Dubai holiday home between guests',
+    seoTitle: 'Holiday Home Furniture Replacement Dubai',
+    excerpt: 'How to replace furniture in a Dubai holiday home between bookings: DET standards, scheduling deliveries and removal, building access, and a refresh checklist.',
+    topic: 'home',
+    image: '14',
+    date: '2026-12-30',
+    toc: [
+      { id: 'hh1', label: 'When to refresh holiday-home furniture' },
+      { id: 'hh2', label: 'Planning around guest bookings' },
+      { id: 'hh3', label: 'Old furniture: resell, donate or dispose' },
+      { id: 'hh4', label: 'Building access and timing' },
+      { id: 'hh5', label: 'A holiday-home refresh checklist' },
+      { id: 'hh6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To replace furniture in a Dubai holiday home between guests without losing bookings, block a realistic maintenance gap on your calendar, order replacement pieces and confirm delivery windows before touching the unit, clear old furniture and packaging out before new deliveries arrive, and book your building’s move-out permit and service lift well ahead of changeover day.</p>
+        <p>This practical guide is for Dubai holiday-home owners, short-stay hosts and property managers planning a single-item swap or a full apartment refresh.</p>
+
+        <h2 id="hh1">When to refresh holiday-home furniture</h2>
+        <p>Short-stay apartments and villas wear faster than owner-occupied homes because luggage, frequent check-ins and regular deep cleaning take a steady toll on high-touch surfaces. Common signs a piece is due for replacement include:</p>
+        <ul>
+          <li><strong>Sofas, sofa-beds and dining chairs:</strong> flattened cushions, stained upholstery that no longer cleans cleanly, loose legs or stiff fold-out mechanisms.</li>
+          <li><strong>Mattresses and bed frames:</strong> sagging centres, creaking slats or chipped headboards that show up quickly in guest reviews.</li>
+          <li><strong>Tables, TV units and wardrobes:</strong> swollen edges from damp mopping, peeling veneer or sticking sliding doors.</li>
+          <li><strong>Balcony furniture:</strong> sun-faded cushions, rusted frames or brittle outdoor chairs that detract from listing photos.</li>
+        </ul>
+        <p>In Dubai, short-term rental apartments and villas are regulated by the Dubai Department of Economy and Tourism (DET). On its <a href="https://www.dubaidet.gov.ae/en/licences-and-permits/hospitality-services-and-permits" rel="noopener noreferrer" target="_blank">Hospitality services and permits page</a> and <a href="https://www.dubaidet.gov.ae/en/our-services/issue-a-new-holiday-homes-permit" rel="noopener noreferrer" target="_blank">New Holiday Homes permit issuance page</a> (checked 30 December 2026), DET states that individuals and operators must register units on the Holiday Homes portal and complete self-classification prior to listing, and that permits must be displayed inside the unit. Keeping furnishings clean, functional and consistent with your unit’s DET classification criteria avoids surprises at renewal or inspection — always check current classification standards directly in DET’s official Holiday Homes guides.</p>
+
+        <h2 id="hh2">Planning around guest bookings</h2>
+        <p>Most refresh headaches come from trying to squeeze old-item removal, new furniture delivery, assembly and cleaning into a tight back-to-back check-out and check-in window:</p>
+        <ul>
+          <li><strong>Use shoulder days or block a dedicated buffer:</strong> schedule multi-item refreshes during a natural mid-week gap or quieter season, leaving at least one clear night between guests so a late delivery truck never clashes with an incoming arrival.</li>
+          <li><strong>Order replacements first:</strong> confirm stock availability and exact delivery dates with your furniture supplier before arranging removal of the old pieces, especially for beds, mattresses and dining sets.</li>
+          <li><strong>Clear out before new items arrive:</strong> removing the old sofa, bed frame or wardrobe first gives delivery crews clear floors and corridors and keeps rooms from turning into a maze of boxes.</li>
+          <li><strong>Leave time for finishing trades:</strong> book deep cleaning, touch-up painting, wall mounting and updated listing photography separately after all old furniture and delivery cartons are out.</li>
+        </ul>
+
+        <h2 id="hh3">Old furniture: resell, donate or dispose</h2>
+        <p>Decide early what happens to every replaced item so nothing ends up stacked on the balcony or in a utility cupboard:</p>
+        <ul>
+          <li><strong>Resell early if undamaged:</strong> matching dining sets, solid wood tables, clean accent chairs and working appliances can be listed on online marketplaces before your refresh window, with buyer pickup timed for check-out day.</li>
+          <li><strong>Donate clean, usable items:</strong> check directly whether a local charity accepts used furniture or mattresses and whether it collects from residential towers.</li>
+          <li><strong>Dispose of worn or broken pieces properly:</strong> stained mattresses, sagging sofas, chipped flat-pack wardrobes and faulty appliances rarely resell. Never leave old furniture beside building bin rooms or on the street — book a collection from inside the unit.</li>
+        </ul>
+        <p>For a full breakdown of disposal routes, see <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link> and <Link href="/blog/how-to-dispose-of-a-mattress-in-dubai">how to dispose of a mattress in Dubai</Link>.</p>
+
+        <h2 id="hh4">Building access and timing</h2>
+        <p>In Dubai apartment towers and gated communities, building access rules often dictate the schedule more than the furniture itself:</p>
+        <ul>
+          <li><strong>Move-in and move-out approvals:</strong> ask building management whether you need separate move-out and move-in NOCs, security registration for vehicle plates, or ID copies for both the removal crew and the delivery team.</li>
+          <li><strong>Service-lift bookings and quiet hours:</strong> many towers restrict bulky furniture movements to weekday daytime slots and require advance service-lift reservations. See <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">service lifts and building rules in high-rise buildings</Link>.</li>
+          <li><strong>Coordinate clear corridors and loading bays:</strong> check loading-bay height limits and reserve a clear staging spot inside the apartment before collection starts; see <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</li>
+        </ul>
+        <p>Pickup Junk Dubai collects old sofas, armchairs, beds, bed frames, mattresses, wardrobes, dining tables, desks, shelving, outdoor balcony pieces, rugs, appliances, TVs and leftover packaging boxes from inside your holiday home — from any room and any floor, using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/furniture-removal">old furniture removal</Link> and <Link href="/services/appliance-removal">appliance removal</Link>.</p>
+
+        <h2 id="hh5">A holiday-home refresh checklist</h2>
+        <ol>
+          <li><strong>Walk the unit against your inventory:</strong> list every worn piece to replace, check room and lift measurements, and confirm your unit still matches your DET Holiday Homes listing details.</li>
+          <li><strong>Order new furniture and block the calendar:</strong> lock in supplier delivery dates and block a realistic buffer between check-out and the next check-in.</li>
+          <li><strong>Arrange building permissions:</strong> submit any required move-out/move-in NOC and book the service lift in advance.</li>
+          <li><strong>Tag what stays vs what goes:</strong> mark remaining furniture and appliances clearly so only unwanted items are removed, and unplug any old appliances beforehand.</li>
+          <li><strong>Remove old pieces, then deliver and assemble:</strong> clear old furniture first, bring in new pieces, collect leftover cartons and protective wrap, and bring in your cleaning team afterwards.</li>
+          <li><strong>Re-photograph and inspect:</strong> update your listing photos if the look changed, verify the DET permit remains displayed, and check every room before the next guest checks in.</li>
+        </ol>
+
+        <h2 id="hh6">Common questions</h2>
+        <h3>How do I replace furniture without losing bookings?</h3>
+        <p>Confirm stock and delivery dates before touching the unit, schedule the swap during a natural mid-week or off-peak gap rather than a tight check-out/check-in turnaround, secure building NOCs and service-lift slots early, and remove old items right before the new delivery arrives.</p>
+
+        <h3>What do I do with old holiday-home furniture in Dubai?</h3>
+        <p>Sell or donate clean, usable pieces ahead of changeover day, and arrange a private collection from inside the unit for worn sofas, stained mattresses, chipped wardrobes, old balcony sets and broken appliances so everything goes to authorised disposal or recycling facilities.</p>
+
+        <h3>Do I need building permission to swap furniture in a Dubai tower?</h3>
+        <p>Most residential towers and managed communities require advance notice, a move-out or move-in permit and a booked service-lift slot for large items. Check your building management’s exact requirements and permitted hours before scheduling removal or delivery.</p>
+
+        <p>Refreshing a Dubai holiday home between guests? {site.phone ? <>WhatsApp or call us on {site.phone}, or </> : null}<Link href="/contact">contact us online</Link> with the items to remove, your building and your floor so we can arrange the collection.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'declutter-before-selling-or-renting-dubai',
+    title: 'Declutter before selling or renting out your Dubai home',
+    seoTitle: 'Declutter Before Selling a Dubai Home',
+    excerpt: 'How to declutter before selling or renting out a Dubai home: room-by-room priorities, storage vs disposal, quick pre-photo fixes, and booking a clear-out.',
+    topic: 'home',
+    image: '01',
+    date: '2026-12-30',
+    toc: [
+      { id: 'ds1', label: 'Why decluttering matters for viewings' },
+      { id: 'ds2', label: 'Room-by-room viewing checklist' },
+      { id: 'ds3', label: 'Storage vs disposal' },
+      { id: 'ds4', label: 'Quick fixes before property photos' },
+      { id: 'ds5', label: 'Booking a clear-out' },
+      { id: 'ds6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To declutter before selling or renting out your Dubai home, clear overcrowded surfaces, oversized extra furniture, packed cupboards and cluttered balconies before your agent schedules listing photos or viewings. Buyers and prospective tenants judge a flat or villa by how bright, spacious and well-kept the rooms feel — and clearing unwanted items early also shrinks what you have to move or hand over later.</p>
+        <p>This guide focuses on preparing an apartment, townhouse or villa for marketing photos and viewings. When you are ready for the move itself, use our <Link href="/blog/moving-out-room-by-room-guide">room-by-room moving-out checklist</Link>.</p>
+
+        <h2 id="ds1">Why decluttering matters for viewings</h2>
+        <p>Property photography and in-person viewings highlight clutter much more sharply than everyday living does:</p>
+        <ul>
+          <li><strong>Wide-angle listing photos magnify clutter:</strong> stacks of boxes, extra chairs, trailing cables and crowded kitchen counters make living rooms and bedrooms look smaller on portal listings.</li>
+          <li><strong>Viewers open storage spaces:</strong> buyers and tenants routinely look inside built-in wardrobes, kitchen cabinets, utility cupboards, maid’s rooms and storerooms to check whether there is enough room for their own belongings.</li>
+          <li><strong>Natural light sells the layout:</strong> bulky shelving, drying racks or stacked cartons beside floor-to-ceiling windows and balcony doors block daylight and distract from views.</li>
+        </ul>
+
+        <h2 id="ds2">Room-by-room viewing checklist</h2>
+        <p>Work through the spaces that shape first impressions and appear in listing photos first:</p>
+        <ul>
+          <li><strong>Entrance and living area:</strong> clear shoe piles, spare occasional tables, broken floor lamps, unused electronics, excess magazines and bulky pieces that narrow walkways.</li>
+          <li><strong>Kitchen:</strong> empty countertops of rarely used small appliances, old packaging and duplicate utensils, and clear expired items and old bags from under the sink and pantry shelves.</li>
+          <li><strong>Bedrooms and built-in wardrobes:</strong> clear bedside clutter, strip outgrown or unused items from under beds, and reduce wardrobe contents so shelves and hanging rails look roomy rather than jammed.</li>
+          <li><strong>Bathrooms:</strong> clear old toiletries, worn bath mats and spare baskets from vanity tops and shower ledges.</li>
+          <li><strong>Balcony, storeroom and garage:</strong> remove cracked plant pots, faded plastic chairs, stacked delivery cartons, broken toys and unused tools. For packed utility spaces, see our <Link href="/blog/time-to-clear-your-storeroom">storeroom declutter checklist</Link> and <Link href="/blog/garage-clear-out-dubai-villa">clearing out a villa garage in Dubai</Link>.</li>
+        </ul>
+
+        <h2 id="ds3">Storage vs disposal</h2>
+        <p>If you are still living in the home while it is on the market, avoid shifting clutter from one room into another cupboard — decide cleanly between short-term storage and letting items go:</p>
+        <ul>
+          <li><strong>Put in short-term storage:</strong> seasonal items, extra personal boxes and good-quality furniture you definitely plan to keep for your next home, when removing them opens up floor space for photos and viewings.</li>
+          <li><strong>Sell or donate:</strong> clean, working furniture, rugs and kitchenware you will not take with you; see <Link href="/blog/moving-out-sale-dubai-sell-donate-clear">running a moving-out sale in Dubai</Link>.</li>
+          <li><strong>Dispose of now:</strong> chipped flat-pack furniture, worn mattresses, broken lamps, mismatched spares, old boxes and long-forgotten storeroom clutter. Paying to store or move items you do not want only delays the job.</li>
+        </ul>
+
+        <h2 id="ds4">Quick fixes before property photos</h2>
+        <p>Once excess clutter is out, a few simple checks prepare the property for the photographer and the first week of viewings:</p>
+        <ul>
+          <li><strong>Clear window lines and balcony doors:</strong> open blinds and curtains fully and remove anything blocking glass doors or terrace views.</li>
+          <li><strong>Tidy leftover renovation spares:</strong> keep a small neatly labelled set of matching spare tiles if useful for the buyer, and keep old paint tins, cleaning chemicals, solvents and loose batteries completely separate from general rubbish — see <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+          <li><strong>Hide cords and personal paperwork:</strong> tuck away loose chargers, routers and personal documents before photos are taken.</li>
+          <li><strong>Book repairs, touch-up painting and deep cleaning afterwards:</strong> arrange handyman fixes, wall touch-ups and deep cleaning separately once unwanted furniture and boxes have been removed so floors and walls stay spotless.</li>
+        </ul>
+
+        <h2 id="ds5">Booking a clear-out</h2>
+        <p>If you have several rooms of clutter, old furniture or a packed storeroom to clear before your agent visits, booking one collection gets the home camera-ready without multiple car trips. Check with your building or community management beforehand about service-lift reservations, move-out permits or villa visitor gate passes.</p>
+        <p>Pickup Junk Dubai collects household clutter, boxes, toys, lamps, rugs, kitchenware, suitcases, storeroom leftovers, sofas, beds, mattresses, wardrobes, tables, shelving, outdoor balcony furniture and old appliances from inside your flat or villa — from any room and any floor, using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals and loose batteries are handled and transported separately from general junk. See <Link href="/services/household-junk">household junk removal</Link> and <Link href="/services/furniture-removal">old furniture removal</Link>.</p>
+        <p>Preparing a rental unit after a tenant has already moved out? See <Link href="/blog/clearing-a-rental-between-tenants-dubai">clearing a rental between tenants: a landlord’s guide</Link>.</p>
+
+        <h2 id="ds6">Common questions</h2>
+        <h3>Should I declutter before selling or renting out my Dubai home?</h3>
+        <p>Yes. Clearing excess furniture, countertop clutter, packed cupboards and crowded balconies before listing photos and viewings helps buyers and prospective tenants see the true size, light and storage space of the property.</p>
+
+        <h3>What should I remove before property photos?</h3>
+        <p>Clear kitchen worktops, bathroom vanities, entrance shoe piles, excess chairs or side tables blocking walkways, balcony clutter, stacked cartons, visible cables and anything overflowing from wardrobes or storerooms.</p>
+
+        <h3>Should I store extra furniture or dispose of it before listing?</h3>
+        <p>Store only good-condition pieces and personal belongings you definitely plan to keep in your next home. Sell, donate or book a collection for worn-out furniture, broken items and storeroom leftovers rather than paying to move or store them.</p>
+
+        <p>Getting a Dubai flat or villa ready for listing photos and viewings? <Link href="/contact">Schedule a pickup</Link> and tell us what needs clearing and where you are in Dubai.</p>
       </>
     ),
   },

@@ -106,6 +106,7 @@ export const services: Service[] = [
       { before: 'Checking the public service first? Read ', href: '/blog/dubai-municipality-bulky-waste-collection-guide', anchor: 'how Dubai Municipality bulky waste collection works', after: '.' },
       { before: 'Not sure which items count? See ', href: '/blog/what-is-bulky-waste', anchor: 'what counts as bulky waste (and what doesn’t)', after: '.' },
       { before: 'Clearing up after heavy rain or a leak? Read our guide to ', href: '/blog/flood-damaged-furniture-disposal-dubai', anchor: 'flood-damaged furniture disposal in Dubai', after: '.' },
+      { before: 'Managing a short-term let? See ', href: '/blog/replacing-furniture-in-a-holiday-home-dubai', anchor: 'replacing furniture in a Dubai holiday home between guests', after: '.' },
     ],
   },
   {
@@ -152,6 +153,7 @@ export const services: Service[] = [
       { before: 'Renovating soon? Read ', href: '/blog/clear-the-space-before-a-renovation', anchor: 'how to clear a room before a renovation', after: '.' },
       { before: 'Reclaiming space in a villa? Follow our guide to ', href: '/blog/garage-clear-out-dubai-villa', anchor: 'clearing out a villa garage in Dubai', after: '.' },
       { before: 'Tackling a packed cupboard or utility room? See our ', href: '/blog/time-to-clear-your-storeroom', anchor: 'storeroom declutter checklist', after: '.' },
+      { before: 'Preparing a property for photos or viewings? Read how to ', href: '/blog/declutter-before-selling-or-renting-dubai', anchor: 'declutter before selling or renting out your Dubai home', after: '.' },
     ],
   },
   {
