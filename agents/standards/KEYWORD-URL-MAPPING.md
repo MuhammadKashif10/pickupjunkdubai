@@ -13,7 +13,7 @@
 5. **Status values:** `Implemented` (title/H1/content target it, verified) · `Partial` (targeted but content gap) · `Planned` · `Blocked` (needs owner info) · `Watch` (risk noted).
 6. Keep titles here in sync with the live site after each change.
 
-## Indexable URLs (107 in the local build of 30 Dec 2026)
+## Indexable URLs (107, live 30 Dec 2026)
 
 ### Core pages
 
@@ -50,7 +50,7 @@ These pages exist in the code and the local build (sitemap: 23 URLs locally) but
 
 ### Indexable area pages (54)
 
-**Built 30 Dec 2026, not deployed.** All target "junk removal {area}" [Transactional, local]. Title: `Junk Removal in {Area} — Pickup Junk Dubai`. Each page is written individually (`lib/areas/`), with a top-four service list that supports, but does not target, the service keywords. No service + area pages exist or should be created. Evidence: "junk removal {area}" was seen in autocomplete for Marina, Business Bay, JVC and Al Barsha [SERP]; the rest are [S] until Keyword Planner data exists.
+**Live since 30 Dec 2026.** All target "junk removal {area}" [Transactional, local]. Title: `Junk Removal in {Area} — Pickup Junk Dubai`. Each page is written individually (`lib/areas/`), with a top-four service list that supports, but does not target, the service keywords. No service + area pages exist or should be created. Evidence: "junk removal {area}" was seen in autocomplete for Marina, Business Bay, JVC and Al Barsha [SERP]; the rest are [S] until Keyword Planner data exists.
 
 | URL | Primary keyword | Change |
 |---|---|---|
@@ -119,7 +119,7 @@ These pages exist in the code and the local build (sitemap: 23 URLs locally) but
 
 ## Non-indexed URLs (no primary keyword assigned)
 
-- **No area page is `noindex` any more (30 Dec 2026, not deployed).** All 54 have their own content.
+- **No area page is `noindex` any more (live 30 Dec 2026).** All 54 have their own content.
 - **Planned articles (no page yet):** see [Planned (not live)](#planned-not-live) below and [CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md#planned).
 
 ## Reserved and unassigned keywords
