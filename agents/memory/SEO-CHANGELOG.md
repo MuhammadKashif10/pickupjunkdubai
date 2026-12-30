@@ -15,7 +15,7 @@
 
 ---
 
-### 2026-12-30 — Day 29B & 30B articles: A7 holiday home furniture replacement, D12 declutter before selling or renting (B11 blocked)  (pending commit, pushed: yes, owner go-ahead in chat)
+### 2026-12-30 — Day 29B & 30B articles: A7 holiday home furniture replacement, D12 declutter before selling or renting (B11 blocked)  (`a39de7c`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 29A · B3 (29 Dec 2026), next in day order: **29B · A7** is ready (official DET Holiday Homes primary pages opened and verified directly); **30A · B11** skipped (blocked: no official Dubai Municipality page on residential balcony clutter/misuse rules or fines found across `dm.gov.ae`, `mediaoffice.ae`, `dlp.dubai.gov.ae` or `u.ae`); **30B · D12** is ready (`OWN`, zero blockers). This completes all ready, unblocked articles in the 30-day publishing calendar. Published **A7** and **D12**.
 - **Published:** `/blog/replacing-furniture-in-a-holiday-home-dubai` (A7) and `/blog/declutter-before-selling-or-renting-dubai` (D12), both with `date: 2026-12-30`.
@@ -25,6 +25,7 @@
 - **Images:** image-generation model `gemini-nano-banana-3` remained in quota cooldown (~1h 54m remaining at generation time), so both articles use distinct, existing 1200×896 WebP covers (`14-service-moving.webp` for A7, `01-home-about.webp` for D12) with no adjacent duplicate thumbnails on `/` or `/blog`; custom generated images can be swapped in once quota resets.
 - **Links:** Out: A7 → `/services/furniture-removal`, `/services/appliance-removal`, furniture guide, A2, A12, A11, `/contact`, official DET pages; D12 → `/services/household-junk`, `/services/furniture-removal`, moving-out room-by-room guide, A9, A8, A6, C7, B8, `/contact`. In: B8, A12 and `furniture-removal` `related` → A7; A6, D7 and `household-junk` `related` → D12; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (88 pages); local server (3456, stopped afterwards): all routes 200, one H1, canonical, no robots restriction, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 59 internal links / 0 broken; sitemap 59 URLs incl. both; `/llms.txt` lists both; banned-terms scan clean; Playwright at 390 and 1366 px across `/`, `/blog`, A7 and D12: 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
+- **Live check (30 Dec 2026, ~72 seconds after push of `a39de7c`):** both article URLs return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 59 URLs.
 
 ### 2026-12-29 — Day 26B & 29A articles: A10 flood-damaged furniture disposal, B3 what counts as bulky waste (D10, B9, E12, B10 blocked)  (`a94ec21`, pushed: yes, owner go-ahead in chat)
 
