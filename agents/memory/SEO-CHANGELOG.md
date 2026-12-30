@@ -15,6 +15,16 @@
 
 ---
 
+### 2026-12-30 — 54 area pages, 8 extended service pages, grouped areas directory  (this commit, pushed: yes, owner go-ahead in chat)
+
+- **Owner request:** at least 50 unique area pages, complete service pages and a directory.
+- **Areas:** 25 → 54. 29 new; all 25 existing rewritten at the same URLs; `noindex` removed from 19. Facts read from Bayut area guides ([AREA-SOURCES.md](AREA-SOURCES.md)). Seven candidates left out because nothing could be verified.
+- **Services:** all 8 extended (`lib/service-details.ts`). No new service page: debris removal and hazardous waste still wait for the owner's DM transport status.
+- **Directory:** `/areas` grouped into 10 parts of the city with jump links. Home links to 15 areas and the directory.
+- **Schema:** `Service` added to area pages (no address or geo).
+- **Checks (local build):** lint, tsc, build (117 pages); 107 sitemap URLs 200; titles ≤ 60 and descriptions 70–160 on area and service pages; one H1, canonical, JSON-LD matches visible FAQs; 0 broken links or images; every area has ≥ 5 inbound links; area similarity average 3.7%, highest 7.0%; 204 page views at 390/820/1366 px without overflow or console errors; Lighthouse mobile 96–100 performance, 100 for accessibility, best practices and SEO (4 pages, lab).
+- **Not measured:** keyword volumes, field Core Web Vitals, Search Console.
+
 ### 2026-12-30 — Day 29B & 30B articles: A7 holiday home furniture replacement, D12 declutter before selling or renting (B11 blocked)  (`a39de7c`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** after 29A · B3 (29 Dec 2026), next in day order: **29B · A7** is ready (official DET Holiday Homes primary pages opened and verified directly); **30A · B11** skipped (blocked: no official Dubai Municipality page on residential balcony clutter/misuse rules or fines found across `dm.gov.ae`, `mediaoffice.ae`, `dlp.dubai.gov.ae` or `u.ae`); **30B · D12** is ready (`OWN`, zero blockers). This completes all ready, unblocked articles in the 30-day publishing calendar. Published **A7** and **D12**.

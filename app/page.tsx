@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Cta, FaqSection, HowItWorks, Photo, ServiceCards, WhatsAppButton } from '@/components/ui';
-import { confirmed, homeFaq, priorityAreas, services } from '@/lib/content';
+import { areas, confirmed, featuredAreas, homeFaq, services } from '@/lib/content';
 import PostCard from '@/components/PostCard';
 import { toCard } from '@/lib/blog-cards';
 import { latestPosts } from '@/lib/posts';
@@ -149,10 +149,10 @@ export default function HomePage() {
                 We collect from apartments, villas and offices across Dubai. Find your area, or just tell us where you
                 are when you get in touch.
               </p>
-              <p style={{ marginTop: 20 }}><Link className="more" href="/areas">All areas</Link></p>
+              <p style={{ marginTop: 20 }}><Link className="more" href="/areas">All {areas.length} areas</Link></p>
             </div>
             <ul className="linkcols">
-              {priorityAreas.map((a) => (
+              {featuredAreas.map((a) => (
                 <li key={a.slug}><Link href={`/areas/${a.slug}`}>{a.name}</Link></li>
               ))}
             </ul>

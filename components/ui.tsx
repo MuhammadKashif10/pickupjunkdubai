@@ -97,6 +97,17 @@ export function HowItWorks({ image = '02', soft = true }: { image?: ImageKey; so
   );
 }
 
+/** Numbered steps written for one page (services and areas). */
+export function Steps({ items, flush }: { items: [string, string][]; flush?: boolean }) {
+  return (
+    <ol className="steps" style={flush ? { marginTop: 0 } : undefined}>
+      {items.map(([title, text], i) => (
+        <li key={title}><span className="step-n" aria-hidden="true">{i + 1}</span><h3>{title}</h3><p>{text}</p></li>
+      ))}
+    </ol>
+  );
+}
+
 export function FaqSection({
   title,
   items,

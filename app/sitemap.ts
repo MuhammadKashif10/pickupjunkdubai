@@ -13,8 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages.map((p) => ({ url: absoluteUrl(p) })),
     ...services.map((s) => ({ url: absoluteUrl(`/services/${s.slug}`) })),
-    // Only indexable areas (with their own content); the rest are noindex.
-    ...areas.filter((a) => a.indexable).map((a) => ({ url: absoluteUrl(`/areas/${a.slug}`) })),
+    ...areas.map((a) => ({ url: absoluteUrl(`/areas/${a.slug}`) })),
     // Only published posts (with a written article) are listed.
     ...publishedPosts.map((p) => {
       const lastModified = p.updated ?? p.date;

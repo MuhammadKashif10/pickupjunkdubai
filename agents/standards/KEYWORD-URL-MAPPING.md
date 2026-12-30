@@ -13,7 +13,7 @@
 5. **Status values:** `Implemented` (title/H1/content target it, verified) · `Partial` (targeted but content gap) · `Planned` · `Blocked` (needs owner info) · `Watch` (risk noted).
 6. Keep titles here in sync with the live site after each change.
 
-## Indexable URLs (21 — matches the sitemap)
+## Indexable URLs (107 in the local build of 30 Dec 2026)
 
 ### Core pages
 
@@ -48,18 +48,66 @@ These pages exist in the code and the local build (sitemap: 23 URLs locally) but
 
 **Home page (5 Dec 2026, not deployed):** primary unchanged (junk removal dubai; "junk collection dubai" secondary). Google UAE returns almost the same results for both [SERP, 5 Dec 2026], which confirms one URL for both. The new home page links to all 8 services, 6 areas and the published guides.
 
-### Indexable area pages (6)
+### Indexable area pages (54)
 
-All target "junk removal {area}" [Transactional, local]. Audience: residents and offices in that community. Template: `Junk Removal in {Area} — Pickup Junk Dubai`.
+**Built 30 Dec 2026, not deployed.** All target "junk removal {area}" [Transactional, local]. Title: `Junk Removal in {Area} — Pickup Junk Dubai`. Each page is written individually (`lib/areas/`), with a top-four service list that supports, but does not target, the service keywords. No service + area pages exist or should be created. Evidence: "junk removal {area}" was seen in autocomplete for Marina, Business Bay, JVC and Al Barsha [SERP]; the rest are [S] until Keyword Planner data exists.
 
-| URL | Primary keyword | Status | Evidence |
-|---|---|---|---|
-| `/areas/al-barsha` | junk removal al barsha | Implemented | [SERP] |
-| `/areas/business-bay` | junk removal business bay | Watch (86.6% similar to JLT) | [SERP] |
-| `/areas/dubai-marina` | junk removal dubai marina | Implemented | [SERP] |
-| `/areas/jumeirah-lake-towers` | junk removal jlt | Watch (86.6% similar to Business Bay) | [S] no area-specific completion |
-| `/areas/jumeirah-village-circle` | junk removal jvc | Implemented | [SERP] |
-| `/areas/mirdif` | junk removal mirdif | Implemented | [S] no area-specific completion |
+| URL | Primary keyword | Change |
+|---|---|---|
+| `/areas/dubai-marina` | junk removal dubai marina | Rewritten |
+| `/areas/jumeirah-beach-residence` | junk removal jbr | Rewritten, noindex removed |
+| `/areas/jumeirah-lake-towers` | junk removal jlt | Rewritten |
+| `/areas/palm-jumeirah` | junk removal palm jumeirah | Rewritten, noindex removed |
+| `/areas/al-sufouh` | junk removal al sufouh | New |
+| `/areas/the-greens` | junk removal the greens | Rewritten, noindex removed |
+| `/areas/emirates-hills` | junk removal emirates hills | New |
+| `/areas/the-springs` | junk removal the springs | New |
+| `/areas/the-meadows` | junk removal the meadows | New |
+| `/areas/jumeirah-park` | junk removal jumeirah park | New |
+| `/areas/jumeirah-islands` | junk removal jumeirah islands | New |
+| `/areas/al-barsha` | junk removal al barsha | Rewritten |
+| `/areas/al-quoz` | junk removal al quoz | Rewritten, noindex removed |
+| `/areas/jumeirah-village-circle` | junk removal jvc | Rewritten |
+| `/areas/dubai-hills-estate` | junk removal dubai hills estate | Rewritten, noindex removed |
+| `/areas/arjan` | junk removal arjan | New |
+| `/areas/arabian-ranches` | junk removal arabian ranches | Rewritten, noindex removed |
+| `/areas/motor-city` | junk removal motor city | Rewritten, noindex removed |
+| `/areas/sports-city` | junk removal sports city | Rewritten, noindex removed |
+| `/areas/jumeirah-golf-estates` | junk removal jumeirah golf estates | New |
+| `/areas/town-square` | junk removal town square | New |
+| `/areas/mudon` | junk removal mudon | New |
+| `/areas/al-furjan` | junk removal al furjan | Rewritten, noindex removed |
+| `/areas/discovery-gardens` | junk removal discovery gardens | Rewritten, noindex removed |
+| `/areas/jebel-ali` | junk removal jebel ali | New |
+| `/areas/dubai-investments-park` | junk removal dubai investments park | New |
+| `/areas/downtown-dubai` | junk removal downtown dubai | Rewritten, noindex removed |
+| `/areas/business-bay` | junk removal business bay | Rewritten |
+| `/areas/difc` | junk removal difc | New |
+| `/areas/al-satwa` | junk removal al satwa | New |
+| `/areas/jumeirah` | junk removal jumeirah | Rewritten, noindex removed |
+| `/areas/umm-suqeim` | junk removal umm suqeim | New |
+| `/areas/al-safa` | junk removal al safa | New |
+| `/areas/al-wasl` | junk removal al wasl | New |
+| `/areas/deira` | junk removal deira | Rewritten, noindex removed |
+| `/areas/bur-dubai` | junk removal bur dubai | Rewritten, noindex removed |
+| `/areas/karama` | junk removal al karama | Rewritten, noindex removed |
+| `/areas/oud-metha` | junk removal oud metha | New |
+| `/areas/al-jaddaf` | junk removal al jaddaf | New |
+| `/areas/al-garhoud` | junk removal al garhoud | New |
+| `/areas/dubai-festival-city` | junk removal dubai festival city | New |
+| `/areas/dubai-creek-harbour` | junk removal dubai creek harbour | New |
+| `/areas/mirdif` | junk removal mirdif | Rewritten |
+| `/areas/al-warqa` | junk removal al warqa | New |
+| `/areas/al-khawaneej` | junk removal al khawaneej | New |
+| `/areas/al-mizhar` | junk removal al mizhar | New |
+| `/areas/muhaisnah` | junk removal muhaisnah | New |
+| `/areas/al-qusais` | junk removal al qusais | Rewritten, noindex removed |
+| `/areas/al-nahda` | junk removal al nahda | Rewritten, noindex removed |
+| `/areas/al-twar` | junk removal al twar | New |
+| `/areas/dubai-silicon-oasis` | junk removal dubai silicon oasis | Rewritten, noindex removed |
+| `/areas/international-city` | junk removal international city | Rewritten, noindex removed |
+| `/areas/ras-al-khor` | junk removal ras al khor | New |
+| `/areas/nad-al-sheba` | junk removal nad al sheba | New |
 
 ### Articles (3 published)
 
@@ -71,8 +119,7 @@ All target "junk removal {area}" [Transactional, local]. Audience: residents and
 
 ## Non-indexed URLs (no primary keyword assigned)
 
-- **19 area pages are `noindex,follow`:** al-furjan, al-nahda, al-quoz, al-qusais, arabian-ranches, bur-dubai, **deira**, discovery-gardens, **downtown-dubai**, dubai-hills-estate, dubai-silicon-oasis, international-city, jumeirah, jumeirah-beach-residence, karama, motor-city, palm-jumeirah, sports-city, the-greens.
-- Deira and Downtown were made `noindex` on 4 Dec 2026 because they were 87–90% similar to Business Bay. To make an area indexable again, write a unique `intro`, set `indexable: true`, then add its row above.
+- **No area page is `noindex` any more (30 Dec 2026, not deployed).** All 54 have their own content.
 - **Planned articles (no page yet):** see [Planned (not live)](#planned-not-live) below and [CONTENT-REGISTRY.md](../memory/CONTENT-REGISTRY.md#planned).
 
 ## Reserved and unassigned keywords

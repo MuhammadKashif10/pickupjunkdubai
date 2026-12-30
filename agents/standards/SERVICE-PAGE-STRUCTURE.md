@@ -5,6 +5,8 @@
 
 All six service pages are generated from the `services` array in `lib/content.ts` by `app/services/[slug]/page.tsx` [AC]. **Change content in `lib/content.ts`, not in the page template.** A new service needs owner confirmation that the business offers it, plus a cannibalisation review.
 
+> **Since 30 Dec 2026** the long-form copy (overview, benefits, limits, steps, use cases, FAQs, related services, CTA) is in `lib/service-details.ts`, one entry per service, and replaces the old `faq` field and the shared "How it works" block. Rendered order: hero → overview → benefits → items and limits → steps → use cases → FAQs → related advice → areas → other services → CTA. Unconfirmed items are worded "ask us first".
+
 ## Data fields (per service) [AC]
 
 | Field | Purpose | Rule |

@@ -1,22 +1,16 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Crumbs, Cta, Panel, Photo } from '@/components/ui';
-import { areas } from '@/lib/content';
+import { areas, areasByRegion, services } from '@/lib/content';
 import { pageMeta } from '@/lib/seo';
 
 export const metadata: Metadata = pageMeta({
   title: 'Areas We Cover for Junk Removal in Dubai',
-  description:
-    'Junk removal across Dubai, from Dubai Marina and JLT to Business Bay and Mirdif. Find your area, or tell us where you are.',
+  description: `Junk removal across Dubai: ${areas.length} communities from Dubai Marina and JLT to Deira, Mirdif and Jebel Ali. Find your area and see how collections work there.`,
   path: '/areas',
 });
 
 export default function AreasPage() {
-  const groups = areas.reduce<Record<string, typeof areas>>((acc, a) => {
-    (acc[a.name[0]] ||= []).push(a);
-    return acc;
-  }, {});
-
   return (
     <>
       <main id="main">
@@ -26,8 +20,8 @@ export default function AreasPage() {
             <div>
               <h1 id="page-title" className="h1">Areas we cover in Dubai</h1>
               <p className="lede">
-                Pickup Junk Dubai collects all kinds of junk in Dubai. Find your area below, or tell us where you are
-                when you get in touch.
+                Pickup Junk Dubai collects across the city, from homes and offices. Choose from {areas.length} communities
+                below to see what we collect there and what to tell us about access.
               </p>
               <div className="btns"><Link className="btn btn-primary" href="/contact">Request a collection</Link></div>
             </div>
@@ -35,26 +29,48 @@ export default function AreasPage() {
           </div>
         </section>
 
-        <section className="section line-top" aria-labelledby="az-title">
+        <nav className="section line-top" aria-labelledby="jump-title" style={{ paddingBottom: 0 }}>
           <div className="wrap">
-            <h2 id="az-title" className="h2" style={{ marginBottom: 40 }}>Find your area</h2>
-            <div className="az">
-              {Object.entries(groups).map(([letter, list]) => (
-                <div key={letter}>
-                  <h3>{letter}</h3>
-                  <ul>
-                    {list.map((a) => (
-                      <li key={a.slug}><Link href={`/areas/${a.slug}`}>{a.name}</Link></li>
-                    ))}
-                  </ul>
+            <h2 id="jump-title" className="h3" style={{ marginBottom: 20 }}>Jump to a part of the city</h2>
+            <ul className="chips">
+              {areasByRegion.map((r) => <li key={r.key}><a href={`#${r.key}`}>{r.name}</a></li>)}
+            </ul>
+          </div>
+        </nav>
+
+        <div className="section">
+          <div className="wrap regions">
+            {areasByRegion.map((r) => (
+              <section key={r.key} id={r.key} aria-labelledby={`${r.key}-title`}>
+                <div>
+                  <h2 id={`${r.key}-title`} className="h3">{r.name}</h2>
+                  <p className="muted">{r.text}</p>
                 </div>
-              ))}
+                <ul className="linkcols">
+                  {r.areas.map((a) => <li key={a.slug}><Link href={`/areas/${a.slug}`}>{a.name}</Link></li>)}
+                </ul>
+              </section>
+            ))}
+          </div>
+        </div>
+
+        <section className="section soft" aria-labelledby="svc-title">
+          <div className="wrap two-narrow">
+            <div>
+              <h2 id="svc-title" className="h2">Available in every area</h2>
+              <p className="muted" style={{ marginTop: 14 }}>Each service covers the whole city. Area pages show the ones that matter most locally.</p>
             </div>
-            <div style={{ marginTop: 72 }}>
-              <Panel title="Don’t see your area?" text="If you’re in Dubai, ask us. Tell us where you are and what needs collecting.">
-                <Link className="btn btn-primary" href="/contact">Ask us</Link>
-              </Panel>
-            </div>
+            <ul className="linkcols">
+              {services.map((s) => <li key={s.slug}><Link href={`/services/${s.slug}`}>{s.name}</Link></li>)}
+            </ul>
+          </div>
+        </section>
+
+        <section className="section" aria-label="Other areas">
+          <div className="wrap">
+            <Panel title="Don’t see your area?" text="If you’re in Dubai, ask us. Tell us where you are and what needs collecting.">
+              <Link className="btn btn-primary" href="/contact">Ask us</Link>
+            </Panel>
           </div>
         </section>
       </main>

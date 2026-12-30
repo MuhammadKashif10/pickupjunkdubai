@@ -6,7 +6,7 @@
  *    Never add a value here that isn't shown on the site.
  *  - Optional fields (phone, email, dates…) appear automatically once they're filled in.
  */
-import type { Faq, Service } from './content';
+import type { Area, Faq, Service } from './content';
 import { areas, img, services } from './content';
 import type { Post } from './posts';
 import { absoluteUrl, DEFAULT_OG_IMAGE } from './seo';
@@ -98,6 +98,23 @@ export function serviceSchema(s: Service): Schema {
     image: absoluteUrl(img(s.image).src),
     provider: { '@id': BUSINESS_ID },
     areaServed: DUBAI,
+  };
+}
+
+/** Junk removal as offered in one community (area pages). No address or geo: it's a service-area business. */
+export function areaServiceSchema(a: Area): Schema {
+  const url = absoluteUrl(`/areas/${a.slug}`);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${url}#service`,
+    name: `Junk removal in ${a.name}`,
+    serviceType: 'Junk removal',
+    description: a.intro,
+    url,
+    image: absoluteUrl(img(a.image).src),
+    provider: { '@id': BUSINESS_ID },
+    areaServed: { '@type': 'Place', name: a.name, containedInPlace: DUBAI },
   };
 }
 

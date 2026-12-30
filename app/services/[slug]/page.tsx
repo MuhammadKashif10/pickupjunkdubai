@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Crumbs, Cta, FaqSection, HowItWorks, Panel, Photo, ServiceCards, Ticks, WhatsAppButton } from '@/components/ui';
 import JsonLd from '@/components/JsonLd';
-import { areasForService, getService, services } from '@/lib/content';
+import { Crumbs, Cta, FaqSection, Photo, ServiceCards, Steps, Ticks, WhatsAppButton } from '@/components/ui';
+import { areasForService, getService, services, type Service } from '@/lib/content';
 import { serviceSchema } from '@/lib/schema';
 import { pageMeta } from '@/lib/seo';
+import { serviceDetails } from '@/lib/service-details';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -13,22 +14,22 @@ export function generateStaticParams() {
   return services.map((s) => ({ slug: s.slug }));
 }
 
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const s = getService(slug);
   if (!s) return {};
-  return pageMeta({
-    title: s.seoTitle,
-    description: s.description,
-    path: `/services/${s.slug}`,
-  });
+  return pageMeta({ title: s.seoTitle, description: s.description, path: `/services/${s.slug}` });
 }
 
+/** Short facts come from `services` (lib/content.ts); the long-form copy from lib/service-details.ts. */
 export default async function ServicePage({ params }: Props) {
   const { slug } = await params;
   const s = getService(slug);
-  if (!s) notFound();
-  const others = services.filter((o) => o.slug !== s.slug).slice(0, 3);
+  const d = serviceDetails[slug];
+  if (!s || !d) notFound();
+  const others = d.others.map(getService).filter((o): o is Service => Boolean(o));
   const serviceAreas = areasForService(s.slug);
 
   return (
@@ -50,7 +51,23 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </section>
 
-        <section className="section line-top" aria-labelledby="items-title">
+        <section className="section line-top" aria-labelledby="about-title">
+          <div className="wrap two-narrow">
+            <h2 id="about-title" className="h2">{d.about.title}</h2>
+            <div className="copy">{d.about.text.map((p) => <p key={p}>{p}</p>)}</div>
+          </div>
+        </section>
+
+        <section className="section soft" aria-labelledby="why-title">
+          <div className="wrap">
+            <h2 id="why-title" className="h2" style={{ marginBottom: 36 }}>{d.benefits.title}</h2>
+            <ul className="reasons three">
+              {d.benefits.items.map(([t, x]) => <li key={t}><h3>{t}</h3><p>{x}</p></li>)}
+            </ul>
+          </div>
+        </section>
+
+        <section className="section" aria-labelledby="items-title">
           <div className="wrap two-narrow">
             <div>
               <h2 id="items-title" className="h2">{s.itemsHeading}</h2>
@@ -61,36 +78,48 @@ export default async function ServicePage({ params }: Props) {
                   <p className="muted" style={{ marginTop: 10 }}>{s.spotlight.text}</p>
                 </>
               )}
-              {s.related?.map((r) => (
-                <p key={r.href} className="muted" style={{ marginTop: 14 }}>
-                  {r.before}<Link href={r.href}>{r.anchor}</Link>{r.after}
-                </p>
-              ))}
             </div>
-            <Ticks items={s.items} />
+            <div>
+              <Ticks items={s.items} />
+              <div className="note">
+                <h3 className="h3">{d.limits.title}</h3>
+                <ul>{d.limits.items.map((l) => <li key={l}>{l}</li>)}</ul>
+              </div>
+            </div>
           </div>
         </section>
 
-        <section className="section" aria-label="Helpful details" style={{ paddingTop: 0 }}>
+        <section className="section line-top" aria-labelledby="how-title">
+          <div className="wrap two-narrow">
+            <div>
+              <h2 id="how-title" className="h2">{d.steps.title}</h2>
+              <div className="btns" style={{ marginTop: 28 }}><Link className="btn btn-primary" href="/contact">Request a collection</Link></div>
+            </div>
+            <Steps items={d.steps.items} flush />
+          </div>
+        </section>
+
+        <section className="section soft" aria-labelledby="cases-title">
           <div className="wrap">
-            <Panel split title="Helpful to tell us" text="These details make it quicker to arrange your collection.">
-              <Ticks
-                one
-                items={[
-                  ['What the items are', '— a short list is enough'],
-                  ['Roughly how many', 'or how much space they take up'],
-                  ['Anything very large or heavy', 'so we know what to expect'],
-                  ['Where you are', 'your area and building in Dubai'],
-                  ['Access', 'which floor, and whether there’s a lift'],
-                ]}
-              />
-            </Panel>
+            <h2 id="cases-title" className="h2" style={{ marginBottom: 36 }}>{d.cases.title}</h2>
+            <ul className="reasons three">
+              {d.cases.items.map(([t, x]) => <li key={t}><h3>{t}</h3><p>{x}</p></li>)}
+            </ul>
           </div>
         </section>
 
-        <HowItWorks />
+        <FaqSection title={`${s.focus} questions`} items={d.faq} />
 
-        <FaqSection title={`${s.focus} questions`} items={s.faq} />
+        {s.related && s.related.length > 0 && (
+          <section className="section line-top" aria-labelledby="related-title">
+            <div className="wrap two-narrow">
+              <h2 id="related-title" className="h2">Related advice</h2>
+              <ul className="textlinks">
+                {s.related.map((r) => <li key={r.href}>{r.before}<Link href={r.href}>{r.anchor}</Link>{r.after}</li>)}
+              </ul>
+            </div>
+          </section>
+        )}
 
         {serviceAreas.length > 0 && (
           <section className="section line-top" aria-labelledby="areas-title">
@@ -118,7 +147,7 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </section>
       </main>
-      <Cta title="Got something that needs to go?" />
+      <Cta title={d.cta} />
     </>
   );
 }

@@ -68,6 +68,7 @@ Also read [memory/SEO-PROJECT-CONTEXT.md](memory/SEO-PROJECT-CONTEXT.md) for con
 |---|---|---|---|
 | [SEO-PROJECT-CONTEXT.md](memory/SEO-PROJECT-CONTEXT.md) | Confirmed business facts, architecture, constraints, "To confirm" list, data access | Before writing any copy; before claims | `lib/site.ts`, `confirmed` in `lib/content.ts` (sources of truth) |
 | [CONTENT-REGISTRY.md](memory/CONTENT-REGISTRY.md) | Every page: published (indexable, noindex), generated files, planned | Before creating content; after publishing | Mapping |
+| [AREA-SOURCES.md](memory/AREA-SOURCES.md) | Source of the place facts on every area page; areas left out and why | Before adding or editing an area page | LOCAL-SEO-STANDARDS |
 | [SEO-CHANGELOG.md](memory/SEO-CHANGELOG.md) | Dated history of SEO changes with commits and verification | After every change; when investigating regressions | — |
 | [COMPETITOR-RESEARCH.md](memory/COMPETITOR-RESEARCH.md) | Ongoing competitor observations log | Competitor work; before claims comparisons | Gap analysis |
 

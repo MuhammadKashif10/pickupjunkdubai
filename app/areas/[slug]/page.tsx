@@ -1,19 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Crumbs, Cta, FaqSection, HowItWorks, Panel, Photo, ServiceCards, Ticks, WhatsAppButton } from '@/components/ui';
-import {
-  areaFaq,
-  areaHref,
-  areas,
-  bookingChecklist,
-  getArea,
-  servicesForArea,
-  type Area,
-  type ImageKey,
-  type PropertyKind,
-} from '@/lib/content';
-import { publishedPosts } from '@/lib/posts';
+import JsonLd from '@/components/JsonLd';
+import { Crumbs, Cta, FaqSection, Photo, Steps, WhatsAppButton } from '@/components/ui';
+import { areaHref, areas, getArea, getService } from '@/lib/content';
+import { getPost } from '@/lib/posts';
+import { areaServiceSchema } from '@/lib/schema';
 import { pageMeta } from '@/lib/seo';
 
 type Props = { params: Promise<{ slug: string }> };
@@ -22,147 +14,108 @@ export function generateStaticParams() {
   return areas.map((a) => ({ slug: a.slug }));
 }
 
-/** Hero image by the area's main property type. */
-const KIND_IMAGE: Record<PropertyKind, ImageKey> = { apartments: '03', villas: '12', offices: '13' };
-
-const KIND_LABEL: Record<PropertyKind, string> = { apartments: 'apartments', villas: 'villas', offices: 'offices' };
-
-/** Published guides that fit the area's main property type (none for offices until an office guide is live). */
-const KIND_GUIDES: Record<PropertyKind, string[]> = {
-  apartments: ['clearing-out-before-handing-back-keys', 'moving-out-room-by-room-guide'],
-  villas: ['furniture-you-no-longer-need', 'moving-out-room-by-room-guide'],
-  offices: [],
-};
-const guidesForArea = (a: Area) =>
-  publishedPosts.filter((p) => a.kinds.some((k) => KIND_GUIDES[k].includes(p.slug))).slice(0, 2);
-
-/** "apartments, villas and offices" */
-const listText = (items: string[]) =>
-  items.length > 1 ? `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}` : items[0];
-
-/** Built from the area's own services and property types; kept short enough not to be cut off in results. */
-function areaDescription(a: Area): string {
-  const svc = servicesForArea(a, 2).map((s) => s.name.toLowerCase());
-  return `Junk removal in ${a.name}: ${listText(svc)} from ${listText(a.kinds.map((k) => KIND_LABEL[k]))}. Tell us what needs to go.`;
-}
+// Only the listed communities exist; anything else is a 404.
+export const dynamicParams = false;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const a = getArea(slug);
   if (!a) return {};
-  return pageMeta({
-    title: `Junk Removal in ${a.name}`,
-    description: areaDescription(a),
-    path: `/areas/${a.slug}`,
-    // Pages without their own written content stay out of search results (and the sitemap).
-    noindex: !a.indexable,
-  });
+  return pageMeta({ title: `Junk Removal in ${a.short ?? a.name}`, description: a.description, path: `/areas/${a.slug}` });
 }
 
+/** All page copy comes from the area's own record in lib/areas/. */
 export default async function AreaPage({ params }: Props) {
   const { slug } = await params;
   const a = getArea(slug);
   if (!a) notFound();
-  const primary = a.kinds[0];
-  const areaServices = servicesForArea(a);
-  const nearby = a.nearby.filter((n) => areas.some((o) => o.name === n));
-  const guides = a.indexable ? guidesForArea(a) : [];
-  const checklist = a.local ? [a.local.tip, ...bookingChecklist[primary]] : bookingChecklist[primary];
+  const guides = a.guides.map(getPost).filter((p) => p !== undefined);
 
   return (
     <>
       <main id="main">
+        <JsonLd data={areaServiceSchema(a)} />
         <Crumbs trail={[{ label: 'Home', href: '/' }, { label: 'Areas', href: '/areas' }, { label: a.name }]} />
         <section className="page-head" aria-labelledby="page-title">
           <div className="wrap ph-grid">
             <div>
               <h1 id="page-title" className="h1">Junk removal in {a.name}</h1>
-              <p className="lede">
-                {a.intro ? `${a.intro} ` : `Clearing out a home or office in ${a.name}? `}
-                Tell us what needs to go and where you are, and we’ll arrange the collection with you.
-              </p>
+              <p className="lede">{a.intro}</p>
               <div className="btns">
                 <Link className="btn btn-primary" href="/contact">Request a collection</Link>
                 <WhatsAppButton />
               </div>
             </div>
-            <Photo image={KIND_IMAGE[primary]} priority />
+            <Photo image={a.image} priority />
           </div>
         </section>
 
-        <section className="section line-top" aria-labelledby="collect-title">
+        <section className="section line-top" aria-labelledby="homes-title">
+          <div className="wrap two-narrow">
+            <h2 id="homes-title" className="h2">{a.homes[0]}</h2>
+            <div className="copy"><p className="lede">{a.homes[1]}</p></div>
+          </div>
+        </section>
+
+        <section className="section soft" aria-labelledby="collect-title">
           <div className="wrap">
             <div className="sec-head">
-              <div>
-                <h2 id="collect-title" className="h2">Junk we collect in {a.name}</h2>
-                <p className="lede">All kinds of junk, from {listText(a.kinds.map((k) => KIND_LABEL[k]))}.</p>
-              </div>
+              <h2 id="collect-title" className="h2">What we collect in {a.name}</h2>
               <Link className="more" href="/services">All services</Link>
             </div>
-            <ServiceCards items={areaServices} />
+            <ul className="reasons four">
+              {a.services.map(([s, why]) => (
+                <li key={s}>
+                  <h3><Link href={`/services/${s}`}>{getService(s)?.name}</Link></h3>
+                  <p>{why}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
-        {a.local && (
-          <section className="section soft" aria-labelledby="local-title">
-            <div className="wrap two-narrow">
-              <h2 id="local-title" className="h2">Collecting in {a.name}</h2>
-              <div className="copy">
-                <p className="lede">{a.local.text}</p>
-                <p className="muted">
-                  We collect from any room and any floor, so you don’t need to bring anything down first. Tell us
-                  what needs to go and we’ll arrange the collection with you.
-                </p>
-              </div>
+        <section className="section" aria-labelledby="access-title">
+          <div className="wrap two-narrow">
+            <div>
+              <h2 id="access-title" className="h2">{a.access[0]}</h2>
+              <p className="muted" style={{ marginTop: 20 }}>{a.access[1]}</p>
             </div>
-          </section>
-        )}
-
-        <section className="section" aria-label="Helpful details" style={a.local ? undefined : { paddingTop: 0 }}>
-          <div className="wrap">
-            <Panel split title="Helpful to tell us" text={`Mention these when you contact us about a collection in ${a.name}.`}>
-              <Ticks one items={checklist} />
-            </Panel>
+            <div>
+              <h2 className="h3">Your {a.name} collection, step by step</h2>
+              <Steps items={a.steps} />
+            </div>
           </div>
         </section>
 
-        <HowItWorks />
+        <FaqSection title={`${a.name}: common questions`} items={a.faq} firstOpen={false} />
 
-        <FaqSection title={`Junk removal in ${a.name}: questions`} items={areaFaq(a)} firstOpen={false} />
-
-        {guides.length > 0 && (
-          <section className="section line-top" aria-labelledby="guides-title">
-            <div className="wrap">
-              <div className="sec-head">
-                <h2 id="guides-title" className="h2">Helpful guides</h2>
-                <Link className="more" href="/blog">All guides</Link>
-              </div>
-              <ul className="chips">
-                {guides.map((p) => (
-                  <li key={p.slug}><Link href={`/blog/${p.slug}`}>{p.title}</Link></li>
-                ))}
-              </ul>
+        <section className="section line-top" aria-labelledby="near-title">
+          <div className="wrap two-narrow">
+            <div>
+              <h2 id="near-title" className="h2">Nearby areas</h2>
+              <p style={{ marginTop: 20 }}><Link className="more" href="/areas">All areas</Link></p>
             </div>
-          </section>
-        )}
-
-        {nearby.length > 0 && (
-          <section className="section line-top" aria-labelledby="near-title">
-            <div className="wrap">
-              <div className="sec-head">
-                <h2 id="near-title" className="h2">Nearby areas</h2>
-                <Link className="more" href="/areas">All areas</Link>
-              </div>
+            <div>
               <ul className="chips">
-                {nearby.map((n) => (
+                {a.nearby.map((n) => (
                   <li key={n}><Link href={areaHref(n)}>{n}</Link></li>
                 ))}
               </ul>
+              {guides.length > 0 && (
+                <>
+                  <h3 className="h3" style={{ marginTop: 40 }}>Useful before you book</h3>
+                  <ul className="textlinks">
+                    {guides.map((p) => (
+                      <li key={p.slug}><Link href={`/blog/${p.slug}`}>{p.title}</Link></li>
+                    ))}
+                  </ul>
+                </>
+              )}
             </div>
-          </section>
-        )}
+          </div>
+        </section>
       </main>
-      <Cta title={`Junk to clear in ${a.name}?`} />
+      <Cta title={a.cta} />
     </>
   );
 }

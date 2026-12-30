@@ -30,10 +30,9 @@
 | Clearing out a flat before you hand back the keys | `/blog/clearing-out-before-handing-back-keys` | Article | clearing flat before handover dubai | Informational | Live | **date not set** | 4 | room-by-room guide, moving-clear-outs, /contact | 4 Dec 2026 |
 | What to do with furniture you no longer need | `/blog/furniture-you-no-longer-need` | Article | how to dispose old furniture in dubai | Informational | Live | **date not set** | 4 | furniture-removal, moving-clear-outs, dm.gov.ae ×2 | 4 Dec 2026 |
 
-## Published — noindex,follow (19 area pages)
+## Built locally — not deployed (30 Dec 2026)
 
-al-furjan, al-nahda, al-quoz, al-qusais, arabian-ranches, bur-dubai, deira*, discovery-gardens, downtown-dubai*, dubai-hills-estate, dubai-silicon-oasis, international-city, jumeirah, jumeirah-beach-residence, karama, motor-city, palm-jumeirah, sports-city, the-greens.
-\* Deira and Downtown have intros but were set to `noindex` on 4 Dec 2026 (near-duplicates).
+54 area pages (29 new, 19 rewritten with `noindex` removed, 6 rewritten), all 8 service pages extended, `/areas` rebuilt as a grouped directory. Full URL list: [KEYWORD-URL-MAPPING.md](../standards/KEYWORD-URL-MAPPING.md). Until this is deployed, the live site still has 6 indexable and 19 `noindex` area pages.
 
 ## Other generated files
 

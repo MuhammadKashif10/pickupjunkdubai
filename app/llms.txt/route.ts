@@ -38,7 +38,7 @@ export function GET() {
     '',
     `We collect across Dubai. Area pages: ${absoluteUrl('/areas')}`,
     '',
-    ...areas.filter((a) => a.indexable).map((a) => `- [Junk removal in ${a.name}](${absoluteUrl(`/areas/${a.slug}`)})`),
+    ...areas.map((a) => `- [Junk removal in ${a.name}](${absoluteUrl(`/areas/${a.slug}`)})`),
     '',
     '## Guides',
     '',

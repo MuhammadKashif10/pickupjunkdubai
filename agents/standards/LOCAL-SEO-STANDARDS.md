@@ -23,13 +23,12 @@ On the site these come only from `lib/site.ts`: header top bar, footer, About fa
 ## 3. Service-area optimisation
 
 - Coverage statement: "We collect across Dubai, from apartments, villas and offices." [AC]
-- **25 community pages** exist at `/areas/{slug}`; **6 are indexable** (Al Barsha, Business Bay, Dubai Marina, JLT, JVC, Mirdif) [AC, 4 Dec 2026].
-- An area page becomes indexable **only** when it has an owner-informed unique `intro` and passes the < 80% similarity check. No doorway pages: never mass-produce area pages by swapping names.
-- **Local detail (`local` in `lib/content.ts`, 5 Dec 2026):** each indexable area has one short paragraph of **public geography** (e.g. JLT's lettered clusters, JVC's numbered districts, Al Barsha 1/2/3) and one booking prompt. Prompts ask the customer for information; they never state building rules. Similarity of the 6 indexable pages fell from 58.0% to 51.3% on average (highest pair 84.1% → 68.7%) [AC, local build].
-- Next area candidates [S] (only with unique content and the owner's OK): Palm Jumeirah, Arabian Ranches, Dubai Hills Estate, Jumeirah Beach Residence, Al Quoz. Google UAE shows competitors' area landing pages for every area query tested on 5 Dec 2026 [SERP].
+- **54 community pages** at `/areas/{slug}`, all indexable (built 30 Dec 2026). One record per area in `lib/areas/west.ts` and `east.ts`; fields and rules in `lib/areas/types.ts`; sources in [AREA-SOURCES.md](../memory/AREA-SOURCES.md).
+- **To add an area:** verify its facts and record the source, then write every field from scratch (intro, homes, four services with a local reason, access, three steps, three FAQs, two guides, CTA). There is no fallback text. Add it to its neighbours' `nearby` lists.
+- **Similarity:** keep any two area pages under 20% (5-word shingles, area names masked). On 30 Dec 2026: average 3.7%, highest 7.0% [AC, local build]. No service + area combinations.
 - **Never invent local facts:** building rules, service-lift booking rules, parking, permits, community regulations, "we've cleared X flats in Y".
 - Changing which areas are indexable needs Keyword Planner data (see [KEYWORD-RESEARCH.md](KEYWORD-RESEARCH.md#43-area-terms)) and the cannibalisation review.
-- LocalBusiness `areaServed` lists Dubai plus all 25 communities (visible on `/areas`).
+- LocalBusiness `areaServed` lists Dubai plus all listed communities (visible on `/areas`).
 
 ## 4. Location-related internal linking
 
