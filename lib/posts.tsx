@@ -178,7 +178,7 @@ export const posts: Post[] = [
         <h3>Light waste</h3>
         <p>Packaging, offcuts, old curtains and blinds, carpet, and the furniture you cleared out before the work started.</p>
         <h3>Heavy waste</h3>
-        <p>Rubble, broken tiles, plaster, concrete pieces, old kitchen units and bathroom fittings such as basins, toilets and vanities. This is the part that bins and municipal bulky-waste services are not set up for.</p>
+        <p>Rubble, broken tiles, plaster, concrete pieces, old kitchen units and bathroom fittings such as basins, toilets and vanities. This is the part that bins and municipal bulky-waste services are not set up for — see our separate guides to <Link href="/blog/how-to-dispose-of-rubble-dubai">disposing of rubble, bricks and concrete</Link> and <Link href="/blog/how-to-dispose-of-old-tiles">disposing of old tiles</Link>.</p>
         <h3>Hazardous waste</h3>
         <p>Leftover paint, solvents, adhesives, some sealants and, in older buildings, materials that may contain asbestos. Keep these out of the general debris and ask your contractor or Dubai Municipality how they should be handled.</p>
 
@@ -1084,7 +1084,7 @@ export const posts: Post[] = [
         </ul>
 
         <h2 id="b3">Tiles</h2>
-        <p>Old tiles usually come off in broken pieces with adhesive attached, and the edges are sharp. Wear gloves, bag them in strong bags without overfilling, and keep the bags where they won’t block corridors or fire exits. Leftover unused tiles in good condition are worth keeping for repairs or passing on.</p>
+        <p>Old tiles usually come off in broken pieces with adhesive attached, and the edges are sharp. Wear gloves, bag them in strong bags without overfilling, and keep the bags where they won’t block corridors or fire exits. Leftover unused tiles in good condition are worth keeping for repairs or passing on; see our full guide to <Link href="/blog/how-to-dispose-of-old-tiles">how to dispose of old tiles</Link>.</p>
 
         <h2 id="b4">Vanities and cabinets</h2>
         <p>Vanity units and mirror cabinets made from chipboard often swell after years of steam and splashes, so they rarely survive removal well. Solid units can be reused in a laundry room or storeroom. Take mirrors off carefully and keep them flat and wrapped.</p>
@@ -2875,6 +2875,151 @@ export const posts: Post[] = [
         <p>Store only good-condition pieces and personal belongings you definitely plan to keep in your next home. Sell, donate or book a collection for worn-out furniture, broken items and storeroom leftovers rather than paying to move or store them.</p>
 
         <p>Getting a Dubai flat or villa ready for listing photos and viewings? <Link href="/contact">Schedule a pickup</Link> and tell us what needs clearing and where you are in Dubai.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-dispose-of-rubble-dubai',
+    title: 'How to dispose of rubble, bricks and concrete',
+    seoTitle: 'How to Dispose of Rubble in Dubai',
+    excerpt: 'How to dispose of rubble, bricks and concrete in Dubai: why inert debris stays separate, reuse options, safe bagging, Dubai rules, and booking collection.',
+    topic: 'home',
+    image: '26',
+    date: '2026-12-31',
+    toc: [
+      { id: 'rb1', label: 'Short answer' },
+      { id: 'rb2', label: 'Why rubble is different: weight and separation' },
+      { id: 'rb3', label: 'Reuse options for bricks and concrete rubble' },
+      { id: 'rb4', label: 'Bagging and loading safely' },
+      { id: 'rb5', label: 'Booking a collection in Dubai' },
+      { id: 'rb6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of rubble, bricks and concrete pieces in Dubai, keep heavy masonry separate from household rubbish and hazardous leftovers, bag smaller loads in strong partly filled sacks, and have your renovation contractor or a collection service take it to an authorised disposal or recycling facility. Never put rubble into domestic bins or apartment waste chutes, and never leave it beside the road: Dubai’s waste law bans dumping in undesignated areas.</p>
+        <p>This guide is for Dubai homeowners, tenants and small fit-out teams clearing bricks, concrete pieces, mortar and plaster from a home renovation.</p>
+
+        <h2 id="rb1">Short answer</h2>
+        <ul>
+          <li><strong>Check your contractor’s scope first:</strong> confirm in writing whether debris removal is included in the renovation job.</li>
+          <li><strong>Keep clean rubble separate:</strong> do not mix bricks, mortar and concrete pieces with wood, plastic packaging, paint tins or solvents.</li>
+          <li><strong>Use heavy-duty sacks, partly filled:</strong> ordinary plastic bin bags split under masonry weight; keep each sack light enough to lift safely.</li>
+          <li><strong>Never use domestic bins or municipal bulky waste:</strong> household bins and residential bulky-waste collections are not set up for building rubble.</li>
+          <li><strong>Arrange collection to authorised facilities:</strong> book your contractor or a renovation waste collection service.</li>
+        </ul>
+
+        <h2 id="rb2">Why rubble is different: weight and separation</h2>
+        <p>Broken bricks, blockwork, concrete chunks, screed and hardened mortar are dense, heavy inert waste. Even a single kitchen knock-through or wall chase produces hundreds of kilograms of masonry that can crack plastic wheelie bins, jam apartment chutes and exceed standard lift load limits if stacked carelessly.</p>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Construction &amp; Demolition Waste Collection and Transportation</a> (version 1.0, 22 August 2024) set out source separation and proper handling for construction and demolition waste, stating that regulated construction and demolition waste is transported by licensed waste management companies to approved disposal or recycling sites. Separating clean inert rubble from gypsum, timber, packaging and hazardous chemicals prevents contamination and makes handling safer.</p>
+        <p>Leaving rubble next to communal bins or on open ground is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> (issued 4 September 2024).</p>
+
+        <h2 id="rb3">Reuse options for bricks and concrete rubble</h2>
+        <p>Before booking disposal, check whether any clean masonry can stay useful:</p>
+        <ul>
+          <li><strong>Intact bricks and blocks:</strong> whole, undamaged clay bricks or concrete blocks cleaned of loose mortar can sometimes be reused for small villa garden edging or offered on local community groups.</li>
+          <li><strong>Clean crushed concrete:</strong> uncontaminated concrete and brick rubble — free of plasterboard, timber, plastics, paint and hazardous waste — is the inert stream that dedicated construction-waste recycling plants crush into recycled aggregate and road sub-base.</li>
+          <li><strong>Keep streams clean:</strong> once rubble is mixed with wet plaster, adhesives, paint or general rubbish, recovery becomes far harder and the load must be handled as mixed waste.</li>
+        </ul>
+        <p>For the wider picture of how sorted and collected waste is handled across the emirate, see <Link href="/blog/what-happens-to-your-junk-after-collection-dubai">what happens to your junk after it’s collected in Dubai</Link>. Clearing broken ceramic or porcelain tiles alongside masonry? Read <Link href="/blog/how-to-dispose-of-old-tiles">how to dispose of old tiles</Link>.</p>
+
+        <h2 id="rb4">Bagging and loading safely</h2>
+        <p>Good preparation avoids torn bags, scratched floors and delays on collection day:</p>
+        <ul>
+          <li><strong>Choose woven rubble sacks:</strong> use thick woven polypropylene rubble bags rather than thin kitchen bin liners, which tear on sharp brick and concrete corners.</li>
+          <li><strong>Fill sacks only a third to halfway:</strong> a full sack of concrete or brick easily becomes too heavy for one person to lift safely and strains seams when carried through hallways.</li>
+          <li><strong>Watch for protruding metal:</strong> set aside concrete pieces with exposed steel rebar, nails or sharp wire separately so they do not pierce sacks or injure anyone carrying them.</li>
+          <li><strong>Protect floors and check building rules:</strong> stack sacks on cardboard or a drop cloth away from fire exits, and confirm service-lift weight limits, bookings and permitted collection hours with your building management. See <Link href="/blog/apartment-renovation-rules-dubai-waste">building rules for apartment renovation waste</Link> and <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</li>
+        </ul>
+
+        <h2 id="rb5">Booking a collection in Dubai</h2>
+        <p>Start by checking your written renovation agreement — many contractors include debris removal, while others leave leftover rubble to the homeowner (see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link>). For large commercial construction or demolition projects that require formal Waste Transfer Notes or site disposal receipts, check Dubai Municipality’s published lists of permitted waste companies on its <a href="https://www.dm.gov.ae/municipality-business/waste-department-2/" rel="noopener noreferrer" target="_blank">Waste Department page</a>.</p>
+        <p>For residential renovations, apartment refits or villa jobs where rubble is left behind, Pickup Junk Dubai collects renovation debris — including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms — from inside your flat or villa, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. Keep leftover paint tins, solvents, adhesives, loose batteries and any suspected asbestos completely separate from rubble and mention them when booking (we handle and transport those separately; suspected asbestos must be removed and sealed by an approved specialist first). See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>, <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> and <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</p>
+
+        <h2 id="rb6">Common questions</h2>
+        <h3>How do I get rid of rubble in Dubai?</h3>
+        <p>Confirm first whether your renovation contractor is taking it away. If not, keep clean rubble separate from hazardous items, bag smaller loads in sturdy partly filled rubble sacks, and arrange a renovation waste collection to an authorised disposal or recycling facility rather than using household bins.</p>
+
+        <h3>Can concrete rubble be reused or recycled?</h3>
+        <p>Yes, when it is kept clean. Intact bricks can occasionally be reused for small landscaping work, and clean concrete and masonry free of plaster, wood, plastic and hazardous chemicals can be crushed at approved construction-waste recycling facilities into recycled aggregate.</p>
+
+        <h3>Can I put bricks or rubble in my household bin or municipal bulky waste?</h3>
+        <p>No. Domestic bins and waste chutes are not built for heavy masonry, and Dubai Municipality’s bulky waste service covers used household furniture, appliances and electronics rather than construction or renovation rubble.</p>
+
+        <p>Have bricks, concrete pieces or renovation rubble to clear from your Dubai home? <Link href="/contact">Book a pickup</Link> and tell us roughly how much there is and which floor you are on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'how-to-dispose-of-old-tiles',
+    title: 'How to dispose of old tiles',
+    seoTitle: 'How to Dispose of Old Tiles in Dubai',
+    excerpt: 'How to dispose of old ceramic and porcelain tiles in Dubai: saving spares, reusing whole tiles, safe bagging for sharp broken pieces, and booking collection.',
+    topic: 'home',
+    image: '27',
+    date: '2026-12-31',
+    toc: [
+      { id: 'tl1', label: 'Short answer' },
+      { id: 'tl2', label: 'Reusing leftover and whole tiles' },
+      { id: 'tl3', label: 'Broken tiles: inert renovation waste' },
+      { id: 'tl4', label: 'Bagging broken tiles safely' },
+      { id: 'tl5', label: 'Booking collection in Dubai' },
+      { id: 'tl6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of old tiles in Dubai, set aside a few intact matching spares for future repairs, pass on unopened boxes of unused tiles, bag sharp broken ceramic or porcelain pieces in sturdy partly filled rubble sacks, and have your contractor or a renovation waste collection service take them to an authorised facility. Never put ceramic or porcelain tiles in household recycling or general waste bins.</p>
+        <p>This guide is for Dubai homeowners and tenants replacing bathroom, kitchen, balcony or living-room tiles.</p>
+
+        <h2 id="tl1">Short answer</h2>
+        <ul>
+          <li><strong>Keep a small batch of spares:</strong> store four to six intact tiles from your new floor or wall batch for future plumbing or crack repairs.</li>
+          <li><strong>Pass on unopened boxes:</strong> clean, unused full tiles can often be sold or given away on local community groups.</li>
+          <li><strong>Keep broken tiles out of domestic bins:</strong> ceramics do not belong in Dubai’s green recycling bins and are too heavy and sharp for household rubbish bags or chutes.</li>
+          <li><strong>Bag shards safely:</strong> wear work gloves and use thick woven rubble sacks filled only a third to halfway.</li>
+          <li><strong>Arrange proper collection:</strong> confirm whether your tiler removes old tiles, or book a renovation waste pickup.</li>
+        </ul>
+
+        <h2 id="tl2">Reusing leftover and whole tiles</h2>
+        <p>Not every tile left after a refit needs to be thrown away:</p>
+        <ul>
+          <li><strong>Save a handful for repairs:</strong> tile colours and finishes vary between factory batches, so keeping a neat stack of spare tiles from the new installation saves a major headache if a pipe repair requires lifting a floor or shower tile later.</li>
+          <li><strong>Check retailer return policies:</strong> unopened, undamaged boxes bought locally can sometimes be returned within the store’s return window if you still have the receipt.</li>
+          <li><strong>Sell or give away surplus boxes:</strong> leftover whole boxes of porcelain, ceramic or subway tiles are useful to neighbours doing small utility rooms, splashbacks or balcony repairs, and clean broken pieces occasionally find takers for mosaic or craft work.</li>
+        </ul>
+
+        <h2 id="tl3">Broken tiles: inert renovation waste</h2>
+        <p>Lifted floor and wall tiles usually come away snapped and coated in hardened mortar or tile adhesive, making them heavy inert renovation debris:</p>
+        <ul>
+          <li><strong>Not accepted in household recycling bins:</strong> Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" rel="noopener noreferrer" target="_blank">Waste Segregation Guide</a> (December 2024) excludes ceramics from dry mixed recyclables because ceramic and porcelain melt at different temperatures from container glass and contaminate glass recycling batches; see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link>.</li>
+          <li><strong>Handled as construction and demolition debris:</strong> under Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" rel="noopener noreferrer" target="_blank">Technical Guidelines on Construction &amp; Demolition Waste Collection and Transportation</a> (version 1.0, 22 August 2024), inert masonry and ceramic debris is separated from general waste, wood, plastics and hazardous materials for approved disposal or inert recovery sites.</li>
+          <li><strong>Never dump beside bins:</strong> leaving bags of broken tiles in bin rooms, corridors or on pavements violates building rules and Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>.</li>
+        </ul>
+        <p>Clearing bricks, concrete or mortar alongside old tiles? See <Link href="/blog/how-to-dispose-of-rubble-dubai">how to dispose of rubble, bricks and concrete</Link>.</p>
+
+        <h2 id="tl4">Bagging broken tiles safely</h2>
+        <p>Glazed ceramic and porcelain snap with glass-like edges that slice straight through thin bin liners and unprotected hands:</p>
+        <ul>
+          <li><strong>Wear thick gloves and closed shoes:</strong> handle lifted tiles and sweep splinters carefully, keeping children and pets out of the work area until the dust is cleared.</li>
+          <li><strong>Use woven rubble sacks or double-walled cartons:</strong> heavy woven polypropylene sacks hold up best against sharp ceramic corners; if using cardboard boxes for intact spare tiles, tape the base firmly and keep loads light.</li>
+          <li><strong>Do not overfill sacks:</strong> fill each sack no more than a third to halfway so it stays manageable through doorways and service lifts.</li>
+          <li><strong>Keep soft waste and hazardous tubs apart:</strong> keep broken tiles separate from packaging cardboard, and keep leftover tile adhesives, sealants, grouts, paint tins and solvents in a separate sealed pile.</li>
+        </ul>
+
+        <h2 id="tl5">Booking collection in Dubai</h2>
+        <p>First check your renovation quote to see whether your tiler or contractor includes removing lifted tiles (see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link>). In apartment towers, confirm service-lift bookings and permitted collection hours with building management before moving heavy tile sacks through shared lobbies.</p>
+        <p>Pickup Junk Dubai collects renovation debris — including broken tiles, rubble, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms — from inside your flat or villa, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. Paint, chemicals, loose batteries and asbestos are handled and transported separately from general junk. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>, <Link href="/blog/bathroom-renovation-waste-dubai">bathroom renovation waste in Dubai</Link>, <Link href="/blog/how-to-dispose-of-renovation-waste-dubai">how to dispose of renovation waste in Dubai</Link> and <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</p>
+
+        <h2 id="tl6">Common questions</h2>
+        <h3>Where can I dispose of old tiles in Dubai?</h3>
+        <p>Return or pass on unopened boxes of unused tiles, and have broken or lifted tiles collected as renovation waste by your contractor or a collection service that takes them to authorised waste disposal or recycling facilities. Do not place tiles in household bins or communal bin rooms.</p>
+
+        <h3>Can old ceramic or porcelain tiles be recycled?</h3>
+        <p>Not in household green recycling bins, where ceramics contaminate glass recycling. Clean inert ceramic and masonry debris separated from general rubbish and hazardous chemicals can be processed at specialist construction-waste facilities into crushed inert fill or aggregate where available.</p>
+
+        <h3>Can I put broken tiles in my household bin?</h3>
+        <p>No. Broken tiles are too sharp and heavy for domestic rubbish bags, wheelie bins and apartment waste chutes, and they belong in the renovation waste stream rather than everyday household rubbish.</p>
+
+        <p>Left with stacks of old tiles or bags of broken ceramic offcuts after a home refit? <Link href="/contact">Book a pickup</Link> and tell us roughly how many bags or boxes you have and which floor you are on.</p>
       </>
     ),
   },

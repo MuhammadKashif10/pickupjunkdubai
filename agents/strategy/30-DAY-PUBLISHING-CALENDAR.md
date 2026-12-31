@@ -224,7 +224,7 @@
 
 #### 4A · E3 — How to Dispose of Rubble, Bricks and Concrete
 
-- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
+- **Status:** Written 31 Dec 2026 (pushed to `main`; targets live `/services/renovation-waste-removal` with confirmed `renovationDebris` facts and no commercial C&D licence claims) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/how-to-dispose-of-rubble-dubai`
 - **Primary keyword:** how to dispose of rubble [SERP]
 - **Secondary keywords:** how to get rid of bricks and rubble [SERP] · how to reuse concrete rubble [SERP]
@@ -389,7 +389,7 @@
 
 #### 7A · E4 — How to Dispose of Old Tiles
 
-- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
+- **Status:** Written 31 Dec 2026 (pushed to `main`; targets live `/services/renovation-waste-removal` with confirmed `renovationDebris` facts and no commercial C&D licence claims) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/how-to-dispose-of-old-tiles`
 - **Primary keyword:** how to dispose old tiles [SERP]
 - **Secondary keywords:** where to dispose old tiles [SERP] · how to recycle old tiles [SERP]

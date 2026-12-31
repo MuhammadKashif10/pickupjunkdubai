@@ -220,6 +220,8 @@ export const services: Service[] = [
       { before: 'Refitting a bathroom? Read ', href: '/blog/bathroom-renovation-waste-dubai', anchor: 'bathroom renovation waste', after: '.' },
       { before: 'Renovating a flat? Check the ', href: '/blog/apartment-renovation-rules-dubai-waste', anchor: 'apartment renovation rules for waste', after: '.' },
       { before: 'Wrapping up a home refit? Follow our ', href: '/blog/post-renovation-checklist-dubai', anchor: 'post-renovation checklist for Dubai homes', after: '.' },
+      { before: 'Clearing bricks or concrete pieces? Read ', href: '/blog/how-to-dispose-of-rubble-dubai', anchor: 'how to dispose of rubble, bricks and concrete', after: '.' },
+      { before: 'Left with broken ceramic or porcelain offcuts? See ', href: '/blog/how-to-dispose-of-old-tiles', anchor: 'how to dispose of old tiles in Dubai', after: '.' },
     ],
   },
   {
