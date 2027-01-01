@@ -146,6 +146,7 @@ export const services: Service[] = [
       { before: 'Reclaiming space in a villa? Follow our guide to ', href: '/blog/garage-clear-out-dubai-villa', anchor: 'clearing out a villa garage in Dubai', after: '.' },
       { before: 'Tackling a packed cupboard or utility room? See our ', href: '/blog/time-to-clear-your-storeroom', anchor: 'storeroom declutter checklist', after: '.' },
       { before: 'Preparing a property for photos or viewings? Read how to ', href: '/blog/declutter-before-selling-or-renting-dubai', anchor: 'declutter before selling or renting out your Dubai home', after: '.' },
+      { before: 'Taking down an artificial tree and festive boxes? See our ', href: '/blog/christmas-tree-removal-dubai', anchor: 'Christmas tree removal guide for Dubai homes', after: '.' },
     ],
   },
   {
@@ -271,6 +272,8 @@ export const services: Service[] = [
       { before: 'Old outdoor chairs, plant pots or a broken parasol? See ', href: '/services/balcony-and-garden-junk', anchor: 'balcony and garden junk removal', after: '.' },
       { before: 'Bin, compost or collection? Read ', href: '/blog/how-to-get-rid-of-garden-waste-dubai', anchor: 'how to get rid of garden waste in Dubai', after: '.' },
       { before: 'Not sure what counts? See ', href: '/blog/what-is-green-waste', anchor: 'what is green waste', after: '.' },
+      { before: 'Sorting a bare real tree, artificial tree or lights after the holidays? Read ', href: '/blog/christmas-tree-disposal-dubai', anchor: 'Christmas tree disposal in Dubai', after: '.' },
+      { before: 'Comparing January collection options? See ', href: '/blog/christmas-tree-pickup-dubai', anchor: 'Christmas tree pickup in Dubai', after: '.' },
     ],
   },
 ];

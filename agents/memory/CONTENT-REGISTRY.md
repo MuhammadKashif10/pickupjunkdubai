@@ -135,4 +135,12 @@ B4, A9 and D2 reuse the three slugs already in `lib/posts.tsx` (B4 published 16 
 | E11 | Broken Glass and Old Windows: Safe Disposal in Dubai | `/blog/broken-glass-disposal-dubai` | Debris Removal | broken glass disposal dubai [S] | Informational | Day 25A | `/services/debris-removal` | Planned |
 | E12 | Landscaping Debris: Removing Old Paving, Stones and Hardscape | `/blog/landscaping-debris-removal-dubai-villa` | Debris Removal | landscaping debris removal [S] | Informational | Day 28A | `/services/debris-removal` | Planned |
 
+### Seasonal articles (owner-requested, published 1 Jan 2027)
+
+| ID | Title | URL | Cluster | Primary keyword | Intent | Target service | Status |
+|---|---|---|---|---|---|---|---|
+| S1 | Christmas tree disposal in Dubai: real, artificial and lights | `/blog/christmas-tree-disposal-dubai` | Waste Removal | christmas tree disposal dubai [SERP] | Informational (options & waste streams) | `/services/garden-waste-removal` | Published 1 Jan 2027 (in `lib/posts.tsx`, pushed to `main`). Inlinks: C1, C2, S2, S3, `garden-waste-removal` `related`, `/blog`, home |
+| S2 | Christmas tree removal in Dubai: wrapping, lifts and clear-out | `/blog/christmas-tree-removal-dubai` | Junk Removal Dubai | christmas tree removal dubai [SERP] | Informational (takedown, wrapping & building/office logistics) | `/services/household-junk` | Published 1 Jan 2027 (in `lib/posts.tsx`, pushed to `main`). Inlinks: A12, S1, S3, `household-junk` `related`, `/blog`, home |
+| S3 | Christmas tree pickup in Dubai: options and how to book | `/blog/christmas-tree-pickup-dubai` | Dubai Junk Collection | christmas tree pickup dubai [SERP] | Informational / pre-conversion (comparing pickup routes & booking) | `/services/garden-waste-removal` | Published 1 Jan 2027 (in `lib/posts.tsx`, pushed to `main`). Inlinks: C2, A11, S1, S2, `garden-waste-removal` `related`, `/blog`, home |
+
 Unpublished posts return 404 and appear nowhere until they have a `body` [AC].

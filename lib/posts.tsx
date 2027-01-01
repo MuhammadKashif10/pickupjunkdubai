@@ -262,7 +262,7 @@ export const posts: Post[] = [
 
         <h2 id="g4">A private collection</h2>
         <p>A collection makes sense after a big trim, when there’s more than your bin can take, or when you’d rather not deal with it yourself. We collect garden green waste, including cuttings, branches, palm fronds and grass, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/garden-waste-removal">garden waste removal</Link> for what we collect.</p>
-        <p>Clearing old outdoor furniture, pots or a broken parasol at the same time? See <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link>.</p>
+        <p>Clearing old outdoor furniture, pots or a broken parasol at the same time? See <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link>. Clearing a real pine or fir after the festive season? Read <Link href="/blog/christmas-tree-disposal-dubai">Christmas tree disposal in Dubai</Link>.</p>
 
         <h2 id="g5">Why not to dump or burn it</h2>
         <p>Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>, issued on 4 September 2024, bans dumping waste in public places or anywhere not designated for it, and bans disposing of waste by open burning.</p>
@@ -736,7 +736,7 @@ export const posts: Post[] = [
 
         <h2 id="w4">Getting it collected</h2>
         <p>Small amounts can often go in your bin or a compost heap if your community allows it. For the options from bin to compost to collection, read <Link href="/blog/how-to-get-rid-of-garden-waste-dubai">how to get rid of garden waste in Dubai</Link>.</p>
-        <p>For larger loads, Pickup Junk Dubai collects garden green waste, including cuttings, branches, palm fronds and grass, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/garden-waste-removal">garden waste removal</Link>. Old plant pots, outdoor furniture and parasols are covered by <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link>. If you also have soil or stones, keep them separate and mention them when you get in touch.</p>
+        <p>For larger loads, Pickup Junk Dubai collects garden green waste, including cuttings, branches, palm fronds and grass, and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/garden-waste-removal">garden waste removal</Link>. Old plant pots, outdoor furniture and parasols are covered by <Link href="/services/balcony-and-garden-junk">balcony and garden junk removal</Link>. If you also have soil or stones, keep them separate and mention them when you get in touch. Bare real Christmas trees also count as organic green waste once stripped of decorations — see <Link href="/blog/christmas-tree-disposal-dubai">Christmas tree disposal in Dubai</Link> and <Link href="/blog/christmas-tree-pickup-dubai">Christmas tree pickup in Dubai</Link>.</p>
 
         <h2 id="w5">Common questions</h2>
         <h3>What is green waste?</h3>
@@ -1024,7 +1024,7 @@ export const posts: Post[] = [
         </ul>
 
         <h2 id="h5">Collection from any floor</h2>
-        <p>Pickup Junk Dubai collects from any floor, using the building’s service lift. We carry items out from wherever they are, from any room, so you don’t need to bring anything down to the lobby. See <Link href="/services/furniture-removal">old furniture removal</Link> for sofas, beds and wardrobes, read <Link href="/blog/how-junk-collection-works-dubai">how a collection works, step by step</Link>, or follow our checklist on <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</p>
+        <p>Pickup Junk Dubai collects from any floor, using the building’s service lift. We carry items out from wherever they are, from any room, so you don’t need to bring anything down to the lobby. See <Link href="/services/furniture-removal">old furniture removal</Link> for sofas, beds and wardrobes, read <Link href="/blog/how-junk-collection-works-dubai">how a collection works, step by step</Link>, follow our checklist on <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>, or see <Link href="/blog/christmas-tree-removal-dubai">Christmas tree removal in Dubai</Link> for wrapping and moving a tall tree through a tower lift.</p>
 
         <h2 id="h6">Common questions</h2>
         <h3>Do I need a permit to remove furniture from my building?</h3>
@@ -1945,7 +1945,7 @@ export const posts: Post[] = [
           <li>Walk through each room at the start so everyone agrees on what goes and what stays.</li>
           <li>Do a final check of cupboards, the balcony and the storeroom once loading finishes.</li>
         </ol>
-        <p>Still comparing collectors before you book? See <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link>. Everything Pickup Junk Dubai collects is taken to authorised waste disposal or recycling facilities.</p>
+        <p>Still comparing collectors before you book? See <Link href="/blog/how-to-choose-a-junk-removal-company-dubai">how to choose a junk removal company in Dubai</Link>, or if you are arranging a seasonal clear-out read <Link href="/blog/christmas-tree-pickup-dubai">Christmas tree pickup in Dubai</Link>. Everything Pickup Junk Dubai collects is taken to authorised waste disposal or recycling facilities.</p>
 
         <h2 id="pk7">Common questions</h2>
         <h3>What should I do before a junk pickup?</h3>
@@ -3158,6 +3158,283 @@ export const posts: Post[] = [
         <p>Yes. Pickup Junk Dubai offers wardrobe dismantling as well as collection from any room and any floor, and takes all panels and hardware to authorised waste disposal or recycling facilities.</p>
 
         <p>Removing a built-in wardrobe in your Dubai flat or villa? <Link href="/contact">Book a pickup</Link> and tell us the approximate width, number of doors, whether it has mirrors or lighting, and which floor you are on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'christmas-tree-disposal-dubai',
+    title: 'Christmas tree disposal in Dubai: real, artificial and lights',
+    seoTitle: 'Christmas Tree Disposal in Dubai',
+    excerpt: 'Christmas tree disposal in Dubai: real vs artificial trees, stripping decorations, fairy lights as e-waste, green-waste options, and why trees stay out of bins.',
+    topic: 'home',
+    image: '30',
+    date: '2027-01-01',
+    toc: [
+      { id: 'ctd1', label: 'Real vs artificial trees: what goes where' },
+      { id: 'ctd2', label: 'Preparing a real tree for green-waste disposal' },
+      { id: 'ctd3', label: 'Potted trees and artificial trees' },
+      { id: 'ctd4', label: 'Fairy lights, pre-lit trees, batteries and baubles' },
+      { id: 'ctd5', label: 'Why trees cannot go in chutes or beside bins' },
+      { id: 'ctd6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Christmas tree disposal in Dubai depends on what the tree is made of: a bare real fir or pine counts as organic green waste once every decoration, hook, light strand and stand is removed, whereas an artificial PVC-and-metal tree is mixed household junk and cannot go into domestic green recycling bins. Never force branches down a rubbish chute or leave a tree beside communal bins, because dumping waste outside designated places is prohibited under Dubai waste law.</p>
+        <p>This guide separates the waste streams for real trees, potted evergreens, fake trees, fairy lights, loose batteries and broken ornaments so each item goes through the right route.</p>
+
+        <h2 id="ctd1">Real vs artificial trees: what goes where</h2>
+        <p>Festive clear-outs mix organic timber, coated plastics, copper wiring, glass and batteries in one corner of the living room. Separating them before disposal keeps organic material clean and keeps electrical items out of general rubbish:</p>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">Waste stream</th>
+              <th scope="col">How to handle it</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bare real cut fir or pine</td>
+              <td>Organic green waste</td>
+              <td>Strip completely bare of tinsel, wire, hooks, spray snow and stand; send via seasonal green-waste drop-off, villa landscaping or <Link href="/services/garden-waste-removal">garden waste removal</Link>.</td>
+            </tr>
+            <tr>
+              <td>Living potted tree</td>
+              <td>Reusable plant</td>
+              <td>Keep on a shaded balcony or terrace, plant out if suitable, or pass on to a neighbour or gardener rather than binning it.</td>
+            </tr>
+            <tr>
+              <td>Usable artificial tree</td>
+              <td>Reusable household item</td>
+              <td>Box up cleanly for storage, donate, or give away through local community groups while limbs and hinged brackets still work.</td>
+            </tr>
+            <tr>
+              <td>Broken artificial tree</td>
+              <td>Mixed household junk</td>
+              <td>PVC needles and steel frames cannot go in domestic green recycling bins; arrange <Link href="/services/household-junk">household junk removal</Link> to authorised facilities.</td>
+            </tr>
+            <tr>
+              <td>Pre-lit tree or dead fairy lights</td>
+              <td>Electronic waste (e-waste)</td>
+              <td>Keep out of household chutes and general bins; route through e-waste channels and remove any loose batteries first.</td>
+            </tr>
+            <tr>
+              <td>Shattered glass baubles</td>
+              <td>Sharp general waste</td>
+              <td>Wrap shards in thick newspaper inside a sealed cardboard box marked clearly so nobody handling bags is cut.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>For the full list of what counts as plant material in Dubai, read <Link href="/blog/what-is-green-waste">what is green waste</Link>.</p>
+
+        <h2 id="ctd2">Preparing a real tree for green-waste disposal</h2>
+        <p>Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf" rel="noopener noreferrer" target="_blank">technical guidelines</a> (version 1.0, 22 August 2024) group yard trimmings and plant residues as non-hazardous organic waste. For a cut Christmas tree to stay in that organic stream — whether it goes to a seasonal mulching drop-off, a villa landscaping crew or private green-waste collection — it must be completely bare:</p>
+        <ul>
+          <li><strong>Remove every wire hook, ribbon and tinsel strand:</strong> fine plastic tinsel and thin floral wire tangle around shredding blades and contaminate compost.</li>
+          <li><strong>Unbolt the wooden or metal stand:</strong> stands with steel screws or plastic water reservoirs belong with reusable storage or household junk, not organic branches.</li>
+          <li><strong>Keep flocked or painted trees separate:</strong> real trees heavily coated with artificial snow spray or glitter cannot be composted alongside clean green cuttings.</li>
+          <li><strong>Leave wreaths and garlands wire-free:</strong> real pine wreaths usually sit on metal rings held together with wire and glue; snip the foliage off if you want to compost only the greenery.</li>
+        </ul>
+        <p>In a villa with a small garden compost pile, thin twigs and dry needles break down very slowly because conifer resin resists decay; whole trunks and thick branches are far better collected as bulk green waste (see <Link href="/blog/how-to-get-rid-of-garden-waste-dubai">how to get rid of garden waste in Dubai</Link>).</p>
+
+        <h2 id="ctd3">Potted trees and artificial trees</h2>
+        <p><strong>Potted living trees</strong> with intact roots do not need disposal at all if they stayed healthy indoors. Move the pot gradually into indirect outdoor light rather than direct midday sun, water steadily, or offer it to a neighbour with a shaded garden.</p>
+        <p><strong>Artificial trees</strong> are typically made from PVC or polyethylene needles twisted onto galvanised steel wire around a metal or plastic pole. Because those materials are bonded together, they do not belong in Dubai’s domestic green recycling bins — Dubai Municipality’s <a href="https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" rel="noopener noreferrer" target="_blank">Waste Segregation Guide</a> (December 2024) reserves the green bin for clean dry recyclables such as paper, cardboard, metal cans, glass and plastic bottles (see <Link href="/blog/waste-segregation-at-home-dubai">waste segregation at home in Dubai</Link>). If your artificial tree is still complete and sturdy, passing it on keeps bulky plastic out of waste facilities; if hinges have snapped or branches are crushed, include it in a household junk collection.</p>
+
+        <h2 id="ctd4">Fairy lights, pre-lit trees, batteries and baubles</h2>
+        <p>Holiday clear-outs often turn up tangled strings of dead LEDs, cracked plug transformers and corroded battery packs:</p>
+        <ul>
+          <li><strong>Plug-in fairy lights and pre-lit artificial trees:</strong> string lights, power adapters and trees with built-in wiring count as small electrical waste. Keep them out of general rubbish bins and route them through e-waste disposal — see <Link href="/blog/how-to-dispose-of-electronic-waste-dubai">how to dispose of electronic waste in Dubai</Link>.</li>
+          <li><strong>Battery-operated lights and musical ornaments:</strong> open every battery compartment and remove AA, AAA or coin-cell batteries before disposing of the string. Loose household batteries should never be tossed into domestic bins; keep them in a separate container and check <Link href="/blog/where-to-dispose-batteries-dubai">where to dispose of batteries in Dubai</Link>.</li>
+          <li><strong>Broken glass ornaments and hooks:</strong> sweep up fine fragments with a damp paper towel, double-wrap shards inside a rigid box, and tape it shut before placing it in general waste.</li>
+        </ul>
+
+        <h2 id="ctd5">Why trees cannot go in chutes or beside bins</h2>
+        <p>Apartment waste chutes in Dubai towers are built for bagged domestic rubbish, not stiff pine trunks or boxed artificial trees; forcing branches down a chute jams the shaft and damages compactor equipment. Leaving a tree propped next to a communal bin room, on a pavement or beside a villa cluster bin is also illegal: Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> prohibits dumping waste in public areas or any undesignated spot, and prohibits open burning.</p>
+        <p>Need practical help taking the tree down and getting it out through a tower lift without dropping needles? Read <Link href="/blog/christmas-tree-removal-dubai">Christmas tree removal in Dubai</Link>. Ready to compare collection channels and arrange a slot? See <Link href="/blog/christmas-tree-pickup-dubai">Christmas tree pickup in Dubai</Link>.</p>
+
+        <h2 id="ctd6">Common questions</h2>
+        <h3>Can I put an artificial Christmas tree in Dubai’s green recycling bin?</h3>
+        <p>No. Artificial trees combine PVC needles, steel wire and plastic fittings, which cannot be sorted through Dubai’s domestic green recycling bins. Donate a usable tree, or arrange household junk collection to authorised disposal or recycling facilities.</p>
+
+        <h3>What should I do with dead Christmas fairy lights in Dubai?</h3>
+        <p>Unplug them, remove any loose batteries into a separate container, and dispose of the light strings through electronic-waste channels rather than domestic waste chutes or general bins.</p>
+
+        <h3>Can Pickup Junk Dubai collect a real tree along with broken decorations and boxes?</h3>
+        <p>Yes. Pickup Junk Dubai collects real trees as garden green waste alongside unwanted artificial trees, stands, boxes and household clutter from inside your home, and takes everything to authorised waste disposal or recycling facilities. Keep any loose batteries separate and mention them when booking.</p>
+
+        <p>Clearing out a real or artificial tree and festive leftovers in Dubai? <Link href="/contact">Arrange a collection</Link> and tell us what type of tree you have and which area you are in.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'christmas-tree-removal-dubai',
+    title: 'Christmas tree removal in Dubai: wrapping, lifts and clear-out',
+    seoTitle: 'Christmas Tree Removal in Dubai',
+    excerpt: 'How to handle Christmas tree removal in a Dubai flat, villa or office: draining the stand, wrapping needles, protecting floors, service lifts, and tall trees.',
+    topic: 'home',
+    image: '31',
+    date: '2027-01-01',
+    toc: [
+      { id: 'ctr1', label: 'When to take a real tree down in Dubai' },
+      { id: 'ctr2', label: 'Step-by-step takedown without trailing needles' },
+      { id: 'ctr3', label: 'Protecting marble, parquet and rugs from water and sap' },
+      { id: 'ctr4', label: 'High-rise towers: corridors and service lifts' },
+      { id: 'ctr5', label: 'Large villa and office lobby trees' },
+      { id: 'ctr6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Clean Christmas tree removal in a Dubai flat, villa or office comes down to order of work: unplug and strip all lights and ornaments first, drain the water reservoir before lifting the trunk, wrap the entire tree in an old cotton sheet or tree bag right where it stands, and move it through the building’s service lift so dried needles never trail across hallways. Taking those steps before the tree leaves the living room protects marble floors, parquet planks and lift carpets.</p>
+        <p>This guide focuses on the physical takedown and carrying logistics inside Dubai apartments, villas and commercial spaces. If you want to check which waste stream real trees, fake trees and lights belong to, read <Link href="/blog/christmas-tree-disposal-dubai">Christmas tree disposal in Dubai</Link>.</p>
+
+        <h2 id="ctr1">When to take a real tree down in Dubai</h2>
+        <p>Even in winter, continuous air conditioning inside Dubai apartments and villas dries cut Nordmann and Fraser firs faster than in damp northern climates. Once a real tree stops drawing water from its stand and needles drop in handfuls whenever you brush a branch, moving it gets much messier — and a parched tree near lights or curtains is also a fire hazard.</p>
+        <p>If branches feel brittle and snap rather than bend, take the tree down straight away rather than waiting another week. Wrapping a brittle tree before you tilt it keeps almost all the shed needles trapped inside the cloth instead of embedded in rugs and door tracks.</p>
+
+        <h2 id="ctr2">Step-by-step takedown without trailing needles</h2>
+        <ol>
+          <li><strong>Switch off and unplug every light strand:</strong> disconnect mains plugs and remove battery packs before touching any ornaments so wires do not snag or spark.</li>
+          <li><strong>Lay a drop cloth or old sheet around the base:</strong> tuck the edge underneath the tree skirt before unclipping decorations so falling needles and glitter land on the cloth.</li>
+          <li><strong>Strip from the top down:</strong> remove the tree topper first, then fragile glass baubles, then garlands and ribbon, and finally unwind fairy lights in reverse order so they do not tangle on bare branches.</li>
+          <li><strong>Drain the stand reservoir completely:</strong> never try to carry a water-filled stand through the flat. Use a turkey baster, small cup or hand siphon to empty stale water into a bucket before loosening any bolts.</li>
+          <li><strong>Wrap the tree upright or tip it onto the sheet:</strong> slip a heavy-duty tree disposal bag up from the base, or lay a wide cotton bedsheet flat on the floor, lower the tree gently onto it, fold the fabric snugly over the branches, and tie it in three places with twine or packing tape.</li>
+          <li><strong>Sweep before dragging:</strong> sweep loose needles from the floor first, because pine needles can clog narrow vacuum hoses and scratch glossy floor tiles when dragged underneath a heavy stand.</li>
+        </ol>
+
+        <h2 id="ctr3">Protecting marble, parquet and rugs from water and sap</h2>
+        <p>Two things catch Dubai residents off guard during takedown: hidden condensation under the tree stand and sticky pine resin along the trunk:</p>
+        <ul>
+          <li><strong>Check under the stand early:</strong> plastic and metal stands can sweat or leak slowly onto engineered parquet, laminate or light marble. Lift the tree skirt and blot moisture promptly with dry towels so water does not stain stone or swell timber seams.</li>
+          <li><strong>Wear simple work gloves:</strong> dried pine sap transfers easily from the trunk onto pale doorframes, white wall paint and sofa upholstery. Keeping gloves on while unbolting the stand and tying the sheet stops sticky smudges along the exit route.</li>
+          <li><strong>Move hallway obstacles first:</strong> shift console tables, shoe racks, mirrors and entrance rugs out of the path before lifting the wrapped trunk — see our general checklist on <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</li>
+        </ul>
+
+        <h2 id="ctr4">High-rise towers: corridors and service lifts</h2>
+        <p>In Dubai Marina, Downtown, JLT, Business Bay and other tower districts, carrying an unwrapped tree into a passenger lift is one of the easiest ways to upset building management and leave pine needles wedged in lift-door tracks.</p>
+        <ul>
+          <li><strong>Use the service lift:</strong> keep wrapped trees out of main passenger lifts and ask reception or building management whether a service-lift slot or notice to security is required — rules vary by tower (see <Link href="/blog/junk-removal-in-high-rise-buildings-dubai">junk removal in high-rise buildings</Link>).</li>
+          <li><strong>Check diagonal height for 7 ft to 9 ft trees:</strong> a standard service-lift ceiling is tall enough for most wrapped 6 ft to 7 ft trees standing upright, while taller trunks may need to be angled diagonally or have the top leader trimmed slightly if they are real cut trees.</li>
+          <li><strong>Keep communal corridors clean:</strong> carrying the tree wrapped from inside the flat right down to the loading bay avoids leaving sap or needle trails on shared hallway carpets.</li>
+        </ul>
+        <p>If you prefer not to wrestle a tall tree down to the loading bay yourself, Pickup Junk Dubai collects from inside your apartment, from any room and any floor using the building’s service lift.</p>
+
+        <h2 id="ctr5">Large villa and office lobby trees</h2>
+        <p>Double-height villa foyers, hotel-style reception halls and Dubai offices often put up 9 ft to 14 ft artificial trees mounted on bolted steel bases or heavy weighted stands:</p>
+        <ul>
+          <li><strong>Take sectional artificial trees apart in reverse:</strong> separate the upper, middle and lower pole sections while standing on a stable step ladder, fold hinged branches upward against each pole, and strap each section neatly so limbs do not catch on glass lobby doors.</li>
+          <li><strong>Separate heavy stands and lighting transformers:</strong> carry cast-iron or weighted steel bases separately from tree sections to keep loads balanced.</li>
+          <li><strong>Check commercial building loading hours:</strong> offices in DIFC, Business Bay, JLT or Media City often restrict bulky removals to specific loading-bay hours or require a gate pass from facilities management.</li>
+        </ul>
+        <p>Clearing an old commercial tree alongside seasonal display props or old reception clutter? See <Link href="/services/office-clear-outs">office clearance in Dubai</Link>, or for homes see <Link href="/services/household-junk">household junk removal</Link> and <Link href="/services/garden-waste-removal">garden waste removal</Link>. For comparing collection channels and booking a slot, read <Link href="/blog/christmas-tree-pickup-dubai">Christmas tree pickup in Dubai</Link>.</p>
+
+        <h2 id="ctr6">Common questions</h2>
+        <h3>How do I stop Christmas tree needles going everywhere in my apartment?</h3>
+        <p>Lay a wide cotton sheet or drop cloth underneath the tree before unbolting the stand, drain all water out of the base first, fold the sheet tightly around the branches and tie it shut with twine before moving the tree through doorways and lifts.</p>
+
+        <h3>Can a tall Christmas tree fit in a Dubai apartment service lift?</h3>
+        <p>Most 6 ft to 7 ft wrapped trees fit upright in a tower service lift. Taller real trees may need to be angled diagonally or trimmed at the tip, while tall artificial trees should be split into their pole sections before moving them out.</p>
+
+        <h3>Do I have to carry my Christmas tree down to the basement or lobby?</h3>
+        <p>No. Pickup Junk Dubai collects wrapped real trees, artificial trees, stands and festive boxes from inside your flat, villa or office — from any room and any floor using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities.</p>
+
+        <p>Want a tree and festive clutter carried straight out of your Dubai flat, villa or office? <Link href="/contact">Book a collection</Link> and tell us the tree height, whether it is real or artificial, and which floor you are on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'christmas-tree-pickup-dubai',
+    title: 'Christmas tree pickup in Dubai: options and how to book',
+    seoTitle: 'Christmas Tree Pickup in Dubai',
+    excerpt: 'How to arrange Christmas tree pickup in Dubai: retailer take-back, community green-waste days, Dubai Municipality, and private inside collection.',
+    topic: 'home',
+    image: '32',
+    date: '2027-01-01',
+    toc: [
+      { id: 'ctp1', label: 'Christmas tree pickup routes compared' },
+      { id: 'ctp2', label: 'Retailer and florist seasonal collection schemes' },
+      { id: 'ctp3', label: 'Villa communities and Dubai Municipality' },
+      { id: 'ctp4', label: 'Booking a private inside collection' },
+      { id: 'ctp5', label: 'What to tell your collector before pickup day' },
+      { id: 'ctp6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To arrange Christmas tree pickup in Dubai, choose between four main routes: a seasonal collection or drop-off offered by the supermarket, garden centre or florist that sold your real tree, your villa community’s landscaping green-waste pickup, a Dubai Municipality residential request via 800900 where your address and item qualify, or a private inside collection from Pickup Junk Dubai. Check eligibility and booking windows early in January, because seasonal retailer slots are limited.</p>
+        <p>This guide compares each Dubai pickup option side by side and sets out exactly what details to share when booking so collection day runs without a hitch.</p>
+
+        <h2 id="ctp1">Christmas tree pickup routes compared</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Pickup route</th>
+              <th scope="col">Best for</th>
+              <th scope="col">What to check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Retailer or florist seasonal scheme</td>
+              <td>Bare real trees bought from a participating Dubai store</td>
+              <td>Dates, booking cut-offs, whether proof of purchase is needed, and whether collection is doorstep or store drop-off.</td>
+            </tr>
+            <tr>
+              <td>Villa community landscaping</td>
+              <td>Villas with master-community garden waste days</td>
+              <td>Collection day, where bare trees may be placed, and whether artificial trees or stands are excluded.</td>
+            </tr>
+            <tr>
+              <td>Dubai Municipality (800900)</td>
+              <td>Eligible residential areas outside development and free zones</td>
+              <td>Whether your address is covered and whether your specific real or artificial tree qualifies before booking.</td>
+            </tr>
+            <tr>
+              <td>Private inside collection</td>
+              <td>Apartments, villas and offices wanting inside pickup or mixed items</td>
+              <td>Building service-lift rules, loading-bay access, and any separate hazardous items such as loose batteries.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Unsure whether your tree, stand or fairy lights count as green waste, household junk or e-waste? Check <Link href="/blog/christmas-tree-disposal-dubai">Christmas tree disposal in Dubai</Link> before you book.</p>
+
+        <h2 id="ctp2">Retailer and florist seasonal collection schemes</h2>
+        <p>Several Dubai supermarkets, nurseries and seasonal tree suppliers run short post-Christmas real-tree collection or drop-off programmes during early to mid-January so bare trees can be mulched or composted. Because participating stores, dates, eligibility rules and any collection charges change from year to year, check directly with the retailer or florist where you bought your tree rather than relying on an old listing from a previous season.</p>
+        <p>Keep three practical points in mind if you use a retailer scheme:</p>
+        <ul>
+          <li><strong>Real bare trees only:</strong> seasonal mulching schemes almost always exclude artificial trees, tree stands, plastic bases and decorations.</li>
+          <li><strong>Kerbside or drop-off rules:</strong> many programmes require you to bring the tree down to a villa gate or drive it back to a designated store drop-off bay yourself.</li>
+          <li><strong>Short windows:</strong> once the January campaign ends, you will need a community or private collection instead.</li>
+        </ul>
+
+        <h2 id="ctp3">Villa communities and Dubai Municipality</h2>
+        <p><strong>Master-planned villa communities</strong> — such as Arabian Ranches, The Springs, The Meadows, Jumeirah Park, Mudon or Mirdif compounds — sometimes let residents place bare garden cuttings out on scheduled landscaping days or arrange green-waste clearance through the community portal. Ask your community office before leaving a whole tree at the kerb so it is not treated as illegal dumping.</p>
+        <p><strong>Dubai Municipality</strong> operates a free residential bulky waste service via its <a href="https://www.dm.gov.ae/dubai-municipality-services/" rel="noopener noreferrer" target="_blank">online services portal</a> and 800900 contact centre. In its <a href="https://www.dm.gov.ae/dubai-municipality-promotes-waste-segregation-through-free-bulky-waste-disposal-service/" rel="noopener noreferrer" target="_blank">2022 announcement</a>, Dubai Municipality described the free bulky waste service as covering used household furniture, electrical appliances and electronics in residential areas outside real estate development zones and free zones, without specifically listing Christmas trees. Call 800900 or check the portal to confirm whether your exact address and tree type are accepted before relying on municipal collection — see our <Link href="/blog/dubai-municipality-bulky-waste-collection-guide">Dubai Municipality bulky waste collection guide</Link> for how municipal requests work.</p>
+
+        <h2 id="ctp4">Booking a private inside collection</h2>
+        <p>Private collection is usually the simplest option if you live in an apartment tower without a villa kerbside option, missed a retailer’s January window, have an artificial tree that green-waste schemes will not take, or want to clear stands, broken decorations, wrapping cartons and other January clutter in one visit.</p>
+        <p>Pickup Junk Dubai collects real Christmas trees (as part of our <Link href="/services/garden-waste-removal">garden waste removal</Link> service) and artificial trees, stands, boxes and household clutter (through <Link href="/services/household-junk">household junk removal</Link>) directly from inside your home or office — from any room and any floor using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities. For how a visit runs from first message to finish, read <Link href="/blog/how-junk-collection-works-dubai">how junk collection works in Dubai</Link>.</p>
+
+        <h2 id="ctp5">What to tell your collector before pickup day</h2>
+        <p>When you get in touch to arrange a Christmas tree pickup, sharing five practical details helps us plan the collection smoothly:</p>
+        <ul>
+          <li><strong>Tree type and rough height:</strong> real cut tree or artificial tree, and roughly how tall it is (for example, 6 ft, 7.5 ft or 10 ft).</li>
+          <li><strong>Extras going with it:</strong> note whether the tree stand, storage boxes, artificial wreaths, broken ornaments or other household clutter are leaving in the same pickup.</li>
+          <li><strong>Any electrical or battery items:</strong> mention dead plug-in fairy lights or pre-lit tree sections, and keep loose batteries removed from battery packs in a separate bag or container (loose batteries are handled separately — see <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>).</li>
+          <li><strong>Property type and floor:</strong> villa or apartment, your Dubai community, floor number, and whether your tower requires a service-lift slot or gate pass.</li>
+          <li><strong>Ready-to-move state:</strong> strip decorations and drain water from a real tree stand beforehand; see <Link href="/blog/christmas-tree-removal-dubai">Christmas tree removal in Dubai</Link> for wrapping tips that keep hallways clean.</li>
+        </ul>
+
+        <h2 id="ctp6">Common questions</h2>
+        <h3>Where can I book a Christmas tree pickup in Dubai?</h3>
+        <p>Check first whether the supermarket, garden centre or florist that sold your real tree runs a January collection scheme, ask your villa community office about green-waste days, check address eligibility with Dubai Municipality on 800900, or book an inside collection with Pickup Junk Dubai via our <Link href="/contact">contact page</Link> or WhatsApp on {site.phone}.</p>
+
+        <h3>Will a retailer collection take an artificial Christmas tree or stand?</h3>
+        <p>Usually no. Seasonal retailer campaigns in Dubai are set up for bare real trees destined for mulching or composting. Artificial trees, broken stands and boxes normally need donation if usable or a household junk collection.</p>
+
+        <h3>Can Pickup Junk Dubai collect a Christmas tree from a high-floor apartment?</h3>
+        <p>Yes. Pickup Junk Dubai collects real and artificial Christmas trees from inside apartments, villas and offices on any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities.</p>
+
+        <p>Ready to arrange your Christmas tree pickup in Dubai? <Link href="/contact">Book a pickup</Link> or message us on WhatsApp with your tree type, rough height, Dubai area and floor.</p>
       </>
     ),
   },

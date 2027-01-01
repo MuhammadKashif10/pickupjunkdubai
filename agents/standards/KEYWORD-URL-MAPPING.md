@@ -213,3 +213,13 @@ These pages exist in the code and the local build (sitemap: 23 URLs locally) but
 | `/blog/construction-waste-recycling-dubai` (E10) | construction waste recycling dubai | recycled aggregate dubai [S] | Informational | `/services/debris-removal` | Planned | [S] |
 | `/blog/broken-glass-disposal-dubai` (E11) | broken glass disposal dubai | shower screen disposal [S], old window disposal [S] | Informational | `/services/debris-removal` | Planned | [S] |
 | `/blog/landscaping-debris-removal-dubai-villa` (E12) | landscaping debris removal | old paving stones disposal [S], garden hardscape removal [S] | Informational | `/services/debris-removal` | Planned | [S] |
+
+### Seasonal articles (owner-requested, 1 Jan 2027)
+
+Intent split verified against [KEYWORD-CANNIBALIZATION.md](KEYWORD-CANNIBALIZATION.md): `disposal` owns waste-stream classification (real vs potted vs artificial vs fairy lights/batteries), `removal` owns physical takedown/wrapping/tower service lifts/office trees, and `pickup` owns comparing January collection channels and booking details.
+
+| URL (ID) | Primary keyword | Secondary keywords | Intent | Target service | Status | Evidence |
+|---|---|---|---|---|---|---|
+| `/blog/christmas-tree-disposal-dubai` (S1) | christmas tree disposal dubai | real vs artificial christmas tree disposal [S], christmas fairy lights disposal dubai [S] | Informational (waste streams & options) | `/services/garden-waste-removal` | Implemented 1 Jan 2027 (title: Christmas Tree Disposal in Dubai; cites DM 2024 WEEE/organic guidelines, DM Dec 2024 Waste Segregation Guide & LAW18) | [SERP] (checked 1 Jan 2027) |
+| `/blog/christmas-tree-removal-dubai` (S2) | christmas tree removal dubai | how to wrap christmas tree needles [S], apartment christmas tree removal dubai [S] | Informational (takedown, wrapping & lift logistics) | `/services/household-junk` | Implemented 1 Jan 2027 (title: Christmas Tree Removal in Dubai; distinct how-to takedown & high-rise/office logistics angle) | [SERP] (checked 1 Jan 2027) |
+| `/blog/christmas-tree-pickup-dubai` (S3) | christmas tree pickup dubai | christmas tree collection dubai [SERP], book christmas tree pickup dubai [S] | Informational / pre-conversion (pickup routes & booking) | `/services/garden-waste-removal` | Implemented 1 Jan 2027 (title: Christmas Tree Pickup in Dubai; cites DM 2022 bulky waste announcement & services portal; no unverified 2027 retailer dates/prices) | [SERP] (checked 1 Jan 2027) |
