@@ -176,7 +176,7 @@ export const posts: Post[] = [
 
         <h2 id="r2">Types of renovation waste</h2>
         <h3>Light waste</h3>
-        <p>Packaging, offcuts, old curtains and blinds, carpet, and the furniture you cleared out before the work started.</p>
+        <p>Packaging, offcuts, old curtains and blinds, lifted <Link href="/blog/old-carpet-and-flooring-disposal-dubai">carpet and flooring</Link>, and the furniture you cleared out before the work started.</p>
         <h3>Heavy waste</h3>
         <p>Rubble, broken tiles, plaster, concrete pieces, old kitchen units and bathroom fittings such as basins, toilets and vanities. This is the part that bins and municipal bulky-waste services are not set up for — see our separate guides to <Link href="/blog/how-to-dispose-of-rubble-dubai">disposing of rubble, bricks and concrete</Link> and <Link href="/blog/how-to-dispose-of-old-tiles">disposing of old tiles</Link>.</p>
         <h3>Hazardous waste</h3>
@@ -663,7 +663,7 @@ export const posts: Post[] = [
         <p>Never disconnect a gas cooker or hob yourself. If you’re unsure whether an appliance is still connected, ask your fitter or a qualified technician before anyone moves it.</p>
 
         <h2 id="k6">Booking removal</h2>
-        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We collect from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> for what we collect.</p>
+        <p>Pickup Junk Dubai collects renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms. We collect from any room and any floor, using the building’s service lift, and take everything to authorised waste disposal or recycling facilities. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> for what we collect, or read <Link href="/blog/built-in-wardrobe-removal-dubai">removing built-in wardrobes</Link> if you’re replacing fitted bedroom joinery as well.</p>
         <p>When you get in touch, tell us whether the old kitchen is still fitted or already taken out, which floor it’s on and whether there’s a service lift, the worktop material, and any appliances going too.</p>
 
         <h2 id="k7">Common questions</h2>
@@ -1612,7 +1612,7 @@ export const posts: Post[] = [
           <li><strong>Sell or give away:</strong> items in good condition that won’t suit the new space; see <Link href="/blog/furniture-you-no-longer-need">what to do with furniture you no longer need</Link>.</li>
           <li><strong>Remove:</strong> broken furniture, old mattresses, boxes of clutter and anything you’ve been meaning to get rid of.</li>
         </ul>
-        <p>Remember the hidden places: built-in wardrobes, kitchen and bathroom cupboards, under the bed and the top of the storeroom. Contractors usually need these empty too.</p>
+        <p>Remember the hidden places: built-in wardrobes, kitchen and bathroom cupboards, under the bed and the top of the storeroom. Contractors usually need these empty too — and if the fitted units themselves are coming out, see <Link href="/blog/built-in-wardrobe-removal-dubai">removing built-in wardrobes: what to expect</Link>.</p>
 
         <h2 id="cs3">Protecting what stays</h2>
         <ul>
@@ -2615,7 +2615,7 @@ export const posts: Post[] = [
         <p>Once your insurer or landlord has confirmed items can be removed, separate what is going from what is staying and keep wet items clear of hallways, fire exits and outdoor drains. Dubai Municipality’s rainy season guidance emphasises keeping rainwater drains unobstructed, and Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a> bans dumping or leaving waste in undesignated areas.</p>
         <ul>
           <li><strong>Furniture, mattresses and rugs:</strong> Pickup Junk Dubai collects water-damaged sofas, armchairs, beds, mattresses, wardrobes, tables, shelving, rugs and boxes of spoiled clutter from inside your flat or villa — from any room and any floor, using the building’s service lift — and takes everything to authorised waste disposal or recycling facilities. See <Link href="/services/furniture-removal">old furniture removal</Link> and <Link href="/blog/how-to-dispose-of-a-mattress-in-dubai">how to dispose of a mattress in Dubai</Link>.</li>
-          <li><strong>Fitted or wall-to-wall wet carpet:</strong> loose rugs are part of our standard household collection, while fitted carpet and flooring are not confirmed as standard — <strong>ask us first</strong> before booking, and have any glued or tacked flooring lifted by a contractor beforehand.</li>
+          <li><strong>Fitted or wall-to-wall wet carpet and flooring:</strong> have any glued or tacked wet carpet, laminate, parquet or vinyl lifted and rolled or stacked first — we collect lifted old carpet and flooring too; see <Link href="/blog/old-carpet-and-flooring-disposal-dubai">old carpet and flooring disposal in Dubai</Link>.</li>
           <li><strong>Flooded appliances and electronics:</strong> we collect unplugged fridges, freezers, washing machines, dryers, cookers, dishwashers, TVs and computers; make sure every unit is disconnected from power and water lines before pickup. See <Link href="/services/appliance-removal">appliance removal</Link>.</li>
           <li><strong>Wet chemicals, paint and batteries:</strong> if a storeroom or garage flooded, keep water-damaged paint tins, household chemicals, loose batteries and any suspected asbestos separate from general junk and mention them when booking — we handle and transport those separately. See <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
         </ul>
@@ -3020,6 +3020,144 @@ export const posts: Post[] = [
         <p>No. Broken tiles are too sharp and heavy for domestic rubbish bags, wheelie bins and apartment waste chutes, and they belong in the renovation waste stream rather than everyday household rubbish.</p>
 
         <p>Left with stacks of old tiles or bags of broken ceramic offcuts after a home refit? <Link href="/contact">Book a pickup</Link> and tell us roughly how many bags or boxes you have and which floor you are on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'old-carpet-and-flooring-disposal-dubai',
+    title: 'Old carpet and flooring disposal in Dubai',
+    seoTitle: 'Old Carpet & Flooring Disposal Dubai',
+    excerpt: 'How to dispose of old carpet, laminate, parquet and vinyl flooring in Dubai: lifting, rolling, stacking boards, reuse options, and booking collection.',
+    topic: 'home',
+    image: '28',
+    date: '2027-01-01',
+    toc: [
+      { id: 'cf1', label: 'Carpet and underlay' },
+      { id: 'cf2', label: 'Laminate and parquet' },
+      { id: 'cf3', label: 'Vinyl and linoleum' },
+      { id: 'cf4', label: 'Preparing flooring for collection' },
+      { id: 'cf5', label: 'Reuse and recycling options' },
+      { id: 'cf6', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>To dispose of old carpet, laminate, parquet or vinyl flooring in Dubai, have fitted flooring lifted cleanly first, cut wide carpet into lift-sized rolls tied securely with twine or tape, stack lifted floorboards flat in manageable bundles, and arrange a collection to authorised waste disposal or recycling facilities. Never leave heavy carpet rolls or stacks of floorboards beside building bins or on the pavement.</p>
+        <p>This guide is for Dubai homeowners and tenants replacing bedroom carpets, living-room laminate, engineered parquet or vinyl floors.</p>
+
+        <h2 id="cf1">Carpet and underlay</h2>
+        <p>Wall-to-wall carpet is awkward mainly because of its length and dust once pulled up. A few quick steps make removal straightforward:</p>
+        <ul>
+          <li><strong>Cut into manageable widths:</strong> slice room-wide carpet into strips roughly one to one and a half metres wide before rolling so each roll fits comfortably through apartment doors and into the service lift.</li>
+          <li><strong>Roll carpet and foam underlay separately:</strong> keep crumbly underlay rolled or bagged apart from the main carpet so it does not tear loose in hallways.</li>
+          <li><strong>Watch for tack strips and staples:</strong> pull up wooden gripper strips along skirting boards carefully and keep nails and staples contained in a sturdy box or thick sack.</li>
+          <li><strong>Tie each roll firmly:</strong> wrap twine, strapping or wide tape around both ends and the middle so rolls stay tight when carried out.</li>
+        </ul>
+        <p>Clearing soaked rugs or wet fitted carpet after heavy rain or a pipe leak? See our guide to <Link href="/blog/flood-damaged-furniture-disposal-dubai">flood-damaged furniture in Dubai</Link>.</p>
+
+        <h2 id="cf2">Laminate and parquet</h2>
+        <p>Laminate and engineered wood floors stack densely and get heavy fast:</p>
+        <ul>
+          <li><strong>Floating laminate:</strong> unclick tongue-and-groove planks row by row, remove foam underlay and stack planks flat in small tied bundles rather than one tall loose pile.</li>
+          <li><strong>Glued parquet or solid wood:</strong> pry boards carefully, knock off loose chunks of old screed or adhesive where practical, and bend over or remove any protruding nails before stacking.</li>
+          <li><strong>Keep moisture-swollen MDF apart:</strong> water-damaged laminate planks crumble easily at the edges, so bag broken offcuts in strong sacks rather than trying to tie them in open bundles.</li>
+        </ul>
+
+        <h2 id="cf3">Vinyl and linoleum</h2>
+        <p>Sheet vinyl, click-lock vinyl planks (LVT/SPC) and linoleum each pack slightly differently:</p>
+        <ul>
+          <li><strong>Sheet vinyl:</strong> cut into narrow strips and roll tightly with tape at both ends; sheet vinyl is denser than it looks, so keep rolls narrow.</li>
+          <li><strong>Vinyl planks and tiles:</strong> stack flat in sturdy cardboard boxes or heavy sacks, keeping each load light enough to lift comfortably.</li>
+          <li><strong>Keep adhesives and primers separate:</strong> leftover tins of floor glue, primers, levelling chemicals and solvents must stay out of general flooring loads; see <Link href="/blog/hazardous-household-waste-dubai">hazardous household waste in Dubai</Link>.</li>
+        </ul>
+
+        <h2 id="cf4">Preparing flooring for collection</h2>
+        <p>First check your flooring contractor’s written quote — some fitters include lifting and removing the old floor, while others leave lifted rolls and boards for the homeowner to clear (see <Link href="/blog/does-your-renovation-contractor-remove-debris">does your renovation contractor remove the debris?</Link>). In apartment buildings, confirm service-lift dimensions, bookings and permitted collection hours with management before collection day; see <Link href="/blog/apartment-renovation-rules-dubai-waste">building rules for apartment renovation waste</Link> and <Link href="/blog/how-to-prepare-for-a-junk-pickup">how to prepare for a junk pickup</Link>.</p>
+        <p>Pickup Junk Dubai collects lifted old carpet, laminate, parquet and vinyl flooring — along with underlay, skirting offcuts and other renovation debris — from inside your flat or villa, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. We also supply bags for renovation debris if needed, and we handle leftover floor adhesives, paint and chemicals separately from general junk. See <Link href="/services/renovation-waste-removal">renovation waste removal</Link> for what else we collect.</p>
+
+        <h2 id="cf5">Reuse and recycling options</h2>
+        <ul>
+          <li><strong>Unopened spare boxes and clean rugs:</strong> full unused boxes of laminate, vinyl planks or parquet and clean, dry loose rugs can often be sold or given away on local community groups.</li>
+          <li><strong>Intact solid wood parquet:</strong> undamaged solid hardwood strips lifted cleanly can occasionally be reused in a smaller room, workshop or craft project.</li>
+          <li><strong>Used laminate, vinyl and synthetic carpet:</strong> because most fitted carpets, MDF-core laminate planks and vinyl sheets combine mixed plastics, glues and backings, they do not go into Dubai’s household green recycling bins or domestic waste chutes. Never leave old flooring beside communal bins or outdoors — dumping waste in undesignated places is prohibited under Dubai <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" rel="noopener noreferrer" target="_blank">Law No. 18 of 2024 Regulating Waste Management</a>.</li>
+        </ul>
+
+        <h2 id="cf6">Common questions</h2>
+        <h3>How do I dispose of an old carpet in Dubai?</h3>
+        <p>Have wall-to-wall carpet lifted, cut it into lift-sized widths, roll and tie it tightly, keep underlay and tack strips contained, and book a collection to authorised waste disposal or recycling facilities rather than leaving rolls by the bins.</p>
+
+        <h3>Can laminate or parquet flooring be recycled?</h3>
+        <p>Unopened spare boxes and intact solid wood planks can sometimes be reused or passed on, but used MDF-core laminate and glued flooring contain resins and adhesives that keep them out of household green recycling bins. Arrange renovation waste collection so they go to authorised facilities.</p>
+
+        <h3>Do you collect lifted carpet, laminate and vinyl flooring from apartments?</h3>
+        <p>Yes. Pickup Junk Dubai collects lifted old carpet, laminate, parquet and vinyl flooring from inside any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities.</p>
+
+        <p>Replacing carpet, laminate, parquet or vinyl in your Dubai home? <Link href="/contact">Book a pickup</Link> and tell us the approximate room area, flooring type and which floor you are on.</p>
+      </>
+    ),
+  },
+  {
+    slug: 'built-in-wardrobe-removal-dubai',
+    title: 'Removing built-in wardrobes: what to expect',
+    seoTitle: 'Built-In Wardrobe Removal in Dubai',
+    excerpt: 'What to expect when removing built-in wardrobes in Dubai: fitted vs freestanding units, dismantling, hidden wall repairs, clearing panels, and reuse.',
+    topic: 'home',
+    image: '29',
+    date: '2027-01-01',
+    toc: [
+      { id: 'bwm1', label: 'Built-in vs freestanding wardrobes' },
+      { id: 'bwm2', label: 'Dismantling a built-in wardrobe' },
+      { id: 'bwm3', label: 'Wall, ceiling and floor repairs after removal' },
+      { id: 'bwm4', label: 'Clearing the panels and hardware' },
+      { id: 'bwm5', label: 'Common questions' },
+    ],
+    body: (
+      <>
+        <p>Removing a built-in wardrobe in a Dubai flat or villa involves more than carrying out a piece of furniture: fitted units are anchored to walls, sealed along ceilings and alcoves, and often leave unpainted plaster or missing skirting behind once dismantled. Empty the wardrobe completely, check for wired internal lighting, check landlord or building permissions if applicable, arrange dismantling and panel removal, and plan for wall or floor touch-ups afterwards.</p>
+        <p>This guide is for Dubai homeowners and renovators replacing fitted bedroom wardrobes or clearing an alcove before a refit.</p>
+
+        <h2 id="bwm1">Built-in vs freestanding wardrobes</h2>
+        <p>Knowing how your wardrobe is constructed helps you plan the job without surprises:</p>
+        <ul>
+          <li><strong>Freestanding wardrobes:</strong> sit independently on the finished floor, with at most one or two anti-tip wall brackets; once emptied and taken apart, the room behind is usually already plastered, painted and tiled.</li>
+          <li><strong>Built-in (fitted) wardrobes:</strong> are scribed into recessed alcoves or fixed wall-to-wall with screws, wall plugs, timber battens, silicone caulk, top filler panels and floor-mounted sliding tracks.</li>
+          <li><strong>Check permissions first:</strong> if you rent, confirm written landlord approval before altering any fitted joinery. In apartment towers, check whether building management requires a renovation NOC or move-out approval before dismantling and removing large panels (see <Link href="/blog/apartment-renovation-rules-dubai-waste">building rules for apartment renovation waste</Link>).</li>
+        </ul>
+
+        <h2 id="bwm2">Dismantling a built-in wardrobe</h2>
+        <p>Taking a fitted wardrobe down cleanly protects nearby walls, tiles and doors:</p>
+        <ol>
+          <li><strong>Empty every shelf, drawer and top compartment:</strong> clear clothes, shoe boxes and loose hangers out of the bedroom first so the floor stays open; see <Link href="/blog/clear-the-space-before-a-renovation">before a renovation: clear the space first</Link>.</li>
+          <li><strong>Check for wired lights or sockets:</strong> if the wardrobe has built-in LED strip lighting, switches or a power feed running through the back panel, have a qualified electrician isolate and disconnect the wiring before dismantling begins.</li>
+          <li><strong>Take off doors, mirrors and drawers first:</strong> remove hinged or sliding doors and mirror panels before unscrewing the main carcass so glass stays upright and safe.</li>
+          <li><strong>Unscrew carcasses, rails and tracks carefully:</strong> score along painted silicone seams with a blade before pulling trim strips away so surrounding wall paint peels as little as possible.</li>
+        </ol>
+        <p>Pickup Junk Dubai offers wardrobe dismantling as well as collection, or if your renovation carpenter is already stripping the bedroom, we can collect the stacked panels, doors and rails once they are down.</p>
+
+        <h2 id="bwm3">Wall, ceiling and floor repairs after removal</h2>
+        <p>Built-in wardrobes in Dubai apartments and villas are often installed during original fit-out before final decorating or flooring, so expect to see one or more of the following once the frame comes out:</p>
+        <ul>
+          <li><strong>Unpainted plaster or older paint colours</strong> inside the recessed alcove.</li>
+          <li><strong>Screw holes, wall plugs and adhesive marks</strong> along the side walls and ceiling line.</li>
+          <li><strong>Gaps in skirting boards or flooring</strong> where the wardrobe plinth sat directly on concrete screed.</li>
+          <li><strong>Sliding-track screw holes</strong> along floor tiles or wooden flooring.</li>
+        </ul>
+        <p>Pickup Junk Dubai handles dismantling and removal of the wardrobe and panels; arrange plaster patching, repainting, skirting or flooring repairs separately with your decorator or handyman before installing new storage.</p>
+
+        <h2 id="bwm4">Clearing the panels and hardware</h2>
+        <p>Long wardrobe doors, mirror panels and tall side boards can easily exceed smaller apartment lift heights if left assembled. Once dismantled, tall panels are stacked neatly on a drop cloth, mirrors are protected, and metal hanging rails, hinges and screws are kept contained.</p>
+        <p>Pickup Junk Dubai dismantles and collects built-in and freestanding wardrobes — along with doors, shelving, rails, drawers and other bedroom renovation debris — from inside your flat or villa, from any room and any floor using the building’s service lift, and takes everything to authorised waste disposal or recycling facilities. Replacing kitchen units or bathroom cabinets during the same project? See <Link href="/services/renovation-waste-removal">renovation waste removal</Link>, <Link href="/services/furniture-removal">old furniture removal</Link> and <Link href="/blog/old-kitchen-removal-what-to-do-dubai">what to do with an old kitchen</Link>.</p>
+
+        <h2 id="bwm5">Common questions</h2>
+        <h3>How are built-in wardrobes removed?</h3>
+        <p>Empty the wardrobe completely, have an electrician disconnect any wired internal lighting, remove doors, mirrors and drawers first, unscrew the carcasses, tracks and wall battens, carry the panels out via the service lift, and patch or repaint the wall alcove afterwards.</p>
+
+        <h3>Can a removed built-in wardrobe be reused?</h3>
+        <p>Sometimes, if it is a modular system with solid panels that unscrew cleanly without cracking. Custom chipboard or MDF fitted carcasses glued and scribed tightly into a specific alcove rarely survive intact for reuse, though clean doors, handles, baskets and metal hanging rails can occasionally be salvaged.</p>
+
+        <h3>Do you dismantle built-in wardrobes before collecting them?</h3>
+        <p>Yes. Pickup Junk Dubai offers wardrobe dismantling as well as collection from any room and any floor, and takes all panels and hardware to authorised waste disposal or recycling facilities.</p>
+
+        <p>Removing a built-in wardrobe in your Dubai flat or villa? <Link href="/contact">Book a pickup</Link> and tell us the approximate width, number of doors, whether it has mirrors or lighting, and which floor you are on.</p>
       </>
     ),
   },

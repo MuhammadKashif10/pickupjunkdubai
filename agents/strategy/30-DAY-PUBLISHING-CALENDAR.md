@@ -896,7 +896,7 @@
 
 #### 16B · D5 — Old Carpet and Flooring Disposal in Dubai
 
-- **Status:** Skipped 24 Dec 2026 (blocked: flooring collection needs item-by-item owner confirmation) · **Cluster:** Renovation Removal
+- **Status:** Written 1 Jan 2027 (pushed to `main`; lifted old carpet, laminate, parquet & vinyl flooring confirmed by owner 1 Jan 2027) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/old-carpet-and-flooring-disposal-dubai`
 - **Primary keyword:** old carpet disposal dubai [S]
 - **Secondary keywords:** laminate flooring disposal [S] · parquet removal waste [S]
@@ -1004,7 +1004,7 @@
 
 #### 18B · D9 — Removing Built-In Wardrobes: What to Expect
 
-- **Status:** Skipped 24 Dec 2026 (blocked: dismantling offered or not is unconfirmed by owner) · **Cluster:** Renovation Removal
+- **Status:** Written 1 Jan 2027 (pushed to `main`; wardrobe dismantling confirmed by owner 1 Jan 2027) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/built-in-wardrobe-removal-dubai`
 - **Primary keyword:** built in wardrobe removal [S]
 - **Secondary keywords:** fitted wardrobe disposal [S]
@@ -1296,7 +1296,7 @@
 
 #### 24A · D11 — Bagging Renovation Waste: What Goes Where
 
-- **Status:** Skipped 27 Dec 2026 (blocked: whether Pickup Junk Dubai supplies bags for renovation debris is unconfirmed in `SEO-PROJECT-CONTEXT.md`) · **Cluster:** Renovation Removal
+- **Status:** Planned (unblocked 1 Jan 2027: owner confirmed renovation debris bags are supplied) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/bagging-renovation-waste-what-goes-where`
 - **Primary keyword:** renovation waste bags [SERP]
 - **Secondary keywords:** renovation waste bin [SERP]

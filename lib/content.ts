@@ -52,7 +52,8 @@ export type Service = {
  * Not confirmed yet (keep hidden): pricing, timing, whether the customer must be present.
  * Renovation debris and green waste: confirmed by the owner on 4 Dec 2026 (chat answers).
  * Hazardous items (paint and chemicals, loose batteries, asbestos), handled separately: confirmed by the owner on 22 Dec 2026 (chat answers).
- * Not confirmed: soil, tree trimming, bags for debris, gas cylinders, permits or licences (C&D or hazardous waste transport).
+ * Lifted flooring (old carpet, laminate, parquet, vinyl), wardrobe dismantling, and supplying renovation debris bags: confirmed by the owner on 1 Jan 2027 (chat answers).
+ * Not confirmed: soil, tree trimming, gas cylinders, tyres, gym equipment, AC units, water heaters, glass, artificial grass, hardscape, infested furniture, permits or licences (C&D or hazardous waste transport).
  */
 export const confirmed = {
   insideCollection:
@@ -63,7 +64,12 @@ export const confirmed = {
   electronics:
     'Yes. We collect electronics from homes and offices, including TVs, computers, monitors and printers, and take them to authorised waste disposal or recycling facilities.',
   renovationDebris:
-    'Yes. We collect renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, and old kitchens and bathrooms.',
+    'Yes. We collect renovation debris, including rubble, tiles, plaster, concrete pieces, broken fixtures, old kitchens and bathrooms, and lifted old carpet, laminate, parquet and vinyl flooring.',
+  flooring:
+    'Yes. We collect lifted old carpet, laminate, parquet and vinyl flooring from any room and any floor, and take it to authorised waste disposal or recycling facilities.',
+  wardrobeDismantling:
+    'Yes. We offer wardrobe dismantling as well as collection from inside your home.',
+  debrisBags: 'Yes. We supply bags for renovation debris.',
   greenWaste: 'Yes. We collect garden green waste, including cuttings, branches, palm fronds and grass.',
   hazardousItems:
     'Yes. We collect paint and chemicals, loose batteries and asbestos. We handle them separately from general junk, transport them separately and take them to authorised facilities for that type of waste.',
@@ -222,6 +228,8 @@ export const services: Service[] = [
       { before: 'Wrapping up a home refit? Follow our ', href: '/blog/post-renovation-checklist-dubai', anchor: 'post-renovation checklist for Dubai homes', after: '.' },
       { before: 'Clearing bricks or concrete pieces? Read ', href: '/blog/how-to-dispose-of-rubble-dubai', anchor: 'how to dispose of rubble, bricks and concrete', after: '.' },
       { before: 'Left with broken ceramic or porcelain offcuts? See ', href: '/blog/how-to-dispose-of-old-tiles', anchor: 'how to dispose of old tiles in Dubai', after: '.' },
+      { before: 'Replacing carpet, laminate, parquet or vinyl? Read ', href: '/blog/old-carpet-and-flooring-disposal-dubai', anchor: 'old carpet and flooring disposal in Dubai', after: '.' },
+      { before: 'Taking out fitted bedroom storage? See ', href: '/blog/built-in-wardrobe-removal-dubai', anchor: 'removing built-in wardrobes in Dubai', after: '.' },
     ],
   },
   {
