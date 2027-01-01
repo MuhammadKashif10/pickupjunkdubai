@@ -15,7 +15,7 @@
 
 ---
 
-### 2027-01-01 — Owner confirmations + Day 16B & 18B articles: D5 old carpet/flooring disposal, D9 built-in wardrobe removal (with newly generated cover photos)  (pending commit, pushed: yes, owner go-ahead in chat)
+### 2027-01-01 — Owner confirmations + Day 16B & 18B articles: D5 old carpet/flooring disposal, D9 built-in wardrobe removal (with newly generated cover photos)  (`1c86f36`, pushed: yes, owner go-ahead in chat)
 
 - **Owner confirmations recorded (`SEO-PROJECT-CONTEXT.md` & `lib/content.ts`):** on 1 Jan 2027, the owner confirmed three previously open business facts: (1) Pickup Junk Dubai collects **lifted old carpet, laminate, parquet and vinyl flooring** (unlocks **16B · D5**), (2) Pickup Junk Dubai offers **wardrobe dismantling** as well as collection (unlocks **18B · D9**), and (3) Pickup Junk Dubai **supplies bags for renovation debris** (unlocks **24A · D11** for the next batch). Also updated **A10** (`flood-damaged-furniture-disposal-dubai`) to replace the old fitted-carpet "ask us first" caveat with the confirmed lifted-flooring fact and direct link to D5.
 - **Published:** `/blog/old-carpet-and-flooring-disposal-dubai` (D5) and `/blog/built-in-wardrobe-removal-dubai` (D9), both with `date: 2027-01-01`.
@@ -25,6 +25,7 @@
 - **Images:** two new generated 1200×896 WebP cover photos added to `public/images/` and `lib/images.json` (`28-blog-carpet-flooring-disposal.webp` 91.0 KB for D5, `29-blog-built-in-wardrobe-removal.webp` 65.3 KB for D9) with descriptive alt text and no embedded text.
 - **Links:** Out: D5 → `/services/renovation-waste-removal`, A10, C7, D8, D6, A11, `/contact`, LAW18; D9 → `/services/renovation-waste-removal`, `/services/furniture-removal`, D6, D2, D3, `/contact`. In: A10, D1 and `renovation-waste-removal` `related` → D5; D2, D3 and `renovation-waste-removal` `related` → D9; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (121 pages); local server (3456, stopped afterwards): all routes 200, one H1, canonical, no robots restriction, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 82 internal links checked / 0 broken; sitemap 111 URLs incl. both; `/llms.txt` lists both; both new WebP images 200; banned-terms scan clean; Playwright at 390 and 1366 px across `/`, `/blog`, D5 and D9: 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
+- **Live check (1 Jan 2027, ~50 seconds after push of `1c86f36`):** both article URLs and both WebP cover images return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 111 URLs.
 
 ### 2026-12-31 — Day 4A & 7A articles: E3 rubble/bricks/concrete disposal, E4 old tiles disposal (with newly generated cover photos)  (`390369e`, pushed: yes, owner go-ahead in chat)
 
