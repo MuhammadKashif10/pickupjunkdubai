@@ -15,7 +15,7 @@
 
 ---
 
-### 2027-01-01 — 3 seasonal articles: Christmas tree disposal, removal and pickup (with newly generated cover photos)  (pushed: yes, owner go-ahead in chat)
+### 2027-01-01 — 3 seasonal articles: Christmas tree disposal, removal and pickup (with newly generated cover photos)  (`b12036e`, pushed: yes, owner go-ahead in chat)
 
 - **Owner request & anti-cannibalisation split:** owner requested three seasonal articles targeting `christmas tree disposal`, `christmas tree removal`, and `christmas tree pickup` with generated cover photos and push to `main`. Differentiated strictly per [KEYWORD-CANNIBALIZATION.md](../standards/KEYWORD-CANNIBALIZATION.md) so each URL owns a distinct job:
   - **S1 `/blog/christmas-tree-disposal-dubai`** — waste-stream classification & disposal options (bare real cut trees as organic green waste vs potted living trees vs artificial PVC/metal trees vs fairy lights/pre-lit e-waste & loose batteries vs shattered glass baubles, plus why trees stay out of chutes/beside bins).
@@ -28,6 +28,7 @@
 - **Images:** three new generated 1200×896 WebP cover photos added to `public/images/` and `lib/images.json` (`30-blog-christmas-tree-disposal.webp` 131.3 KB for S1, `31-blog-christmas-tree-removal.webp` 87.8 KB for S2, `32-blog-christmas-tree-pickup.webp` 42.6 KB for S3) with descriptive alt text and zero embedded text/watermarks.
 - **Links:** Out: S1 → `/services/garden-waste-removal`, `/services/household-junk`, C2, C1, C8, C5, C6, S2, S3, `/contact`, official DM/LAW18 sources; S2 → S1, A11, A12, `/services/office-clear-outs`, `/services/household-junk`, `/services/garden-waste-removal`, S3, `/contact`; S3 → S1, B2, `/services/garden-waste-removal`, `/services/household-junk`, B1, C7, S2, `/contact`, official DM sources. In: C1, C2, S2, S3 and `garden-waste-removal` `related` → S1; A12, S1, S3 and `household-junk` `related` → S2; C2, A11, S1, S2 and `garden-waste-removal` `related` → S3; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (124 pages); local server (3456, stopped afterwards): all 11 affected routes HTTP 200, one H1, exact canonical, no `noindex`, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 92 unique internal links checked / 0 broken; pairwise 5-word shingle Jaccard similarity across the 3 new articles: **1.39%** (S1↔S2), **1.65%** (S1↔S3), **2.00%** (S2↔S3) (far below 70% watch threshold); sitemap 114 URLs incl. all 3; `/llms.txt` lists all 3; all 3 new WebP images HTTP 200; banned-terms scan clean; Playwright at 390×844 and 1366×900 across `/`, `/blog`, S1, S2 and S3 (incl. both 3-column tables): 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
+- **Live check (1 Jan 2027, ~64 seconds after push of `b12036e`):** all three article URLs and all three WebP cover images return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 114 URLs.
 
 ### 2027-01-01 — Owner confirmations + Day 16B & 18B articles: D5 old carpet/flooring disposal, D9 built-in wardrobe removal (with newly generated cover photos)  (`1c86f36`, pushed: yes, owner go-ahead in chat)
 
