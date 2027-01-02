@@ -15,7 +15,7 @@
 
 ---
 
-### 2027-01-02 — Day 24A & 9A articles: D11 bagging renovation waste, E6 skip hire vs junk collection (with newly generated cover photos)  (pushed: yes, owner go-ahead in chat)
+### 2027-01-02 — Day 24A & 9A articles: D11 bagging renovation waste, E6 skip hire vs junk collection (with newly generated cover photos)  (`a28ca65`, pushed: yes, owner go-ahead in chat)
 
 - **Order:** **24A · D11** (`/blog/bagging-renovation-waste-what-goes-where`) was unblocked on 1 Jan 2027 when the owner confirmed Pickup Junk Dubai supplies bags for renovation debris (`confirmed.debrisBags`). Paired with **9A · E6** (`/blog/skip-hire-or-junk-collection-dubai`), which targets homeowner renovation waste (`skip hire vs junk removal`), retargets cleanly to live `/services/renovation-waste-removal`, explicitly states Pickup Junk Dubai does not offer skip hire, and requires zero unconfirmed commercial C&D licence or disposal-receipt claims (and D11 links directly to E6 per its calendar brief).
 - **Published:** `/blog/bagging-renovation-waste-what-goes-where` (D11) and `/blog/skip-hire-or-junk-collection-dubai` (E6), both with `date: 2027-01-02`.
@@ -25,6 +25,7 @@
 - **Images:** two new generated 1200×896 WebP cover photos added to `public/images/` and `lib/images.json` (`33-blog-bagging-renovation-waste.webp` 69.4 KB for D11, `34-blog-skip-hire-vs-collection.webp` 130.3 KB for E6) with descriptive alt text and zero embedded text/watermarks.
 - **Links:** Out: D11 → `/services/renovation-waste-removal`, E3, E4, C7, D6, D1, E6, `/contact`, DMCD & LAW18; E6 → `/services/renovation-waste-removal`, A12, D11, D6, D8, D1, C10, `/contact`, DM Waste Department & LAW18. In: D1, D4, E3, E6 and `renovation-waste-removal` `related` → D11; D1, E3, D11 and `renovation-waste-removal` `related` → E6; home "Latest articles" and `/blog` automatically.
 - **Checks:** `npm run lint`, `npx tsc --noEmit`, `npx next build` (126 pages); local server (3456, stopped afterwards): all 8 affected routes HTTP 200, one H1, exact canonical, no `noindex`, no skipped headings, JSON-LD parses (`LocalBusiness`, `WebSite`, `BlogPosting`, `BreadcrumbList`); 87 unique internal links checked / 0 broken; pairwise 5-word shingle Jaccard similarity D11↔E6: **3.83%**; sitemap 116 URLs incl. both; `/llms.txt` lists both; both new WebP images HTTP 200; banned-terms scan clean (0 weight figures, 0 unverified claims); Playwright at 390×844 and 1366×900 across `/`, `/blog`, D11 and E6 (incl. both 3-column tables): 0 overflow, 0 broken images, 0 console/page errors. Claude SEO plugin not installed in this cloud session (not run).
+- **Live check (2 Jan 2027, ~70 seconds after push of `a28ca65`):** both article URLs and both WebP cover images return HTTP 200 on pickupjunkdubai.com with the expected titles and canonicals; live sitemap updated to 116 URLs.
 
 ### 2027-01-01 — 3 seasonal articles: Christmas tree disposal, removal and pickup (with newly generated cover photos)  (`b12036e`, pushed: yes, owner go-ahead in chat)
 
