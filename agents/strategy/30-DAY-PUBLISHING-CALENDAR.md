@@ -496,7 +496,7 @@
 
 #### 9A · E6 — Skip Hire or Junk Collection for Renovation Waste?
 
-- **Status:** Skipped 7 Dec 2026 (blocked: `/services/debris-removal` not live and DM C&D transport registration/licence status unconfirmed) · **Cluster:** Debris Removal
+- **Status:** Written 2 Jan 2027 (pushed to `main`; retargeted to live `/services/renovation-waste-removal`, states Pickup Junk Dubai does not offer skip hire) · **Cluster:** Debris Removal
 - **URL slug:** `/blog/skip-hire-or-junk-collection-dubai`
 - **Primary keyword:** skip hire vs junk removal [S]
 - **Secondary keywords:** skip hire dubai [SERP] · skip bin dubai [SERP]
@@ -1296,7 +1296,7 @@
 
 #### 24A · D11 — Bagging Renovation Waste: What Goes Where
 
-- **Status:** Planned (unblocked 1 Jan 2027: owner confirmed renovation debris bags are supplied) · **Cluster:** Renovation Removal
+- **Status:** Written 2 Jan 2027 (pushed to `main`; debris bags supplied confirmed 1 Jan 2027) · **Cluster:** Renovation Removal
 - **URL slug:** `/blog/bagging-renovation-waste-what-goes-where`
 - **Primary keyword:** renovation waste bags [SERP]
 - **Secondary keywords:** renovation waste bin [SERP]

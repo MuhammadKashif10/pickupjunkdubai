@@ -231,6 +231,8 @@ export const services: Service[] = [
       { before: 'Left with broken ceramic or porcelain offcuts? See ', href: '/blog/how-to-dispose-of-old-tiles', anchor: 'how to dispose of old tiles in Dubai', after: '.' },
       { before: 'Replacing carpet, laminate, parquet or vinyl? Read ', href: '/blog/old-carpet-and-flooring-disposal-dubai', anchor: 'old carpet and flooring disposal in Dubai', after: '.' },
       { before: 'Taking out fitted bedroom storage? See ', href: '/blog/built-in-wardrobe-removal-dubai', anchor: 'removing built-in wardrobes in Dubai', after: '.' },
+      { before: 'Packing up loose tiles, rubble or plaster? Read ', href: '/blog/bagging-renovation-waste-what-goes-where', anchor: 'bagging renovation waste: what goes where', after: '.' },
+      { before: 'Weighing a skip bin against inside pickup? Compare ', href: '/blog/skip-hire-or-junk-collection-dubai', anchor: 'skip hire or junk collection for renovation waste', after: '.' },
     ],
   },
   {
